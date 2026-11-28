@@ -2,8 +2,8 @@
 
 A self-updating board of **US software, data/ML, and product roles for undergraduates**, scraped straight from company job boards and ranked **newest-first**.
 
-**9977 open roles** · **2021 companies** · **450/506 sources healthy** · updated 2026-11-28 09:41 UTC  
-8604 internships · 1373 new-grad · SWE 4962 · Data/ML 3158 · Tech 1434 · PM 423
+**9978 open roles** · **2021 companies** · **450/506 sources healthy** · updated 2026-11-28 21:30 UTC  
+8605 internships · 1373 new-grad · SWE 4964 · Data/ML 3158 · Tech 1433 · PM 423
 
 > **Scope.** Undergraduate-eligible roles located in the United States. Postings restricted to PhD, Master's, or graduate students are filtered out, as are senior/experienced positions. A role is only included when its location gives positive evidence of being US-based — a bare "Remote" with no country is excluded rather than assumed.
 
@@ -19,7 +19,7 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 >
 > Only exact dates earn the 🆕 badge. A `~` before a term (e.g. `~Summer 2027`) means the term was inferred from the posting date because the title didn't state one.
 
-## 🆕 Just posted — last 7 days (332)
+## 🆕 Just posted — last 7 days (333)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Bank of Montreal | Software Developer New Grad 🆕 | SWE | New grad | ~Summer 2027 | Berkeley Heights, NJ | 0 days ago | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733) |
 | Bank of Montreal | New Grad: Software Developer 🆕 | SWE | New grad | ~Summer 2027 | Berkeley Heights, NJ | 0 days ago | [apply](https://go.vansh.nyc/1LY) |
 | GlobalFoundries | Design-for-Test Engineer New Grad 🆕 | Tech | New grad | ~Summer 2027 | Richardson, TX | 0 days ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Sr-Engineer-Design_JR-2604155) |
+| Pinterest | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 0 days ago | [apply](https://go.vansh.nyc/1M4) |
 | Marvell | Software/Firmware Engineer Early Career 🆕 | Tech | New grad | ~Summer 2027 | Santa Clara, CA | 1 day ago | [apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) |
 | ASML | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://go.vansh.nyc/1KQ) |
 | ASML | Timing and Energy Software Intern 🆕 | SWE | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://go.vansh.nyc/1KY) |
@@ -111,8 +112,8 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | QuEra Computing | Technical Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
 | QuEra Computing | Photonics Data Engineer Intern - Data Management 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | QuEra Computing | Technical Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://go.vansh.nyc/1JY) |
-| RTX | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Ft Wayne, IN | 3 days ago | [apply](https://go.vansh.nyc/1KS) |
 | RTX | FPGA Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | El Segundo, CA | 3 days ago | [apply](https://go.vansh.nyc/1KX) |
+| RTX | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Ft Wayne, IN | 3 days ago | [apply](https://go.vansh.nyc/1KS) |
 | Ralliant | Hardware Engineering Co-op 🆕 | Tech | Intern | ~Summer 2027 | Solon, OH | 3 days ago | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10451) |
 | Revvity | Software Engineer Intern - In Vivo Imaging 🆕 | SWE | Intern | ~Summer 2027 | Morrisville, NC | 3 days ago | [apply](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) |
 | SambaNova | AI Performance Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Austin, TX; San Jose, CA | 3 days ago | [apply](https://go.vansh.nyc/1Jj) |
@@ -142,11 +143,10 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Total Quality Logistics | Data Science & Analytics Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Cincinnati, OH | 3 days ago | [apply](https://go.vansh.nyc/1JP) |
 | Veeva Systems | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Pleasanton, CA | 3 days ago | [apply](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply) |
 | Veeva Systems | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply) |
-| Veeva Systems | Associate Software Engineer New Grad 🆕 | SWE | New grad | ~Summer 2027 | Raleigh, NC | 3 days ago | [apply](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply) |
 
-_+212 more in the full list below._
+_+213 more in the full list below._
 
-## 📋 All open roles — newest first (9977)
+## 📋 All open roles — newest first (9978)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -154,6 +154,7 @@ _+212 more in the full list below._
 | Bank of Montreal | Software Developer New Grad 🆕 | SWE | New grad | ~Summer 2027 | Berkeley Heights, NJ | 0 days ago | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733) |
 | Bank of Montreal | New Grad: Software Developer 🆕 | SWE | New grad | ~Summer 2027 | Berkeley Heights, NJ | 0 days ago | [apply](https://go.vansh.nyc/1LY) |
 | GlobalFoundries | Design-for-Test Engineer New Grad 🆕 | Tech | New grad | ~Summer 2027 | Richardson, TX | 0 days ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Sr-Engineer-Design_JR-2604155) |
+| Pinterest | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 0 days ago | [apply](https://go.vansh.nyc/1M4) |
 | Marvell | Software/Firmware Engineer Early Career 🆕 | Tech | New grad | ~Summer 2027 | Santa Clara, CA | 1 day ago | [apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) |
 | ASML | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://go.vansh.nyc/1KQ) |
 | ASML | Timing and Energy Software Intern 🆕 | SWE | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://go.vansh.nyc/1KY) |
@@ -238,8 +239,8 @@ _+212 more in the full list below._
 | QuEra Computing | Technical Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
 | QuEra Computing | Photonics Data Engineer Intern - Data Management 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | QuEra Computing | Technical Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://go.vansh.nyc/1JY) |
-| RTX | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Ft Wayne, IN | 3 days ago | [apply](https://go.vansh.nyc/1KS) |
 | RTX | FPGA Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | El Segundo, CA | 3 days ago | [apply](https://go.vansh.nyc/1KX) |
+| RTX | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Ft Wayne, IN | 3 days ago | [apply](https://go.vansh.nyc/1KS) |
 | Ralliant | Hardware Engineering Co-op 🆕 | Tech | Intern | ~Summer 2027 | Solon, OH | 3 days ago | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10451) |
 | Revvity | Software Engineer Intern - In Vivo Imaging 🆕 | SWE | Intern | ~Summer 2027 | Morrisville, NC | 3 days ago | [apply](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) |
 | SambaNova | AI Performance Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Austin, TX; San Jose, CA | 3 days ago | [apply](https://go.vansh.nyc/1Jj) |
@@ -330,9 +331,9 @@ _+212 more in the full list below._
 | QinetiQ | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Remote; United States | 4 days ago | [apply](https://go.vansh.nyc/1Ip) |
 | QuEra Computing | Site Reliability Engineer Co-op 🆕 | Tech | Intern | ~Summer 2027 | Boston, MA | 4 days ago | [apply](https://go.vansh.nyc/1If) |
 | RF-SMART | Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Highlands Ranch, CO; Jacksonville, FL | 4 days ago | [apply](https://job-boards.greenhouse.io/rfsmart/jobs/5446867008) |
-| RTX | FPGA Electrical Engineer Intern - Summer 2027 🆕 | Tech | Intern | Summer 2027 | El Segundo, CA | 4 days ago | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/FPGA-Electrical-Engineer-Intern--Summer-2027-_01890532) |
 | RTX | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Fort Wayne, IN | 4 days ago | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983) |
 | RTX | Embedded System Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Windsor Locks, CT | 4 days ago | [apply](https://go.vansh.nyc/1L2) |
+| RTX | FPGA Electrical Engineer Intern - Summer 2027 🆕 | Tech | Intern | Summer 2027 | El Segundo, CA | 4 days ago | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/FPGA-Electrical-Engineer-Intern--Summer-2027-_01890532) |
 | RTX | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Indianapolis, IN | 4 days ago | [apply](https://go.vansh.nyc/1HO) |
 | Reach Labs | Hardware Prototyping Intern 🆕 | Tech | Intern | ~Summer 2027 | Redwood City, CA | 4 days ago | [apply](https://jobs.lever.co/reachpower/01124bcd-9d13-498d-85ef-4a0fb2389168/apply) |
 | Reach Labs | Hardware Prototyping Intern 🆕 | Tech | Intern | ~Summer 2027 | Redwood City, CA | 4 days ago | [apply](https://go.vansh.nyc/1IF) |
@@ -449,9 +450,8 @@ _+212 more in the full list below._
 | T-Mobile | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Frisco, TX; Bellevue, WA | 5 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459) |
 | T-Mobile | Site Reliability Engineering (SRE) Intern, Database Platform Engineering 🆕 | SWE | Intern | ~Summer 2027 | Atlanta, GA | 5 days ago | [apply](https://go.vansh.nyc/1Ik) |
 | The Toro Company | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Bloomington, MN | 5 days ago | [apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932) |
-| TikTok | Client Security & Data Foundation Software Engineer Intern - BRIC 🆕 | SWE | Intern | ~Summer 2027 | San Jose, CA | 5 days ago | [apply](https://lifeattiktok.com/search/7705023349533346101) |
 
-_Showing the newest 300 of 9977 — the complete, machine-readable set is in_ `listings.json`.
+_Showing the newest 300 of 9978 — the complete, machine-readable set is in_ `listings.json`.
 
 ## 🏢 Direct portals (no public API — apply on their sites)
 
@@ -463,10 +463,10 @@ _Showing the newest 300 of 9977 — the complete, machine-readable set is in_ `l
 
 ### Data quality this run
 
-- **98.8%** of roles carry an exact posting timestamp from the source (9858/9977).
+- **98.8%** of roles carry an exact posting timestamp from the source (9860/9978).
 - **5.9%** come from a company's own board rather than a community feed.
-- **4040** duplicates merged, **18** near-duplicates collapsed.
-- **202** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
+- **4035** duplicates merged, **18** near-duplicates collapsed.
+- **203** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
 
 <details><summary>22 source(s) returned 404 this run (token likely renamed)</summary>
 
