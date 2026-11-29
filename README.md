@@ -2,7 +2,7 @@
 
 A self-updating board of **US software, data/ML, and product roles for undergraduates**, scraped straight from company job boards and ranked **newest-first**.
 
-**9985 open roles** · **2022 companies** · **450/506 sources healthy** · updated 2026-11-29 09:43 UTC  
+**9985 open roles** · **2022 companies** · **450/506 sources healthy** · updated 2026-11-29 21:32 UTC  
 8610 internships · 1375 new-grad · SWE 4967 · Data/ML 3160 · Tech 1435 · PM 423
 
 > **Scope.** Undergraduate-eligible roles located in the United States. Postings restricted to PhD, Master's, or graduate students are filtered out, as are senior/experienced positions. A role is only included when its location gives positive evidence of being US-based — a bare "Remote" with no country is excluded rather than assumed.
@@ -134,8 +134,8 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Staples | Full Stack Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Austin, TX | 4 days ago | [apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145) |
 | Starkey | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Eden Prairie, MN | 4 days ago | [apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=dffb5d69-1f21-45e3-8929-c8a4746e349a) |
 | State Street | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA | 4 days ago | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
-| T-Mobile | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Overland Park, KS | 4 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381315) |
 | T-Mobile | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 4 days ago | [apply](https://go.vansh.nyc/1Lq) |
+| T-Mobile | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Overland Park, KS | 4 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381315) |
 | T-Mobile | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Overland Park, KS | 4 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineer-Internship_REQ381357) |
 | Tesla | Robotics Audio DSP Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Palo Alto, CA | 4 days ago | [apply](https://www.tesla.com/careers/search/job/291227) |
 | Tombras | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Knoxville, TN | 4 days ago | [apply](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9) |
@@ -261,8 +261,8 @@ _+196 more in the full list below._
 | Staples | Full Stack Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Austin, TX | 4 days ago | [apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145) |
 | Starkey | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Eden Prairie, MN | 4 days ago | [apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=dffb5d69-1f21-45e3-8929-c8a4746e349a) |
 | State Street | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA | 4 days ago | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
-| T-Mobile | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Overland Park, KS | 4 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381315) |
 | T-Mobile | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 4 days ago | [apply](https://go.vansh.nyc/1Lq) |
+| T-Mobile | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Overland Park, KS | 4 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381315) |
 | T-Mobile | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Overland Park, KS | 4 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineer-Internship_REQ381357) |
 | Tesla | Robotics Audio DSP Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Palo Alto, CA | 4 days ago | [apply](https://www.tesla.com/careers/search/job/291227) |
 | Tombras | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Knoxville, TN | 4 days ago | [apply](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9) |
@@ -465,7 +465,7 @@ _Showing the newest 300 of 9985 — the complete, machine-readable set is in_ `l
 
 - **98.8%** of roles carry an exact posting timestamp from the source (9867/9985).
 - **5.9%** come from a company's own board rather than a community feed.
-- **4041** duplicates merged, **18** near-duplicates collapsed.
+- **4038** duplicates merged, **18** near-duplicates collapsed.
 - **195** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
 
 <details><summary>22 source(s) returned 404 this run (token likely renamed)</summary>
