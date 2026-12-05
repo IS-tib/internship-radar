@@ -2,8 +2,8 @@
 
 A self-updating board of **US software, data/ML, and product roles for undergraduates**, scraped straight from company job boards and ranked **newest-first**.
 
-**10433 open roles** · **2119 companies** · **441/506 sources healthy** · updated 2026-12-05 10:01 UTC  
-9027 internships · 1406 new-grad · SWE 5172 · Data/ML 3345 · Tech 1477 · PM 439
+**10435 open roles** · **2120 companies** · **441/506 sources healthy** · updated 2026-12-05 21:41 UTC  
+9029 internships · 1406 new-grad · SWE 5173 · Data/ML 3348 · Tech 1476 · PM 438
 
 > **Scope.** Undergraduate-eligible roles located in the United States. Postings restricted to PhD, Master's, or graduate students are filtered out, as are senior/experienced positions. A role is only included when its location gives positive evidence of being US-based — a bare "Remote" with no country is excluded rather than assumed.
 
@@ -19,10 +19,11 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 >
 > Only exact dates earn the 🆕 badge. A `~` before a term (e.g. `~Summer 2027`) means the term was inferred from the posting date because the title didn't state one.
 
-## 🆕 Just posted — last 7 days (428)
+## 🆕 Just posted — last 7 days (432)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Seven Research | Machine Learning Engineer - Summer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 0 days ago | [apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
 | Starfish Space | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Tukwila, WA | 0 days ago | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
 | Amazon | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Francisco, CA | 1 day ago | [apply](https://amazon.jobs/en/jobs/10619681/software-engineering-intern) |
 | Amazon | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | San Francisco, CA | 1 day ago | [apply](https://go.vansh.nyc/1Sa) |
@@ -36,6 +37,7 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Capcom | Data Science & Business Analytics Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA; Remote | 1 day ago | [apply](https://go.vansh.nyc/1Sh) |
 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern - Summer 2027 🆕 | SWE | Intern | Summer 2027 | Atlanta, GA | 1 day ago | [apply](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) |
 | Chick-fil-A | Digital Transformation & Technology Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Atlanta, GA | 1 day ago | [apply](https://go.vansh.nyc/1Sf) |
+| Chick-fil-A | Digital Transformation & Technology Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 1 day ago | [apply](https://go.vansh.nyc/1Tg) |
 | CoStar Group | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Richmond, VA | 1 day ago | [apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1) |
 | Coherent | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Fremont, CA | 1 day ago | [apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423) |
 | Colorfuel | Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 1 day ago | [apply](https://go.vansh.nyc/1Sv) |
@@ -72,6 +74,8 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Rescale | Agentic AI Solutions Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 1 day ago | [apply](https://go.vansh.nyc/1SH) |
 | Reyes Beverage Group | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Niles, IL | 1 day ago | [apply](https://go.vansh.nyc/1Sz) |
 | Reyes Beverage Group | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irvine, CA | 1 day ago | [apply](https://go.vansh.nyc/1SA) |
+| Reyes Coca-Cola Bottling | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Niles, IL | 1 day ago | [apply](https://go.vansh.nyc/1Te) |
+| Reyes Coca-Cola Bottling | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irvine, CA | 1 day ago | [apply](https://go.vansh.nyc/1Tf) |
 | Saab | Systems Engineering Co-op 🆕 | SWE | Intern | ~Summer 2027 | East Syracuse, NY | 1 day ago | [apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) |
 | Spotify | Research Scientist Intern - Content Platform 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply) |
 | Spotify | Research Scientist Intern - Personalization 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply) |
@@ -139,17 +143,14 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Podium Automation | Software Engineer Intern (Summer 2027) 🆕 | SWE | Intern | Summer 2027 | New York, NY | 2 days ago | [apply](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8) |
 | Podium Automation | Electrical Engineer Intern (Summer 2027) 🆕 | Tech | Intern | Summer 2027 | New York, NY | 2 days ago | [apply](https://jobs.ashbyhq.com/podium-automation/3350ce06-fbc8-41ad-9d72-06ee67929e0b) |
 | Proofpoint | AI GTM Engineer Intern - Marketing Intelligence 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080) |
-| RFA Engineering Dubuque Office | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Dubuque, IA | 2 days ago | [apply](https://go.vansh.nyc/1PJ) |
-| Reyes Coca-Cola | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Niles, IL | 2 days ago | [apply](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us) |
-| Reyes Coca-Cola | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irvine, CA | 2 days ago | [apply](https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us) |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (May/June - December 2027) 🆕 | SWE | Intern | 2027 | Irvine, California | 2 days ago | [apply](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) |
 
-_+308 more in the full list below._
+_+312 more in the full list below._
 
-## 📋 All open roles — newest first (10433)
+## 📋 All open roles — newest first (10435)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Seven Research | Machine Learning Engineer - Summer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 0 days ago | [apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
 | Starfish Space | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Tukwila, WA | 0 days ago | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
 | Amazon | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Francisco, CA | 1 day ago | [apply](https://amazon.jobs/en/jobs/10619681/software-engineering-intern) |
 | Amazon | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | San Francisco, CA | 1 day ago | [apply](https://go.vansh.nyc/1Sa) |
@@ -163,6 +164,7 @@ _+308 more in the full list below._
 | Capcom | Data Science & Business Analytics Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA; Remote | 1 day ago | [apply](https://go.vansh.nyc/1Sh) |
 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern - Summer 2027 🆕 | SWE | Intern | Summer 2027 | Atlanta, GA | 1 day ago | [apply](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) |
 | Chick-fil-A | Digital Transformation & Technology Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Atlanta, GA | 1 day ago | [apply](https://go.vansh.nyc/1Sf) |
+| Chick-fil-A | Digital Transformation & Technology Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 1 day ago | [apply](https://go.vansh.nyc/1Tg) |
 | CoStar Group | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Richmond, VA | 1 day ago | [apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1) |
 | Coherent | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Fremont, CA | 1 day ago | [apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423) |
 | Colorfuel | Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 1 day ago | [apply](https://go.vansh.nyc/1Sv) |
@@ -199,6 +201,8 @@ _+308 more in the full list below._
 | Rescale | Agentic AI Solutions Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 1 day ago | [apply](https://go.vansh.nyc/1SH) |
 | Reyes Beverage Group | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Niles, IL | 1 day ago | [apply](https://go.vansh.nyc/1Sz) |
 | Reyes Beverage Group | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irvine, CA | 1 day ago | [apply](https://go.vansh.nyc/1SA) |
+| Reyes Coca-Cola Bottling | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Niles, IL | 1 day ago | [apply](https://go.vansh.nyc/1Te) |
+| Reyes Coca-Cola Bottling | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irvine, CA | 1 day ago | [apply](https://go.vansh.nyc/1Tf) |
 | Saab | Systems Engineering Co-op 🆕 | SWE | Intern | ~Summer 2027 | East Syracuse, NY | 1 day ago | [apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) |
 | Spotify | Research Scientist Intern - Content Platform 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply) |
 | Spotify | Research Scientist Intern - Personalization 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply) |
@@ -446,12 +450,8 @@ _+308 more in the full list below._
 | SharkNinja | Spring 2027: HR Operations & AI Intern 🆕 | Data/ML | Intern | Spring 2027 | Needham, MA, United States | 4 days ago | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006) |
 | SharkNinja | Applied AI & Analytics Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Needham, MA, United States | 4 days ago | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) |
 | Simons Foundation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 4 days ago | [apply](https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210) |
-| Skydio | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) 🆕 | SWE | Intern | 2027 | San Mateo, California, United States | 4 days ago | [apply](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb) |
-| Snorkel AI | Research Internship — Human AI Systems 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA (Hybrid) | 4 days ago | [apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004) |
-| State of Wisconsin Investment Board | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Madison, WI | 4 days ago | [apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) |
-| State of Wisconsin Investment Board | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Madison, WI | 4 days ago | [apply](https://go.vansh.nyc/1NX) |
 
-_Showing the newest 300 of 10433 — the complete, machine-readable set is in_ `listings.json`.
+_Showing the newest 300 of 10435 — the complete, machine-readable set is in_ `listings.json`.
 
 ## 🏢 Direct portals (no public API — apply on their sites)
 
@@ -463,10 +463,10 @@ _Showing the newest 300 of 10433 — the complete, machine-readable set is in_ `
 
 ### Data quality this run
 
-- **98.9%** of roles carry an exact posting timestamp from the source (10314/10433).
+- **98.9%** of roles carry an exact posting timestamp from the source (10316/10435).
 - **5.5%** come from a company's own board rather than a community feed.
-- **3874** duplicates merged, **18** near-duplicates collapsed.
-- **204** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
+- **3869** duplicates merged, **18** near-duplicates collapsed.
+- **206** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
 
 <details><summary>24 source(s) returned 404 this run (token likely renamed)</summary>
 
