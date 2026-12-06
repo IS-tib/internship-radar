@@ -2,8 +2,8 @@
 
 A self-updating board of **US software, data/ML, and product roles for undergraduates**, scraped straight from company job boards and ranked **newest-first**.
 
-**10442 open roles** · **2121 companies** · **441/506 sources healthy** · updated 2026-12-06 09:45 UTC  
-9036 internships · 1406 new-grad · SWE 5177 · Data/ML 3348 · Tech 1479 · PM 438
+**10459 open roles** · **2123 companies** · **441/506 sources healthy** · updated 2026-12-06 21:36 UTC  
+9053 internships · 1406 new-grad · SWE 5180 · Data/ML 3354 · Tech 1484 · PM 441
 
 > **Scope.** Undergraduate-eligible roles located in the United States. Postings restricted to PhD, Master's, or graduate students are filtered out, as are senior/experienced positions. A role is only included when its location gives positive evidence of being US-based — a bare "Remote" with no country is excluded rather than assumed.
 
@@ -19,11 +19,15 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 >
 > Only exact dates earn the 🆕 badge. A `~` before a term (e.g. `~Summer 2027`) means the term was inferred from the posting date because the title didn't state one.
 
-## 🆕 Just posted — last 7 days (427)
+## 🆕 Just posted — last 7 days (432)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Capital Blue Cross | AI-Assisted Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Harrisburg, PA | 0 days ago | [apply](https://go.vansh.nyc/1Tx) |
+| Intel | GPU Compiler Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Hillsboro, OR; Folsom, CA | 0 days ago | [apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517) |
+| SemiAnalysis | AI Tokenomics Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 0 days ago | [apply](https://go.vansh.nyc/1TB) |
 | Seven Research | Machine Learning Engineer - Summer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
+| Skyworks | Test Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | United States | 1 day ago | [apply](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors) |
 | Starfish Space | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Tukwila, WA | 1 day ago | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
 | US Foods | Application Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Rosemont, IL; Remote | 1 day ago | [apply](https://go.vansh.nyc/1Tj) |
 | Amazon | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Francisco, CA | 2 days ago | [apply](https://amazon.jobs/en/jobs/10619681/software-engineering-intern) |
@@ -139,18 +143,18 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Pacific Defense | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Mukilteo, WA | 3 days ago | [apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
 | Pacific Defense | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Mukilteo, WA | 3 days ago | [apply](https://go.vansh.nyc/1S1) |
 | PayPal | New Grad 2027: Machine Learning Engineer 🆕 | Data/ML | New grad | 2027 | San Jose, CA | 3 days ago | [apply](https://go.vansh.nyc/1RZ) |
-| Podium Automation | Software Engineer Intern - Summer 2027 🆕 | SWE | Intern | Summer 2027 | New York, NY | 3 days ago | [apply](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true) |
-| Podium Automation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 3 days ago | [apply](https://go.vansh.nyc/1Rp) |
-| Podium Automation | Software Engineer Intern (Summer 2027) 🆕 | SWE | Intern | Summer 2027 | New York, NY | 3 days ago | [apply](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8) |
-| Podium Automation | Electrical Engineer Intern (Summer 2027) 🆕 | Tech | Intern | Summer 2027 | New York, NY | 3 days ago | [apply](https://jobs.ashbyhq.com/podium-automation/3350ce06-fbc8-41ad-9d72-06ee67929e0b) |
 
-_+307 more in the full list below._
+_+312 more in the full list below._
 
-## 📋 All open roles — newest first (10442)
+## 📋 All open roles — newest first (10459)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Capital Blue Cross | AI-Assisted Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Harrisburg, PA | 0 days ago | [apply](https://go.vansh.nyc/1Tx) |
+| Intel | GPU Compiler Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Hillsboro, OR; Folsom, CA | 0 days ago | [apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517) |
+| SemiAnalysis | AI Tokenomics Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 0 days ago | [apply](https://go.vansh.nyc/1TB) |
 | Seven Research | Machine Learning Engineer - Summer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
+| Skyworks | Test Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | United States | 1 day ago | [apply](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors) |
 | Starfish Space | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Tukwila, WA | 1 day ago | [apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
 | US Foods | Application Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Rosemont, IL; Remote | 1 day ago | [apply](https://go.vansh.nyc/1Tj) |
 | Amazon | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Francisco, CA | 2 days ago | [apply](https://amazon.jobs/en/jobs/10619681/software-engineering-intern) |
@@ -285,6 +289,7 @@ _+307 more in the full list below._
 | Starfish Space | Electrical Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Tukwila, WA | 3 days ago | [apply](https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true) |
 | Starkey | Systems Engineering Intern – Data Analytics 🆕 | SWE | Intern | ~Summer 2027 | Eden Prairie, MN | 3 days ago | [apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816) |
 | T-Mobile | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Frisco, TX; Overland Park, KS | 3 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028) |
+| TE Connectivity | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Middletown, PA | 3 days ago | [apply](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
 | Teradyne | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Tualatin, OR | 3 days ago | [apply](https://go.vansh.nyc/1SU) |
 | Texas Instruments | Product/Test Engineer Intern - Atd 🆕 | Tech | Intern | ~Summer 2027 | Dallas, TX | 3 days ago | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) |
 | The Andersons | AI Development Intern - Information Services 🆕 | Data/ML | Intern | ~Summer 2027 | Maumee, OH | 3 days ago | [apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472) |
@@ -445,13 +450,8 @@ _+307 more in the full list below._
 | Robinhood | Software Engineer Intern - iOS 🆕 | SWE | Intern | ~Summer 2027 | Menlo Park, CA | 5 days ago | [apply](https://boards.greenhouse.io/robinhood/jobs/8417735) |
 | Rodriguez Services | Full-Stack Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Remote; United States | 5 days ago | [apply](https://go.vansh.nyc/1NM) |
 | Scout AI | Software Engineer New Grad - Agent Harnessing 🆕 | SWE | New grad | ~Summer 2027 | Sunnyvale, CA | 5 days ago | [apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true) |
-| Scout AI | New Grad 2027: Software Engineer, Agent Harnessing 🆕 | SWE | New grad | 2027 | Sunnyvale, CA | 5 days ago | [apply](https://go.vansh.nyc/1Op) |
-| Shamrock Foods Company | Data Analytics Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Phoenix, AZ | 5 days ago | [apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
-| Shamrock Foods Company | Data Analytics Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Phoenix, AZ | 5 days ago | [apply](https://go.vansh.nyc/1Og) |
-| SharkNinja | Spring 2027: HR Operations & AI Intern 🆕 | Data/ML | Intern | Spring 2027 | Needham, MA, United States | 5 days ago | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006) |
-| SharkNinja | Applied AI & Analytics Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Needham, MA, United States | 5 days ago | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) |
 
-_Showing the newest 300 of 10442 — the complete, machine-readable set is in_ `listings.json`.
+_Showing the newest 300 of 10459 — the complete, machine-readable set is in_ `listings.json`.
 
 ## 🏢 Direct portals (no public API — apply on their sites)
 
@@ -463,9 +463,9 @@ _Showing the newest 300 of 10442 — the complete, machine-readable set is in_ `
 
 ### Data quality this run
 
-- **98.9%** of roles carry an exact posting timestamp from the source (10323/10442).
+- **98.9%** of roles carry an exact posting timestamp from the source (10340/10459).
 - **5.5%** come from a company's own board rather than a community feed.
-- **3877** duplicates merged, **18** near-duplicates collapsed.
+- **3897** duplicates merged, **18** near-duplicates collapsed.
 - **193** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
 
 <details><summary>24 source(s) returned 404 this run (token likely renamed)</summary>
