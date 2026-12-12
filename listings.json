@@ -1,28 +1,28 @@
 {
   "schema": 4,
-  "updated": "2026-12-12T06:53:05+00:00",
-  "count": 10873,
+  "updated": "2026-12-12T16:20:54+00:00",
+  "count": 10871,
   "metrics": {
-    "roles_open": 10873,
-    "roles_closed_tracked": 186,
-    "companies": 2178,
+    "roles_open": 10871,
+    "roles_closed_tracked": 195,
+    "companies": 2179,
     "sources_configured": 506,
     "sources_ok": 440,
     "sources_dead": 25,
     "sources_failed": 8,
     "by_level": {
-      "intern": 9411,
-      "new_grad": 1462
+      "intern": 9410,
+      "new_grad": 1461
     },
     "by_category": {
-      "Software Engineering": 5375,
-      "Data / ML / AI": 3511,
-      "Other Technical": 1534,
+      "Software Engineering": 5376,
+      "Data / ML / AI": 3506,
+      "Other Technical": 1536,
       "Product Management": 453
     },
     "by_source": {
-      "community": 10281,
-      "greenhouse": 243,
+      "community": 10288,
+      "greenhouse": 234,
       "ashby": 147,
       "workday": 53,
       "lever": 52,
@@ -33,32 +33,32 @@
       "Ashby": 3,
       "workable": 2
     },
-    "dates_trusted": 10753,
+    "dates_trusted": 10751,
     "dates_trusted_pct": 98.9,
-    "dates_known": 10870,
+    "dates_known": 10868,
     "dates_known_pct": 100.0,
     "dates_unknown": 3,
-    "terms_inferred": 9759,
-    "first_party": 566,
-    "first_party_pct": 5.2,
+    "terms_inferred": 9758,
+    "first_party": 557,
+    "first_party_pct": 5.1,
     "dedupe": {
-      "input": 8097,
+      "input": 8101,
       "merged": 3814,
       "near_dupes": 18,
-      "output": 4265
+      "output": 4269
     },
     "lifecycle": {
-      "new": 56,
+      "new": 7,
       "returning": 0,
-      "still_open": 4209,
-      "closed": 0,
+      "still_open": 4262,
+      "closed": 9,
       "reopened": 0
     },
     "filtered_out": {
-      "not_early_career": 40537,
-      "not_technical": 5573,
+      "not_early_career": 40511,
+      "not_technical": 5575,
       "non_us": 1279,
-      "undergrad:phd_required": 275,
+      "undergrad:phd_required": 271,
       "undergrad:masters_required": 77,
       "location_unknown": 67,
       "undergrad:graduate_students_only": 3,
@@ -408,7 +408,7 @@
     },
     "Cloudflare": {
       "status": "ok",
-      "count": 553,
+      "count": 551,
       "ats": "greenhouse"
     },
     "Notion": {
@@ -456,19 +456,19 @@
       "count": 0,
       "ats": "ashby"
     },
-    "Dropbox": {
-      "status": "ok",
-      "count": 91,
-      "ats": "greenhouse"
-    },
     "Replit": {
       "status": "ok",
       "count": 36,
       "ats": "ashby"
     },
+    "Dropbox": {
+      "status": "ok",
+      "count": 91,
+      "ats": "greenhouse"
+    },
     "Twilio": {
       "status": "ok",
-      "count": 109,
+      "count": 111,
       "ats": "greenhouse"
     },
     "Plaid": {
@@ -517,16 +517,16 @@
       "count": 146,
       "ats": "ashby"
     },
+    "Palantir": {
+      "status": "ok",
+      "count": 309,
+      "ats": "lever"
+    },
     "Postman": {
       "status": "not_found",
       "count": 0,
       "ats": "greenhouse",
       "error": "HTTP 404"
-    },
-    "Palantir": {
-      "status": "ok",
-      "count": 309,
-      "ats": "lever"
     },
     "Sierra": {
       "status": "ok",
@@ -594,12 +594,7 @@
       "count": 199,
       "ats": "greenhouse"
     },
-    "DRW": {
-      "status": "ok",
-      "count": 144,
-      "ats": "greenhouse"
-    },
-    "Boeing": {
+    "Adobe": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
@@ -611,20 +606,14 @@
       "ats": "workday",
       "error": "HTTP 429"
     },
-    "Adobe": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "workday",
-      "error": "HTTP 429"
+    "DRW": {
+      "status": "ok",
+      "count": 144,
+      "ats": "greenhouse"
     },
     "Virtu Financial": {
       "status": "ok",
       "count": 39,
-      "ats": "greenhouse"
-    },
-    "Flow Traders": {
-      "status": "ok",
-      "count": 43,
       "ats": "greenhouse"
     },
     "Workday": {
@@ -639,11 +628,10 @@
       "ats": "workday",
       "error": "HTTP 429"
     },
-    "Mastercard": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "workday",
-      "error": "HTTP 429"
+    "Flow Traders": {
+      "status": "ok",
+      "count": 43,
+      "ats": "greenhouse"
     },
     "Visa": {
       "status": "fetch_error",
@@ -666,26 +654,32 @@
       "count": 450,
       "ats": "greenhouse"
     },
-    "Fivetran": {
-      "status": "ok",
-      "count": 176,
-      "ats": "greenhouse"
-    },
-    "Samsung": {
+    "Mastercard": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
       "error": "HTTP 429"
     },
+    "Fivetran": {
+      "status": "ok",
+      "count": 176,
+      "ats": "greenhouse"
+    },
+    "Boeing": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "workday",
+      "error": "HTTP 429"
+    },
+    "Grafana Labs": {
+      "status": "ok",
+      "count": 119,
+      "ats": "greenhouse"
+    },
     "ElevenLabs": {
       "status": "ok",
       "count": 84,
       "ats": "ashby"
-    },
-    "Grafana Labs": {
-      "status": "ok",
-      "count": 123,
-      "ats": "greenhouse"
     },
     "Baseten": {
       "status": "ok",
@@ -698,25 +692,15 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Writer": {
-      "status": "ok",
-      "count": 49,
-      "ats": "ashby"
-    },
     "Carta": {
       "status": "ok",
       "count": 64,
       "ats": "greenhouse"
     },
-    "Decagon": {
+    "Writer": {
       "status": "ok",
-      "count": 88,
+      "count": 49,
       "ats": "ashby"
-    },
-    "Ubisoft": {
-      "status": "ok",
-      "count": 0,
-      "ats": "smartrecruiters"
     },
     "Marqeta": {
       "status": "not_found",
@@ -724,25 +708,41 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Crusoe": {
+    "Decagon": {
       "status": "ok",
-      "count": 263,
+      "count": 88,
       "ats": "ashby"
+    },
+    "Samsung": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "workday",
+      "error": "HTTP 429"
+    },
+    "Ubisoft": {
+      "status": "ok",
+      "count": 0,
+      "ats": "smartrecruiters"
     },
     "Betterment": {
       "status": "ok",
       "count": 19,
       "ats": "greenhouse"
     },
-    "Hex": {
+    "Crusoe": {
       "status": "ok",
-      "count": 45,
+      "count": 263,
       "ats": "ashby"
     },
     "Coursera": {
       "status": "ok",
       "count": 44,
       "ats": "greenhouse"
+    },
+    "Hex": {
+      "status": "ok",
+      "count": 45,
+      "ats": "ashby"
     },
     "Nextdoor": {
       "status": "ok",
@@ -1199,15 +1199,20 @@
       "count": 102,
       "ats": "greenhouse"
     },
-    "BigID": {
+    "Ro": {
       "status": "ok",
-      "count": 14,
-      "ats": "greenhouse"
+      "count": 54,
+      "ats": "lever"
     },
     "Insitro": {
       "status": "ok",
       "count": 14,
       "ats": "ashby"
+    },
+    "BigID": {
+      "status": "ok",
+      "count": 14,
+      "ats": "greenhouse"
     },
     "Osano": {
       "status": "ok",
@@ -1218,6 +1223,11 @@
       "status": "ok",
       "count": 66,
       "ats": "greenhouse"
+    },
+    "Salesforce": {
+      "status": "ok",
+      "count": 523,
+      "ats": "workday"
     },
     "Transmit Security": {
       "status": "ok",
@@ -1234,6 +1244,11 @@
       "count": 21,
       "ats": "greenhouse"
     },
+    "Aurora Solar": {
+      "status": "ok",
+      "count": 2,
+      "ats": "ashby"
+    },
     "Zocdoc": {
       "status": "ok",
       "count": 66,
@@ -1243,11 +1258,6 @@
       "status": "ok",
       "count": 14,
       "ats": "greenhouse"
-    },
-    "Aurora Solar": {
-      "status": "ok",
-      "count": 2,
-      "ats": "ashby"
     },
     "Komodo Health": {
       "status": "ok",
@@ -1273,11 +1283,6 @@
       "status": "ok",
       "count": 2,
       "ats": "greenhouse"
-    },
-    "Salesforce": {
-      "status": "ok",
-      "count": 522,
-      "ats": "workday"
     },
     "Formlabs": {
       "status": "ok",
@@ -1305,15 +1310,15 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "StockX": {
-      "status": "ok",
-      "count": 17,
-      "ats": "greenhouse"
-    },
     "Merge": {
       "status": "ok",
       "count": 18,
       "ats": "ashby"
+    },
+    "StockX": {
+      "status": "ok",
+      "count": 17,
+      "ats": "greenhouse"
     },
     "FourKites": {
       "status": "ok",
@@ -1341,29 +1346,34 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Lattice": {
-      "status": "ok",
-      "count": 7,
-      "ats": "greenhouse"
-    },
     "Vori": {
       "status": "ok",
       "count": 11,
       "ats": "ashby"
+    },
+    "Lattice": {
+      "status": "ok",
+      "count": 7,
+      "ats": "greenhouse"
     },
     "Culture Amp": {
       "status": "ok",
       "count": 18,
       "ats": "greenhouse"
     },
+    "Community · SimplifyJobs S2026": {
+      "status": "ok",
+      "count": 5045,
+      "ats": "community_listings"
+    },
     "Attentive": {
       "status": "ok",
       "count": 34,
       "ats": "greenhouse"
     },
-    "Community · SimplifyJobs S2026": {
+    "Community · vanshb03 S2027": {
       "status": "ok",
-      "count": 5047,
+      "count": 2700,
       "ats": "community_listings"
     },
     "Braze": {
@@ -1371,30 +1381,20 @@
       "count": 398,
       "ats": "greenhouse"
     },
-    "Community · vanshb03 S2027": {
-      "status": "ok",
-      "count": 2697,
-      "ats": "community_listings"
-    },
     "Iterable": {
       "status": "not_found",
       "count": 0,
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Ginkgo Bioworks": {
-      "status": "ok",
-      "count": 16,
-      "ats": "greenhouse"
-    },
     "Creatify": {
       "status": "ok",
       "count": 6,
       "ats": "ashby"
     },
-    "HomeLight": {
+    "Ginkgo Bioworks": {
       "status": "ok",
-      "count": 3,
+      "count": 16,
       "ats": "greenhouse"
     },
     "Espa Labs": {
@@ -1402,9 +1402,9 @@
       "count": 2,
       "ats": "ashby"
     },
-    "Epirus": {
+    "HomeLight": {
       "status": "ok",
-      "count": 44,
+      "count": 3,
       "ats": "greenhouse"
     },
     "Simular": {
@@ -1412,14 +1412,24 @@
       "count": 22,
       "ats": "ashby"
     },
-    "Vannevar Labs": {
+    "Epirus": {
       "status": "ok",
-      "count": 34,
+      "count": 44,
       "ats": "greenhouse"
     },
     "Serval": {
       "status": "ok",
       "count": 72,
+      "ats": "ashby"
+    },
+    "Vannevar Labs": {
+      "status": "ok",
+      "count": 34,
+      "ats": "greenhouse"
+    },
+    "Northwood Space": {
+      "status": "ok",
+      "count": 71,
       "ats": "ashby"
     },
     "Singularity 6": {
@@ -1428,9 +1438,9 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Northwood Space": {
+    "Collective": {
       "status": "ok",
-      "count": 71,
+      "count": 23,
       "ats": "ashby"
     },
     "CS Disco": {
@@ -1438,9 +1448,9 @@
       "count": 41,
       "ats": "greenhouse"
     },
-    "Collective": {
+    "Kognitos": {
       "status": "ok",
-      "count": 23,
+      "count": 3,
       "ats": "ashby"
     },
     "Butterfly Network": {
@@ -1448,12 +1458,7 @@
       "count": 15,
       "ats": "greenhouse"
     },
-    "SoloPulse": {
-      "status": "ok",
-      "count": 8,
-      "ats": "lever"
-    },
-    "Kognitos": {
+    "Junior AI": {
       "status": "ok",
       "count": 3,
       "ats": "ashby"
@@ -1463,9 +1468,9 @@
       "count": 21,
       "ats": "greenhouse"
     },
-    "Junior AI": {
+    "Spacial AI": {
       "status": "ok",
-      "count": 3,
+      "count": 6,
       "ats": "ashby"
     },
     "Cresta": {
@@ -1473,9 +1478,9 @@
       "count": 63,
       "ats": "greenhouse"
     },
-    "Spacial AI": {
+    "Fizz": {
       "status": "ok",
-      "count": 6,
+      "count": 4,
       "ats": "ashby"
     },
     "Apptronik": {
@@ -1483,9 +1488,9 @@
       "count": 77,
       "ats": "greenhouse"
     },
-    "Fizz": {
+    "Zettabyte Space": {
       "status": "ok",
-      "count": 4,
+      "count": 0,
       "ats": "ashby"
     },
     "True Anomaly": {
@@ -1493,9 +1498,9 @@
       "count": 204,
       "ats": "greenhouse"
     },
-    "Zettabyte Space": {
+    "Mercor": {
       "status": "ok",
-      "count": 0,
+      "count": 100,
       "ats": "ashby"
     },
     "Aquatic Capital Management": {
@@ -1503,24 +1508,14 @@
       "count": 9,
       "ats": "greenhouse"
     },
-    "Mercor": {
-      "status": "ok",
-      "count": 100,
-      "ats": "ashby"
-    },
-    "Nirmata": {
-      "status": "ok",
-      "count": 2,
-      "ats": "greenhouse"
-    },
     "Column": {
       "status": "ok",
       "count": 26,
       "ats": "ashby"
     },
-    "Haize Labs": {
+    "Nirmata": {
       "status": "ok",
-      "count": 6,
+      "count": 2,
       "ats": "greenhouse"
     },
     "Saronic": {
@@ -1533,9 +1528,14 @@
       "count": 81,
       "ats": "lever"
     },
-    "Muon Space": {
+    "SoloPulse": {
       "status": "ok",
-      "count": 118,
+      "count": 8,
+      "ats": "lever"
+    },
+    "Haize Labs": {
+      "status": "ok",
+      "count": 6,
       "ats": "greenhouse"
     },
     "Hadrian": {
@@ -1543,9 +1543,9 @@
       "count": 199,
       "ats": "ashby"
     },
-    "Gelber Group": {
+    "Muon Space": {
       "status": "ok",
-      "count": 14,
+      "count": 118,
       "ats": "greenhouse"
     },
     "Span": {
@@ -1553,29 +1553,29 @@
       "count": 38,
       "ats": "ashby"
     },
-    "Metronome": {
+    "Gelber Group": {
       "status": "ok",
-      "count": 0,
+      "count": 14,
       "ats": "greenhouse"
     },
     "Base Power": {
       "status": "ok",
-      "count": 210,
+      "count": 211,
       "ats": "ashby"
-    },
-    "K2 Space": {
-      "status": "ok",
-      "count": 247,
-      "ats": "greenhouse"
     },
     "Talos Trading": {
       "status": "ok",
       "count": 20,
       "ats": "ashby"
     },
-    "Ursa Major": {
+    "Metronome": {
       "status": "ok",
-      "count": 134,
+      "count": 0,
+      "ats": "greenhouse"
+    },
+    "K2 Space": {
+      "status": "ok",
+      "count": 247,
       "ats": "greenhouse"
     },
     "Togal.AI": {
@@ -1583,9 +1583,9 @@
       "count": 1,
       "ats": "ashby"
     },
-    "Oklo": {
+    "Ursa Major": {
       "status": "ok",
-      "count": 49,
+      "count": 134,
       "ats": "greenhouse"
     },
     "Clay": {
@@ -1593,9 +1593,9 @@
       "count": 57,
       "ats": "ashby"
     },
-    "Antora Energy": {
+    "Oklo": {
       "status": "ok",
-      "count": 46,
+      "count": 49,
       "ats": "greenhouse"
     },
     "Northslope Technologies": {
@@ -1603,9 +1603,9 @@
       "count": 0,
       "ats": "ashby"
     },
-    "Incident IQ": {
+    "Antora Energy": {
       "status": "ok",
-      "count": 2,
+      "count": 46,
       "ats": "greenhouse"
     },
     "Compa": {
@@ -1613,9 +1613,9 @@
       "count": 5,
       "ats": "ashby"
     },
-    "Freeform": {
+    "Incident IQ": {
       "status": "ok",
-      "count": 80,
+      "count": 2,
       "ats": "greenhouse"
     },
     "Sunday Robotics": {
@@ -1623,11 +1623,10 @@
       "count": 33,
       "ats": "ashby"
     },
-    "Hightouch": {
-      "status": "not_found",
-      "count": 0,
-      "ats": "greenhouse",
-      "error": "HTTP 404"
+    "Freeform": {
+      "status": "ok",
+      "count": 80,
+      "ats": "greenhouse"
     },
     "Reliable Robotics": {
       "status": "ok",
@@ -1639,6 +1638,12 @@
       "count": 10,
       "ats": "lever"
     },
+    "Hightouch": {
+      "status": "not_found",
+      "count": 0,
+      "ats": "greenhouse",
+      "error": "HTTP 404"
+    },
     "GrayMatter Robotics": {
       "status": "ok",
       "count": 16,
@@ -1649,15 +1654,15 @@
       "count": 15,
       "ats": "greenhouse"
     },
-    "Enterpret": {
-      "status": "ok",
-      "count": 16,
-      "ats": "greenhouse"
-    },
     "Charge Robotics": {
       "status": "ok",
       "count": 14,
       "ats": "ashby"
+    },
+    "Enterpret": {
+      "status": "ok",
+      "count": 16,
+      "ats": "greenhouse"
     },
     "Coverdash": {
       "status": "ok",
@@ -1674,11 +1679,6 @@
       "count": 9,
       "ats": "ashby"
     },
-    "Ro": {
-      "status": "ok",
-      "count": 54,
-      "ats": "lever"
-    },
     "The Nuclear Company": {
       "status": "ok",
       "count": 56,
@@ -1694,14 +1694,14 @@
       "count": 35,
       "ats": "ashby"
     },
+    "PlusAI": {
+      "status": "ok",
+      "count": 42,
+      "ats": "lever"
+    },
     "Rilla": {
       "status": "ok",
       "count": 26,
-      "ats": "ashby"
-    },
-    "Podium Automation": {
-      "status": "ok",
-      "count": 12,
       "ats": "ashby"
     },
     "SpreeAI": {
@@ -1709,9 +1709,9 @@
       "count": 0,
       "ats": "rippling"
     },
-    "Genesis Molecular AI": {
+    "Podium Automation": {
       "status": "ok",
-      "count": 9,
+      "count": 12,
       "ats": "ashby"
     },
     "pony.ai": {
@@ -1724,19 +1724,29 @@
       "count": 12,
       "ats": "greenhouse"
     },
-    "GigaML": {
-      "status": "ok",
-      "count": 32,
-      "ats": "ashby"
-    },
     "Canva": {
       "status": "ok",
       "count": 40,
       "ats": "smartrecruiters"
     },
+    "Genesis Molecular AI": {
+      "status": "ok",
+      "count": 9,
+      "ats": "ashby"
+    },
     "Seven Research": {
       "status": "ok",
       "count": 16,
+      "ats": "greenhouse"
+    },
+    "GigaML": {
+      "status": "ok",
+      "count": 32,
+      "ats": "ashby"
+    },
+    "SpaceX": {
+      "status": "ok",
+      "count": 3479,
       "ats": "greenhouse"
     },
     "Lightspark": {
@@ -1744,9 +1754,9 @@
       "count": 8,
       "ats": "ashby"
     },
-    "SpaceX": {
+    "Appian": {
       "status": "ok",
-      "count": 3479,
+      "count": 150,
       "ats": "greenhouse"
     },
     "Mach Industries": {
@@ -1755,9 +1765,9 @@
       "ats": "ashby",
       "error": "HTTP 404"
     },
-    "Appian": {
+    "Walleye Capital": {
       "status": "ok",
-      "count": 150,
+      "count": 0,
       "ats": "greenhouse"
     },
     "Mercator": {
@@ -1765,20 +1775,10 @@
       "count": 5,
       "ats": "ashby"
     },
-    "Walleye Capital": {
-      "status": "ok",
-      "count": 0,
-      "ats": "greenhouse"
-    },
     "kos.ai": {
       "status": "ok",
       "count": 5,
       "ats": "ashby"
-    },
-    "PlusAI": {
-      "status": "ok",
-      "count": 42,
-      "ats": "lever"
     },
     "Neuralink": {
       "status": "ok",
@@ -1810,35 +1810,35 @@
       "count": 21,
       "ats": "ashby"
     },
+    "Skydio": {
+      "status": "ok",
+      "count": 189,
+      "ats": "ashby"
+    },
     "Xsolla": {
       "status": "ok",
       "count": 181,
       "ats": "lever"
     },
-    "Diversified Automation": {
+    "Western Digital": {
       "status": "ok",
-      "count": 5,
-      "ats": "lever"
-    },
-    "Skydio": {
-      "status": "ok",
-      "count": 189,
-      "ats": "ashby"
+      "count": 358,
+      "ats": "smartrecruiters"
     },
     "Persona AI": {
       "status": "ok",
       "count": 35,
       "ats": "ashby"
     },
+    "Diversified Automation": {
+      "status": "ok",
+      "count": 5,
+      "ats": "lever"
+    },
     "Etched.ai": {
       "status": "ok",
       "count": 122,
       "ats": "ashby"
-    },
-    "Western Digital": {
-      "status": "ok",
-      "count": 359,
-      "ats": "smartrecruiters"
     },
     "HPR (Hyannis Port Research)": {
       "status": "ok",
@@ -1855,26 +1855,26 @@
       "count": 19,
       "ats": "greenhouse"
     },
+    "LinkedIn": {
+      "status": "ok",
+      "count": 228,
+      "ats": "smartrecruiters"
+    },
     "Atomic Semi": {
       "status": "not_found",
       "count": 0,
       "ats": "ashby",
       "error": "HTTP 404"
     },
-    "LinkedIn": {
+    "Bosch": {
       "status": "ok",
-      "count": 229,
+      "count": 1000,
       "ats": "smartrecruiters"
     },
     "Terranova": {
       "status": "ok",
       "count": 11,
       "ats": "ashby"
-    },
-    "Bosch": {
-      "status": "ok",
-      "count": 1000,
-      "ats": "smartrecruiters"
     },
     "Mobius Renewables": {
       "status": "ok",
@@ -1931,15 +1931,15 @@
       "count": 47,
       "ats": "ashby"
     },
-    "Veeam Software": {
-      "status": "ok",
-      "count": 204,
-      "ats": "greenhouse"
-    },
     "Magnet Forensics": {
       "status": "ok",
       "count": 31,
       "ats": "lever"
+    },
+    "Veeam Software": {
+      "status": "ok",
+      "count": 203,
+      "ats": "greenhouse"
     },
     "Heliux": {
       "status": "ok",
@@ -1956,6 +1956,11 @@
       "count": 0,
       "ats": "workable"
     },
+    "Multiply Labs": {
+      "status": "ok",
+      "count": 15,
+      "ats": "lever"
+    },
     "Anthelion Capital": {
       "status": "ok",
       "count": 1,
@@ -1965,11 +1970,6 @@
       "status": "ok",
       "count": 12,
       "ats": "greenhouse"
-    },
-    "Multiply Labs": {
-      "status": "ok",
-      "count": 15,
-      "ats": "lever"
     },
     "Turabify": {
       "status": "ok",
@@ -2001,6 +2001,11 @@
       "count": 60,
       "ats": "workable"
     },
+    "NBCUniversal": {
+      "status": "ok",
+      "count": 445,
+      "ats": "smartrecruiters"
+    },
     "StudyFetch": {
       "status": "ok",
       "count": 0,
@@ -2011,21 +2016,10 @@
       "count": 19,
       "ats": "greenhouse"
     },
-    "NBCUniversal": {
-      "status": "ok",
-      "count": 447,
-      "ats": "smartrecruiters"
-    },
     "Brio Water Technology": {
       "status": "ok",
       "count": 0,
       "ats": "rippling"
-    },
-    "Cirrus Logic": {
-      "status": "not_found",
-      "count": 0,
-      "ats": "lever",
-      "error": "HTTP 404"
     },
     "Phonely": {
       "status": "ok",
@@ -2047,11 +2041,6 @@
       "count": 15,
       "ats": "ashby"
     },
-    "HyperLight": {
-      "status": "ok",
-      "count": 13,
-      "ats": "workable"
-    },
     "SK Hynix Memory Solution": {
       "status": "ok",
       "count": 25,
@@ -2061,6 +2050,17 @@
       "status": "ok",
       "count": 69,
       "ats": "lever"
+    },
+    "Cirrus Logic": {
+      "status": "not_found",
+      "count": 0,
+      "ats": "lever",
+      "error": "HTTP 404"
+    },
+    "HyperLight": {
+      "status": "ok",
+      "count": 13,
+      "ats": "workable"
     },
     "Droyd Robotics": {
       "status": "ok",
@@ -2079,7 +2079,7 @@
     },
     "Cohere": {
       "status": "ok",
-      "count": 114,
+      "count": 116,
       "ats": "ashby"
     },
     "Chicago Trading Company": {
@@ -2097,6 +2097,11 @@
       "count": 17,
       "ats": "greenhouse"
     },
+    "Kepler Communications": {
+      "status": "ok",
+      "count": 15,
+      "ats": "lever"
+    },
     "Tacit": {
       "status": "ok",
       "count": 10,
@@ -2106,11 +2111,6 @@
       "status": "ok",
       "count": 28,
       "ats": "greenhouse"
-    },
-    "Kepler Communications": {
-      "status": "ok",
-      "count": 15,
-      "ats": "lever"
     },
     "Denari": {
       "status": "ok",
@@ -2301,15 +2301,15 @@
       "count": 12,
       "ats": "ashby"
     },
-    "Evolver": {
-      "status": "ok",
-      "count": 14,
-      "ats": "greenhouse"
-    },
     "Institute of Foundation Models": {
       "status": "ok",
       "count": 48,
       "ats": "lever"
+    },
+    "Evolver": {
+      "status": "ok",
+      "count": 14,
+      "ats": "greenhouse"
     },
     "1X": {
       "status": "ok",
@@ -2361,6 +2361,11 @@
       "count": 17,
       "ats": "ashby"
     },
+    "Fluxergy": {
+      "status": "ok",
+      "count": 8,
+      "ats": "lever"
+    },
     "Quadric": {
       "status": "ok",
       "count": 0,
@@ -2377,16 +2382,6 @@
       "count": 7,
       "ats": "ashby"
     },
-    "Reply": {
-      "status": "ok",
-      "count": 38,
-      "ats": "lever"
-    },
-    "Fluxergy": {
-      "status": "ok",
-      "count": 8,
-      "ats": "lever"
-    },
     "InfiniteQuant": {
       "status": "ok",
       "count": 3,
@@ -2397,55 +2392,60 @@
       "count": 43,
       "ats": "ashby"
     },
+    "Lawrence Livermore National Laboratory (LLNL)": {
+      "status": "ok",
+      "count": 191,
+      "ats": "smartrecruiters"
+    },
     "Eluvio": {
       "status": "ok",
       "count": 2,
       "ats": "workable"
-    },
-    "Lawrence Livermore National Laboratory (LLNL)": {
-      "status": "ok",
-      "count": 192,
-      "ats": "smartrecruiters"
     },
     "Hiverge": {
       "status": "ok",
       "count": 8,
       "ats": "ashby"
     },
-    "Al Warren Oil Company": {
-      "status": "ok",
-      "count": 0,
-      "ats": "workable"
-    },
     "Acceldata": {
       "status": "ok",
       "count": 43,
       "ats": "lever"
     },
-    "Intuitive Surgical": {
+    "Al Warren Oil Company": {
       "status": "ok",
-      "count": 867,
-      "ats": "smartrecruiters"
+      "count": 0,
+      "ats": "workable"
     },
     "Meshy": {
       "status": "ok",
       "count": 20,
       "ats": "ashby"
     },
-    "Workato": {
+    "Intuitive Surgical": {
       "status": "ok",
-      "count": 52,
-      "ats": "greenhouse"
+      "count": 865,
+      "ats": "smartrecruiters"
     },
     "Rainmaker": {
       "status": "ok",
       "count": 22,
       "ats": "lever"
     },
+    "Workato": {
+      "status": "ok",
+      "count": 52,
+      "ats": "greenhouse"
+    },
     "Sweatpals": {
       "status": "ok",
       "count": 3,
       "ats": "ashby"
+    },
+    "Cloudforce": {
+      "status": "ok",
+      "count": 4,
+      "ats": "lever"
     },
     "Omnis": {
       "status": "ok",
@@ -2456,11 +2456,6 @@
       "status": "ok",
       "count": 162,
       "ats": "greenhouse"
-    },
-    "Cloudforce": {
-      "status": "ok",
-      "count": 4,
-      "ats": "lever"
     },
     "Tessera Labs": {
       "status": "ok",
@@ -2507,6 +2502,11 @@
       "count": 12,
       "ats": "ashby"
     },
+    "Homebase": {
+      "status": "ok",
+      "count": 17,
+      "ats": "ashby"
+    },
     "Codeage": {
       "status": "ok",
       "count": 3,
@@ -2517,14 +2517,14 @@
       "count": 8,
       "ats": "greenhouse"
     },
-    "Homebase": {
-      "status": "ok",
-      "count": 17,
-      "ats": "ashby"
-    },
     "Blockhouse": {
       "status": "ok",
       "count": 2,
+      "ats": "ashby"
+    },
+    "Poshmark": {
+      "status": "ok",
+      "count": 27,
       "ats": "ashby"
     },
     "Barkback": {
@@ -2532,20 +2532,15 @@
       "count": 6,
       "ats": "smartrecruiters"
     },
-    "Poshmark": {
-      "status": "ok",
-      "count": 27,
-      "ats": "ashby"
-    },
-    "Smiths Detection": {
-      "status": "ok",
-      "count": 594,
-      "ats": "smartrecruiters"
-    },
     "Output Biosciences": {
       "status": "ok",
       "count": 8,
       "ats": "ashby"
+    },
+    "Smiths Detection": {
+      "status": "ok",
+      "count": 595,
+      "ats": "smartrecruiters"
     },
     "MCG Health": {
       "status": "ok",
@@ -2557,16 +2552,6 @@
       "count": 30,
       "ats": "ashby"
     },
-    "RESPEC": {
-      "status": "ok",
-      "count": 152,
-      "ats": "smartrecruiters"
-    },
-    "Community · SimplifyJobs New-Grad": {
-      "status": "ok",
-      "count": 3072,
-      "ats": "community_listings"
-    },
     "Internship": {
       "status": "ok",
       "count": 11,
@@ -2577,9 +2562,14 @@
       "count": 69,
       "ats": "lever"
     },
-    "Community · vanshb03 New-Grad 2026": {
+    "RESPEC": {
       "status": "ok",
-      "count": 907,
+      "count": 152,
+      "ats": "smartrecruiters"
+    },
+    "Community · SimplifyJobs New-Grad": {
+      "status": "ok",
+      "count": 3056,
       "ats": "community_listings"
     },
     "Tilde Research": {
@@ -2588,9 +2578,9 @@
       "ats": "ashby",
       "error": "HTTP 404"
     },
-    "Community · SimplifyJobs S2027": {
+    "Community · vanshb03 New-Grad 2026": {
       "status": "ok",
-      "count": 5047,
+      "count": 907,
       "ats": "community_listings"
     },
     "Fundwell": {
@@ -2598,10 +2588,20 @@
       "count": 6,
       "ats": "ashby"
     },
+    "Community · SimplifyJobs S2027": {
+      "status": "ok",
+      "count": 5045,
+      "ats": "community_listings"
+    },
     "HCompany": {
       "status": "ok",
       "count": 28,
       "ats": "ashby"
+    },
+    "Reply": {
+      "status": "ok",
+      "count": 38,
+      "ats": "lever"
     },
     "Bree": {
       "status": "ok",
@@ -2635,6 +2635,70 @@
     }
   },
   "listings": [
+    {
+      "company": "Oracle",
+      "title": "Platform Software Engineer Intern",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs New-Grad",
+      "location": "United States",
+      "posted": {
+        "value": "2026-12-12",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "f24645a1-ab9d-4fd5-8bbe-dd84d887feaa",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "location_display": "United States",
+      "is_remote": false,
+      "canonical_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Oracle",
+      "title": "Application Software Engineer New Grad Intern",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs New-Grad",
+      "location": "United States",
+      "posted": {
+        "value": "2026-12-12",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "59caea59-bda5-463f-87d3-5482d5221d4f",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "location_display": "United States",
+      "is_remote": false,
+      "canonical_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
     {
       "company": "Pinterest",
       "title": "Product Manager Intern 2027 (USA)",
@@ -5813,6 +5877,38 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "City of New York",
+      "title": "Business Analyst Intern, QA College Aide",
+      "url": "https://go.vansh.nyc/1YJ",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "New York, NY",
+      "posted": {
+        "value": "2026-12-10",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "7f62be33-43b9-4e2a-864c-0e4b6fb3be30",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Other Technical",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/1YJ",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "location_display": "New York, NY",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/1YJ",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
       "misses": 0,
       "status": "open"
     },
@@ -14619,6 +14715,38 @@
     {
       "company": "Northrop Grumman",
       "title": "AI and Data Analyst Intern",
+      "url": "https://go.vansh.nyc/1UI",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Falls Church, VA",
+      "posted": {
+        "value": "2026-12-07",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "f80fdda6-e4cd-4ae5-a570-194d4b432350",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/1UI",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-12",
+      "location_display": "Falls Church, VA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/1UI",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Northrop Grumman",
+      "title": "AI and Data Analyst Intern",
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262",
       "source": "community",
       "source_name": "Community · SimplifyJobs S2026",
@@ -14651,48 +14779,6 @@
         }
       ],
       "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "Northrop Grumman",
-      "title": "AI and Data Analyst Intern",
-      "url": "https://go.vansh.nyc/1UI",
-      "source": "community",
-      "source_name": "Community · vanshb03 S2027",
-      "location": "Falls Church, VA",
-      "posted": {
-        "value": "2026-12-07",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "f80fdda6-e4cd-4ae5-a570-194d4b432350",
-      "remote": null,
-      "department": "Summer",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://go.vansh.nyc/1UI",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "location_display": "Falls Church, VA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/1UI",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262"
-        }
-      ],
-      "health_key": "vanshb03 S2027",
       "misses": 0,
       "status": "open"
     },
@@ -19721,6 +19807,70 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Cantor Fitzgerald",
+      "title": "FPGA Technology Intern",
+      "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "NYC",
+      "posted": {
+        "value": "2026-12-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "6f84c9e5-41a6-406f-b76d-7ffb73c6719c",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Other Technical",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "location_display": "New York, NY",
+      "is_remote": false,
+      "canonical_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Cantor Fitzgerald",
+      "title": "FPGA Technology Intern",
+      "url": "https://go.vansh.nyc/1YL",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "New York, NY",
+      "posted": {
+        "value": "2026-12-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "176f95fb-320d-4dd8-b1f1-c4d28761e3a8",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Other Technical",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/1YL",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "location_display": "New York, NY",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/1YL",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
       "misses": 0,
       "status": "open"
     },
@@ -39148,7 +39298,7 @@
       "level": "intern",
       "identity": "url:https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200?ats=successfactors",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "location_display": "United States",
       "is_remote": false,
       "canonical_url": "https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200?ats=successfactors",
@@ -55668,52 +55818,6 @@
       ],
       "health_key": "Anduril",
       "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "Atoms",
-      "title": "AI Researcher - New Grad (BS/MS)",
-      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8948844002",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · Atoms",
-      "location": "San Francisco, CA",
-      "posted": {
-        "value": "2026-11-17",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "8948844002",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "new_grad",
-      "identity": "url:https://job-boards.greenhouse.io/cssmerge/jobs/8948844002",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
-      "location_display": "San Francisco, CA",
-      "is_remote": false,
-      "canonical_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8948844002",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs New-Grad",
-          "url": "https://job-boards.greenhouse.io/atoms/jobs/8948841002"
-        },
-        {
-          "source": "Community · SimplifyJobs New-Grad",
-          "url": "https://job-boards.greenhouse.io/atoms/jobs/8924635002"
-        },
-        {
-          "source": "Community · SimplifyJobs New-Grad",
-          "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8948819002"
-        }
-      ],
-      "health_key": "Atoms",
-      "misses": 1,
       "status": "open"
     },
     {
@@ -78246,6 +78350,38 @@
     },
     {
       "company": "WEP Clinical",
+      "title": "IT Intern, AI & Transformation",
+      "url": "https://go.vansh.nyc/1JR",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Morrisville, NC",
+      "posted": {
+        "value": "2026-11-10",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "f0f7ff4f-41c3-4eb1-9cb4-cd65799c07a2",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/1JR",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-12",
+      "location_display": "Morrisville, NC",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/1JR",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "WEP Clinical",
       "title": "IT Intern: AI & Transformation",
       "url": "https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply",
       "source": "community",
@@ -78279,48 +78415,6 @@
         }
       ],
       "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "WEP Clinical",
-      "title": "IT Intern, AI & Transformation",
-      "url": "https://go.vansh.nyc/1JR",
-      "source": "community",
-      "source_name": "Community · vanshb03 S2027",
-      "location": "Morrisville, NC",
-      "posted": {
-        "value": "2026-11-10",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "f0f7ff4f-41c3-4eb1-9cb4-cd65799c07a2",
-      "remote": null,
-      "department": "Summer",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://go.vansh.nyc/1JR",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-08",
-      "location_display": "Morrisville, NC",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/1JR",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply"
-        }
-      ],
-      "health_key": "vanshb03 S2027",
       "misses": 0,
       "status": "open"
     },
@@ -130700,6 +130794,38 @@
     },
     {
       "company": "Skyworks",
+      "title": "Digital Systems Engineering Intern",
+      "url": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "United States",
+      "posted": {
+        "value": "2026-10-28",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "1f106c83-8f75-413f-8c8a-c60c0dcadf47",
+      "remote": null,
+      "department": "N/A",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500?ats=successfactors",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-12",
+      "location_display": "United States",
+      "is_remote": false,
+      "canonical_url": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500?ats=successfactors",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Skyworks",
       "title": "Product Management Intern",
       "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700/?ats=successfactors",
       "source": "community",
@@ -130724,38 +130850,6 @@
       "location_display": "United States",
       "is_remote": false,
       "canonical_url": "https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700?ats=successfactors",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "Skyworks",
-      "title": "Digital Systems Engineering Intern",
-      "url": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "United States",
-      "posted": {
-        "value": "2026-10-28",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "1f106c83-8f75-413f-8c8a-c60c0dcadf47",
-      "remote": null,
-      "department": "N/A",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500?ats=successfactors",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
-      "location_display": "United States",
-      "is_remote": false,
-      "canonical_url": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500?ats=successfactors",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
@@ -132430,48 +132524,6 @@
       ],
       "health_key": "vanshb03 S2027",
       "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "Atoms",
-      "title": "AI Research Intern (BS/MS)",
-      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · Atoms",
-      "location": "Mountain View, CA",
-      "posted": {
-        "value": "2026-10-27",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "8919606002",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
-      "location_display": "Mountain View, CA",
-      "is_remote": false,
-      "canonical_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://job-boards.greenhouse.io/atoms/jobs/8919596002"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://job-boards.greenhouse.io/atoms/jobs/8919596002"
-        }
-      ],
-      "health_key": "Atoms",
-      "misses": 1,
       "status": "open"
     },
     {
@@ -157908,48 +157960,6 @@
       ],
       "health_key": "SimplifyJobs S2026",
       "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "Anduril",
-      "title": "2027 Finance Data Analyst Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007?gh_jid=5269977007",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · Anduril",
-      "location": "Costa Mesa, California, United States",
-      "posted": {
-        "value": "2026-10-20",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "5269977007",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "intern",
-      "identity": "url:https://boards.greenhouse.io/andurilindustries/jobs/5269977007?gh_jid=5269977007",
-      "first_seen": "2026-10-21",
-      "last_seen": "2026-12-11",
-      "location_display": "Costa Mesa, California, United States",
-      "is_remote": false,
-      "canonical_url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007?gh_jid=5269977007",
-      "term_inferred": false,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007"
-        }
-      ],
-      "health_key": "Anduril",
-      "misses": 1,
       "status": "open"
     },
     {
@@ -201087,48 +201097,6 @@
       "status": "open"
     },
     {
-      "company": "Atoms",
-      "title": "Electrical Engineering Intern",
-      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8869098002",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · Atoms",
-      "location": "San Francisco, CA",
-      "posted": {
-        "value": "2026-10-05",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "8869098002",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Other Technical",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://job-boards.greenhouse.io/cssmerge/jobs/8869098002",
-      "first_seen": "2026-10-05",
-      "last_seen": "2026-12-11",
-      "location_display": "San Francisco, CA",
-      "is_remote": false,
-      "canonical_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8869098002",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://job-boards.greenhouse.io/atoms/jobs/8869094002"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://job-boards.greenhouse.io/atoms/jobs/8869094002"
-        }
-      ],
-      "health_key": "Atoms",
-      "misses": 1,
-      "status": "open"
-    },
-    {
       "company": "Autodesk",
       "title": "Research Intern - Multimodal AI for Human Experience",
       "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Boston-MA-USA/PhD-Researcher--Multimodal-AI-for-Human-Experience_26WD101433-1",
@@ -205358,38 +205326,6 @@
     },
     {
       "company": "General Motors",
-      "title": "Software Engineer Intern - AV/AI Platform",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Sunnyvale, CA; Warren, MI",
-      "posted": {
-        "value": "2026-10-02",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "93b4a798-697c-42d2-a104-cda1bb152b83",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-      "first_seen": "2026-10-03",
-      "last_seen": "2026-12-12",
-      "location_display": "Sunnyvale, CA; Warren, MI",
-      "is_remote": false,
-      "canonical_url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "General Motors",
       "title": "Machine Learning Engineer Intern, AV/AI Platform",
       "url": "https://go.vansh.nyc/1sp",
       "source": "community",
@@ -205417,6 +205353,38 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "General Motors",
+      "title": "Software Engineer Intern - AV/AI Platform",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Sunnyvale, CA; Warren, MI",
+      "posted": {
+        "value": "2026-10-02",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "93b4a798-697c-42d2-a104-cda1bb152b83",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
+      "first_seen": "2026-10-03",
+      "last_seen": "2026-12-12",
+      "location_display": "Sunnyvale, CA; Warren, MI",
+      "is_remote": false,
+      "canonical_url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
     },
@@ -231216,7 +231184,7 @@
       "level": "intern",
       "identity": "url:https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537",
       "first_seen": "2026-09-22",
-      "last_seen": "2026-10-30",
+      "last_seen": "2026-12-12",
       "location_display": "Irvine, CA; Santa Clara, CA",
       "is_remote": false,
       "canonical_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537",
@@ -234950,38 +234918,6 @@
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
       "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "XPENG Motors",
-      "title": "AI Research Intern – Predictive World Model",
-      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · XPENG Motors",
-      "location": "Santa Clara, CA",
-      "posted": {
-        "value": "2026-09-18",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "8819001002",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002",
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-12-11",
-      "location_display": "Santa Clara, CA",
-      "is_remote": false,
-      "canonical_url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "XPENG Motors",
-      "misses": 1,
       "status": "open"
     },
     {
@@ -249011,7 +248947,7 @@
       "level": "intern",
       "identity": "url:https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-(Jan-June-2027)-CA-95035/1429765300?ats=successfactors",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "location_display": "Milpitas, CA",
       "is_remote": false,
       "canonical_url": "https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-(Jan-June-2027)-CA-95035/1429765300?ats=successfactors",
@@ -311293,7 +311229,7 @@
       "level": "intern",
       "identity": "url:https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600?ats=successfactors",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "location_display": "Hillsboro, OR",
       "is_remote": false,
       "canonical_url": "https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600?ats=successfactors",
@@ -340252,70 +340188,6 @@
     },
     {
       "company": "Jump Trading",
-      "title": "Campus AI Research Engineer (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8052281",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · Jump Trading",
-      "location": "Chicago; New York",
-      "posted": {
-        "value": "2026-07-08",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "8052281",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://www.jumptrading.com/hr/job?gh_jid=8052281",
-      "first_seen": "2026-08-06",
-      "last_seen": "2026-12-11",
-      "location_display": "Chicago, IL; New York, NY",
-      "is_remote": false,
-      "canonical_url": "https://www.jumptrading.com/hr/job?gh_jid=8052281",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "Jump Trading",
-      "misses": 1,
-      "status": "open"
-    },
-    {
-      "company": "Jump Trading",
-      "title": "Campus AI Research Engineer – Research Automation (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8052351",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · Jump Trading",
-      "location": "Chicago; New York",
-      "posted": {
-        "value": "2026-07-08",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "8052351",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://www.jumptrading.com/hr/job?gh_jid=8052351",
-      "first_seen": "2026-08-06",
-      "last_seen": "2026-12-11",
-      "location_display": "Chicago, IL; New York, NY",
-      "is_remote": false,
-      "canonical_url": "https://www.jumptrading.com/hr/job?gh_jid=8052351",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "Jump Trading",
-      "misses": 1,
-      "status": "open"
-    },
-    {
-      "company": "Jump Trading",
       "title": "AI Research Engineer Intern - Research Automation",
       "url": "https://boards.greenhouse.io/embed/job_app?token=8052351",
       "source": "community",
@@ -348916,38 +348788,6 @@
       "status": "open"
     },
     {
-      "company": "XPENG Motors",
-      "title": "AI Infra Onboard Performance Intern",
-      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8581353002",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · XPENG Motors",
-      "location": "Santa Clara, CA",
-      "posted": {
-        "value": "2026-06-06",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "8581353002",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://job-boards.greenhouse.io/xpengmotors/jobs/8581353002",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-11",
-      "location_display": "Santa Clara, CA",
-      "is_remote": false,
-      "canonical_url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8581353002",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "XPENG Motors",
-      "misses": 1,
-      "status": "open"
-    },
-    {
       "company": "Zipline",
       "title": "Embedded Software Engineer Intern",
       "url": "https://www.zipline.com/careers?gh_jid=7765240003#open-roles",
@@ -349175,6 +349015,38 @@
       "location_display": "Remote (US)",
       "is_remote": true,
       "canonical_url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Data-Science---AI-Document-Understanding--Co-op_R003371",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "ByteDance",
+      "title": "AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program",
+      "url": "https://jobs.bytedance.com/en/position/7629159699020024069/detail",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-06-04",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "1ec0a2b6-2cc9-4667-b452-854d4f0c6865",
+      "remote": null,
+      "department": "Fall 2026",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://jobs.bytedance.com/en/position/7629159699020024069/detail",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://jobs.bytedance.com/en/position/7629159699020024069/detail",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
@@ -349733,6 +349605,16 @@
       "canonical_url": "https://jobs.bytedance.com/en/position/7629209876845398277/detail",
       "term_inferred": true,
       "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://jobs.bytedance.com/en/position/7629159746370406661/detail"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://jobs.bytedance.com/en/position/7629159746370406661/detail"
+        }
+      ],
       "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
@@ -355458,6 +355340,38 @@
       "status": "open"
     },
     {
+      "company": "ByteDance",
+      "title": "Research Scientist Intern - Multiple Teams",
+      "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-04-21",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "13994ae1-e484-4b8d-857a-36fdc5cddde3",
+      "remote": null,
+      "department": "N/A",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://jobs.bytedance.com/en/position/7629483617265289525/detail",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
       "company": "Fortinet",
       "title": "AI Intern",
       "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22741",
@@ -356461,16 +356375,6 @@
       "canonical_url": "https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003",
       "term_inferred": true,
       "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://boards.greenhouse.io/neuralink/jobs/7702527003"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://boards.greenhouse.io/neuralink/jobs/7702527003"
-        }
-      ],
       "health_key": "Neuralink",
       "misses": 0,
       "status": "open"
@@ -356857,38 +356761,6 @@
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
       "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "Eulerity",
-      "title": "Mobile iOS Developer Intern",
-      "url": "https://job-boards.greenhouse.io/eulerity/jobs/4671025006",
-      "source": "greenhouse",
-      "source_name": "Greenhouse · Eulerity",
-      "location": "New York, New York",
-      "posted": {
-        "value": "2026-04-07",
-        "precision": "exact",
-        "field": "first_published"
-      },
-      "ats_job_id": "4671025006",
-      "remote": null,
-      "department": "",
-      "is_first_party": true,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://job-boards.greenhouse.io/eulerity/jobs/4671025006",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-11",
-      "location_display": "New York, New York",
-      "is_remote": false,
-      "canonical_url": "https://job-boards.greenhouse.io/eulerity/jobs/4671025006",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "Eulerity",
-      "misses": 1,
       "status": "open"
     },
     {
@@ -371446,7 +371318,7 @@
       "source_name": "Workday · Salesforce",
       "location": "California - San Francisco; Washington - Bellevue",
       "posted": {
-        "value": "2026-12-11",
+        "value": "2026-12-10",
         "precision": "approximate",
         "field": "postedOn"
       },
@@ -372829,7 +372701,7 @@
       "location": "California - San Francisco; California - Palo Alto; New York - New York; Washington - Seattle; Washington - Bellevue; Texas - Dallas; Indiana - Indianapolis",
       "posted": {
         "value": "2026-11-12",
-        "precision": "approximate",
+        "precision": "at_least",
         "field": "postedOn"
       },
       "ats_job_id": "JR368047",
@@ -374600,6 +374472,347 @@
     }
   ],
   "closed": [
+    {
+      "company": "Atoms",
+      "title": "AI Researcher - New Grad (BS/MS)",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8948844002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · Atoms",
+      "location": "San Francisco, CA",
+      "posted": {
+        "value": "2026-11-17",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "8948844002",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "new_grad",
+      "identity": "url:https://job-boards.greenhouse.io/cssmerge/jobs/8948844002",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-11",
+      "location_display": "San Francisco, CA",
+      "is_remote": false,
+      "canonical_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8948844002",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs New-Grad",
+          "url": "https://job-boards.greenhouse.io/atoms/jobs/8948841002"
+        },
+        {
+          "source": "Community · SimplifyJobs New-Grad",
+          "url": "https://job-boards.greenhouse.io/atoms/jobs/8924635002"
+        },
+        {
+          "source": "Community · SimplifyJobs New-Grad",
+          "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8948819002"
+        }
+      ],
+      "health_key": "Atoms",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
+    {
+      "company": "Atoms",
+      "title": "AI Research Intern (BS/MS)",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · Atoms",
+      "location": "Mountain View, CA",
+      "posted": {
+        "value": "2026-10-27",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "8919606002",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-12-11",
+      "location_display": "Mountain View, CA",
+      "is_remote": false,
+      "canonical_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://job-boards.greenhouse.io/atoms/jobs/8919596002"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://job-boards.greenhouse.io/atoms/jobs/8919596002"
+        }
+      ],
+      "health_key": "Atoms",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
+    {
+      "company": "Anduril",
+      "title": "2027 Finance Data Analyst Intern",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007?gh_jid=5269977007",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · Anduril",
+      "location": "Costa Mesa, California, United States",
+      "posted": {
+        "value": "2026-10-20",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "5269977007",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "intern",
+      "identity": "url:https://boards.greenhouse.io/andurilindustries/jobs/5269977007?gh_jid=5269977007",
+      "first_seen": "2026-10-21",
+      "last_seen": "2026-12-11",
+      "location_display": "Costa Mesa, California, United States",
+      "is_remote": false,
+      "canonical_url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007?gh_jid=5269977007",
+      "term_inferred": false,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007"
+        }
+      ],
+      "health_key": "Anduril",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
+    {
+      "company": "Atoms",
+      "title": "Electrical Engineering Intern",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8869098002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · Atoms",
+      "location": "San Francisco, CA",
+      "posted": {
+        "value": "2026-10-05",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "8869098002",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Other Technical",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://job-boards.greenhouse.io/cssmerge/jobs/8869098002",
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-11",
+      "location_display": "San Francisco, CA",
+      "is_remote": false,
+      "canonical_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8869098002",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://job-boards.greenhouse.io/atoms/jobs/8869094002"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://job-boards.greenhouse.io/atoms/jobs/8869094002"
+        }
+      ],
+      "health_key": "Atoms",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
+    {
+      "company": "XPENG Motors",
+      "title": "AI Research Intern – Predictive World Model",
+      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · XPENG Motors",
+      "location": "Santa Clara, CA",
+      "posted": {
+        "value": "2026-09-18",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "8819001002",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002",
+      "first_seen": "2026-09-18",
+      "last_seen": "2026-12-11",
+      "location_display": "Santa Clara, CA",
+      "is_remote": false,
+      "canonical_url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8819001002",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "XPENG Motors",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
+    {
+      "company": "Jump Trading",
+      "title": "Campus AI Research Engineer (Intern)",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8052281",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · Jump Trading",
+      "location": "Chicago; New York",
+      "posted": {
+        "value": "2026-07-08",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "8052281",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://www.jumptrading.com/hr/job?gh_jid=8052281",
+      "first_seen": "2026-08-06",
+      "last_seen": "2026-12-11",
+      "location_display": "Chicago, IL; New York, NY",
+      "is_remote": false,
+      "canonical_url": "https://www.jumptrading.com/hr/job?gh_jid=8052281",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "Jump Trading",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
+    {
+      "company": "Jump Trading",
+      "title": "Campus AI Research Engineer – Research Automation (Intern)",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8052351",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · Jump Trading",
+      "location": "Chicago; New York",
+      "posted": {
+        "value": "2026-07-08",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "8052351",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://www.jumptrading.com/hr/job?gh_jid=8052351",
+      "first_seen": "2026-08-06",
+      "last_seen": "2026-12-11",
+      "location_display": "Chicago, IL; New York, NY",
+      "is_remote": false,
+      "canonical_url": "https://www.jumptrading.com/hr/job?gh_jid=8052351",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "Jump Trading",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
+    {
+      "company": "XPENG Motors",
+      "title": "AI Infra Onboard Performance Intern",
+      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8581353002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · XPENG Motors",
+      "location": "Santa Clara, CA",
+      "posted": {
+        "value": "2026-06-06",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "8581353002",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://job-boards.greenhouse.io/xpengmotors/jobs/8581353002",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-11",
+      "location_display": "Santa Clara, CA",
+      "is_remote": false,
+      "canonical_url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8581353002",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "XPENG Motors",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
+    {
+      "company": "Eulerity",
+      "title": "Mobile iOS Developer Intern",
+      "url": "https://job-boards.greenhouse.io/eulerity/jobs/4671025006",
+      "source": "greenhouse",
+      "source_name": "Greenhouse · Eulerity",
+      "location": "New York, New York",
+      "posted": {
+        "value": "2026-04-07",
+        "precision": "exact",
+        "field": "first_published"
+      },
+      "ats_job_id": "4671025006",
+      "remote": null,
+      "department": "",
+      "is_first_party": true,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://job-boards.greenhouse.io/eulerity/jobs/4671025006",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-11",
+      "location_display": "New York, New York",
+      "is_remote": false,
+      "canonical_url": "https://job-boards.greenhouse.io/eulerity/jobs/4671025006",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "Eulerity",
+      "misses": 2,
+      "status": "closed",
+      "closed_at": "2026-12-12"
+    },
     {
       "company": "Bosch",
       "title": "Digital Marketing Intern - AI & Automation - Summer 2027 - Diablo Tools",

@@ -2,8 +2,8 @@
 
 A self-updating board of **US software, data/ML, and product roles for undergraduates**, scraped straight from company job boards and ranked **newest-first**.
 
-**10873 open roles** · **2178 companies** · **440/506 sources healthy** · updated 2026-12-12 06:53 UTC  
-9411 internships · 1462 new-grad · SWE 5375 · Data/ML 3511 · Tech 1534 · PM 453
+**10871 open roles** · **2179 companies** · **440/506 sources healthy** · updated 2026-12-12 16:20 UTC  
+9410 internships · 1461 new-grad · SWE 5376 · Data/ML 3506 · Tech 1536 · PM 453
 
 > **Scope.** Undergraduate-eligible roles located in the United States. Postings restricted to PhD, Master's, or graduate students are filtered out, as are senior/experienced positions. A role is only included when its location gives positive evidence of being US-based — a bare "Remote" with no country is excluded rather than assumed.
 
@@ -19,10 +19,12 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 >
 > Only exact dates earn the 🆕 badge. A `~` before a term (e.g. `~Summer 2027`) means the term was inferred from the posting date because the title didn't state one.
 
-## 🆕 Just posted — last 7 days (407)
+## 🆕 Just posted — last 7 days (410)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Oracle | Platform Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 0 days ago | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) |
+| Oracle | Application Software Engineer New Grad Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 0 days ago | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769) |
 | Pinterest | Product Manager Intern 2027 (USA) 🆕 | PM | Intern | 2027 | San Francisco, CA, US | 0 days ago | [apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) |
 | APEX Analytix | Application Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Greensboro, NC | 1 day ago | [apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) |
 | ASML | EUV Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Diego, CA | 1 day ago | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) |
@@ -117,6 +119,7 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Booz Allen | Systems Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Fort Walton Beach, FL | 2 days ago | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) |
 | Bosch Home Comfort | AI Integration Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Albion, IN | 2 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
 | CDPHP | College Intern - AI Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | Rochester, NY; De Witt, NY | 2 days ago | [apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) |
+| City of New York | Business Analyst Intern, QA College Aide 🆕 | Tech | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/1YJ) |
 | ClearEdge | Software Engineer Intern - Artificial Intelligence/Machine Learning 🆕 | SWE | Intern | ~Summer 2027 | Annapolis Junction, MD | 2 days ago | [apply](https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply) |
 | Draper | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Cambridge, MA | 2 days ago | [apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
 | Excellus BCBS | College Intern - AI Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | Rochester, NY; De Witt, NY | 2 days ago | [apply](https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) |
@@ -140,16 +143,15 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | John Deere | Data Science and Engineering Student Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Urbandale, IA; Ames, IA | 2 days ago | [apply](https://go.vansh.nyc/1Xe) |
 | Johnson Controls | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Glendale, WI | 2 days ago | [apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) |
 | KLA | Edge AI / Smart Sensors Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Ann Arbor, MI | 2 days ago | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
-| LabCorp | Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics 🆕 | Data/ML | Intern | ~Summer 2027 | Research Triangle Park, Durham, NC; Burlington, NC | 2 days ago | [apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) |
-| Legend Biotech | Data Science, Omics Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Somerset County, NJ | 2 days ago | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) |
-| Legend Biotech | Process Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Somerset County, NJ | 2 days ago | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) |
 
-_+287 more in the full list below._
+_+290 more in the full list below._
 
-## 📋 All open roles — newest first (10873)
+## 📋 All open roles — newest first (10871)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Oracle | Platform Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 0 days ago | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) |
+| Oracle | Application Software Engineer New Grad Intern 🆕 | SWE | Intern | ~Summer 2027 | United States | 0 days ago | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769) |
 | Pinterest | Product Manager Intern 2027 (USA) 🆕 | PM | Intern | 2027 | San Francisco, CA, US | 0 days ago | [apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) |
 | APEX Analytix | Application Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Greensboro, NC | 1 day ago | [apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) |
 | ASML | EUV Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Diego, CA | 1 day ago | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) |
@@ -244,6 +246,7 @@ _+287 more in the full list below._
 | Booz Allen | Systems Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Fort Walton Beach, FL | 2 days ago | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) |
 | Bosch Home Comfort | AI Integration Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Albion, IN | 2 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
 | CDPHP | College Intern - AI Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | Rochester, NY; De Witt, NY | 2 days ago | [apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) |
+| City of New York | Business Analyst Intern, QA College Aide 🆕 | Tech | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/1YJ) |
 | ClearEdge | Software Engineer Intern - Artificial Intelligence/Machine Learning 🆕 | SWE | Intern | ~Summer 2027 | Annapolis Junction, MD | 2 days ago | [apply](https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply) |
 | Draper | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Cambridge, MA | 2 days ago | [apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
 | Excellus BCBS | College Intern - AI Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | Rochester, NY; De Witt, NY | 2 days ago | [apply](https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) |
@@ -447,11 +450,8 @@ _+287 more in the full list below._
 | USAA | Data Scientist 3 Entry Level - Pricing & Product Analytics 🆕 | Data/ML | New grad | ~Summer 2027 | Remote (US) | 4 days ago | [apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982) |
 | University of Nevada, Reno | Junior Web Developer Intern - Student Worker 🆕 | SWE | Intern | ~Summer 2027 | Reno, NV | 4 days ago | [apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) |
 | ViaSat | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | California; San Jose, CA | 4 days ago | [apply](https://careers.viasat.com/jobs/12557?icims=1&lang=en-us) |
-| ViaSat | Cybersecurity Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Carlsbad, CA | 4 days ago | [apply](https://go.vansh.nyc/1UL) |
-| ViaSat | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | San Jose, CA; Carlsbad, CA | 4 days ago | [apply](https://go.vansh.nyc/1Vj) |
-| Viavi Solutions | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Indianapolis, IN | 4 days ago | [apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464) |
 
-_Showing the newest 300 of 10873 — the complete, machine-readable set is in_ `listings.json`.
+_Showing the newest 300 of 10871 — the complete, machine-readable set is in_ `listings.json`.
 
 ## 🏢 Direct portals (no public API — apply on their sites)
 
@@ -463,10 +463,10 @@ _Showing the newest 300 of 10873 — the complete, machine-readable set is in_ `
 
 ### Data quality this run
 
-- **98.9%** of roles carry an exact posting timestamp from the source (10753/10873).
-- **5.2%** come from a company's own board rather than a community feed.
+- **98.9%** of roles carry an exact posting timestamp from the source (10751/10871).
+- **5.1%** come from a company's own board rather than a community feed.
 - **3814** duplicates merged, **18** near-duplicates collapsed.
-- **186** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
+- **195** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
 
 <details><summary>25 source(s) returned 404 this run (token likely renamed)</summary>
 
