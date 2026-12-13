@@ -2,8 +2,8 @@
 
 A self-updating board of **US software, data/ML, and product roles for undergraduates**, scraped straight from company job boards and ranked **newest-first**.
 
-**10878 open roles** · **2180 companies** · **440/506 sources healthy** · updated 2026-12-13 05:28 UTC  
-9417 internships · 1461 new-grad · SWE 5379 · Data/ML 3506 · Tech 1537 · PM 456
+**10881 open roles** · **2181 companies** · **440/506 sources healthy** · updated 2026-12-13 15:20 UTC  
+9420 internships · 1461 new-grad · SWE 5381 · Data/ML 3507 · Tech 1537 · PM 456
 
 > **Scope.** Undergraduate-eligible roles located in the United States. Postings restricted to PhD, Master's, or graduate students are filtered out, as are senior/experienced positions. A role is only included when its location gives positive evidence of being US-based — a bare "Remote" with no country is excluded rather than assumed.
 
@@ -19,7 +19,7 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 >
 > Only exact dates earn the 🆕 badge. A `~` before a term (e.g. `~Summer 2027`) means the term was inferred from the posting date because the title didn't state one.
 
-## 🆕 Just posted — last 7 days (409)
+## 🆕 Just posted — last 7 days (412)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -66,6 +66,7 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | General Dynamics Information Technology | Artificial Intelligence / Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Sterling, VA | 2 days ago | [apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) |
 | Hologic | Software Engineer Co-op 🆕 | SWE | Intern | ~Summer 2027 | Marlborough, MA | 2 days ago | [apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | KLA | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Ann Arbor, MI | 2 days ago | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
+| Koch Industries | Software Engineer Co-op 🆕 | SWE | Intern | ~Summer 2027 | Wichita, KS | 2 days ago | [apply](https://go.vansh.nyc/1Zb) |
 | Komatsu | Hardware Intern 🆕 | Tech | Intern | ~Summer 2027 | Warrendale, PA | 2 days ago | [apply](https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/?ats=successfactors) |
 | Komatsu | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Warrendale, PA | 2 days ago | [apply](https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors) |
 | Komatsu | Robotics Intern 🆕 | Tech | Intern | ~Summer 2027 | Warrendale, PA | 2 days ago | [apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
@@ -122,6 +123,7 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Ancestry | Applied AI Science Co-op - Agentic Personalization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote (US) | 3 days ago | [apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Ascension | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote (US) | 3 days ago | [apply](https://jobs.ascension.org/us/en/job/38800) |
 | AstraZeneca | Process Development AI & Data Science Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Santa Monica, CA | 3 days ago | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) |
+| B. Braun Group | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Allentown, PA | 3 days ago | [apply](https://go.vansh.nyc/1Z5) |
 | Booz Allen | Systems Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Fort Walton Beach, FL | 3 days ago | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) |
 | Bosch Home Comfort | AI Integration Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Albion, IN | 3 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
 | CDPHP | College Intern - AI Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | Rochester, NY; De Witt, NY | 3 days ago | [apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) |
@@ -141,12 +143,10 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | General Dynamics Mission Systems | Systems Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Dedham, MA | 3 days ago | [apply](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Software Engineer Entry Level for Crypto and Cross Domain Solutions 🆕 | SWE | New grad | ~Summer 2027 | Scottsdale, AZ | 3 days ago | [apply](https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems, Inc. | Software Test Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Dedham, MA | 3 days ago | [apply](https://go.vansh.nyc/1Xb) |
-| Hewlett Packard Enterprise | Cloud Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) |
-| Hyundai Motor Company | ADAS Perception & Machine Learning Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Superior Township, MI | 3 days ago | [apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
 
-_+289 more in the full list below._
+_+292 more in the full list below._
 
-## 📋 All open roles — newest first (10878)
+## 📋 All open roles — newest first (10881)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -193,6 +193,7 @@ _+289 more in the full list below._
 | General Dynamics Information Technology | Artificial Intelligence / Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Sterling, VA | 2 days ago | [apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) |
 | Hologic | Software Engineer Co-op 🆕 | SWE | Intern | ~Summer 2027 | Marlborough, MA | 2 days ago | [apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | KLA | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Ann Arbor, MI | 2 days ago | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
+| Koch Industries | Software Engineer Co-op 🆕 | SWE | Intern | ~Summer 2027 | Wichita, KS | 2 days ago | [apply](https://go.vansh.nyc/1Zb) |
 | Komatsu | Hardware Intern 🆕 | Tech | Intern | ~Summer 2027 | Warrendale, PA | 2 days ago | [apply](https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/?ats=successfactors) |
 | Komatsu | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Warrendale, PA | 2 days ago | [apply](https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors) |
 | Komatsu | Robotics Intern 🆕 | Tech | Intern | ~Summer 2027 | Warrendale, PA | 2 days ago | [apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
@@ -249,6 +250,7 @@ _+289 more in the full list below._
 | Ancestry | Applied AI Science Co-op - Agentic Personalization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote (US) | 3 days ago | [apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) |
 | Ascension | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote (US) | 3 days ago | [apply](https://jobs.ascension.org/us/en/job/38800) |
 | AstraZeneca | Process Development AI & Data Science Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Santa Monica, CA | 3 days ago | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) |
+| B. Braun Group | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Allentown, PA | 3 days ago | [apply](https://go.vansh.nyc/1Z5) |
 | Booz Allen | Systems Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Fort Walton Beach, FL | 3 days ago | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) |
 | Bosch Home Comfort | AI Integration Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Albion, IN | 3 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
 | CDPHP | College Intern - AI Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | Rochester, NY; De Witt, NY | 3 days ago | [apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) |
@@ -270,6 +272,7 @@ _+289 more in the full list below._
 | General Dynamics Mission Systems, Inc. | Software Test Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Dedham, MA | 3 days ago | [apply](https://go.vansh.nyc/1Xb) |
 | Hewlett Packard Enterprise | Cloud Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) |
 | Hyundai Motor Company | ADAS Perception & Machine Learning Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Superior Township, MI | 3 days ago | [apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
+| Hyundai Motor Company | ADAS Perception & ML Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Superior Charter Township, MI | 3 days ago | [apply](https://go.vansh.nyc/1Z4) |
 | IDEMIA | Full Stack Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Eden Prairie, MN | 3 days ago | [apply](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) |
 | Idaho National Laboratory | Large Language Models (LLM) Testing and Analysis Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Idaho Falls, ID | 3 days ago | [apply](https://go.vansh.nyc/1X5) |
 | John Deere | Student Data Science and Engineering Intern - Data Science and Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | Urbandale, IA; Ames, IA | 3 days ago | [apply](https://johndeere.eightfold.ai/careers/job/137484901046) |
@@ -447,11 +450,8 @@ _+289 more in the full list below._
 | T-Mobile | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Atlanta, GA | 5 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978) |
 | T-Mobile | Software Engineering Intern, AI & Data Intelligence 🆕 | SWE | Intern | ~Summer 2027 | Bellevue, WA | 5 days ago | [apply](https://go.vansh.nyc/1Vu) |
 | Teradyne | Software Engineering Co-op 🆕 | SWE | Intern | ~Summer 2027 | North Reading, MA | 5 days ago | [apply](https://go.vansh.nyc/1WN) |
-| Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA; Fremont, CA | 5 days ago | [apply](https://www.tesla.com/careers/search/job/291577) |
-| Tesla | Firmware Engineer Intern - New Programs Engineering 🆕 | Tech | Intern | ~Summer 2027 | Fremont, CA | 5 days ago | [apply](https://www.tesla.com/careers/search/job/291785) |
-| The Aerospace Corporation | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Chantilly, VA | 5 days ago | [apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) |
 
-_Showing the newest 300 of 10878 — the complete, machine-readable set is in_ `listings.json`.
+_Showing the newest 300 of 10881 — the complete, machine-readable set is in_ `listings.json`.
 
 ## 🏢 Direct portals (no public API — apply on their sites)
 
@@ -463,9 +463,9 @@ _Showing the newest 300 of 10878 — the complete, machine-readable set is in_ `
 
 ### Data quality this run
 
-- **98.9%** of roles carry an exact posting timestamp from the source (10758/10878).
+- **98.9%** of roles carry an exact posting timestamp from the source (10761/10881).
 - **5.1%** come from a company's own board rather than a community feed.
-- **3818** duplicates merged, **18** near-duplicates collapsed.
+- **3819** duplicates merged, **18** near-duplicates collapsed.
 - **189** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
 
 <details><summary>25 source(s) returned 404 this run (token likely renamed)</summary>

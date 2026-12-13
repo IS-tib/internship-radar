@@ -1,27 +1,27 @@
 {
   "schema": 4,
-  "updated": "2026-12-13T05:28:38+00:00",
-  "count": 10878,
+  "updated": "2026-12-13T15:20:38+00:00",
+  "count": 10881,
   "metrics": {
-    "roles_open": 10878,
+    "roles_open": 10881,
     "roles_closed_tracked": 189,
-    "companies": 2180,
+    "companies": 2181,
     "sources_configured": 506,
     "sources_ok": 440,
     "sources_dead": 25,
     "sources_failed": 8,
     "by_level": {
-      "intern": 9417,
+      "intern": 9420,
       "new_grad": 1461
     },
     "by_category": {
-      "Software Engineering": 5379,
-      "Data / ML / AI": 3506,
+      "Software Engineering": 5381,
+      "Data / ML / AI": 3507,
       "Other Technical": 1537,
       "Product Management": 456
     },
     "by_source": {
-      "community": 10295,
+      "community": 10298,
       "greenhouse": 234,
       "ashby": 147,
       "workday": 53,
@@ -33,30 +33,30 @@
       "Ashby": 3,
       "workable": 2
     },
-    "dates_trusted": 10758,
+    "dates_trusted": 10761,
     "dates_trusted_pct": 98.9,
-    "dates_known": 10875,
+    "dates_known": 10878,
     "dates_known_pct": 100.0,
     "dates_unknown": 3,
-    "terms_inferred": 9764,
+    "terms_inferred": 9767,
     "first_party": 557,
     "first_party_pct": 5.1,
     "dedupe": {
-      "input": 8107,
-      "merged": 3818,
+      "input": 8109,
+      "merged": 3819,
       "near_dupes": 18,
-      "output": 4271
+      "output": 4272
     },
     "lifecycle": {
-      "new": 7,
+      "new": 3,
       "returning": 0,
-      "still_open": 4264,
+      "still_open": 4269,
       "closed": 0,
       "reopened": 0
     },
     "filtered_out": {
-      "not_early_career": 40508,
-      "not_technical": 5577,
+      "not_early_career": 40487,
+      "not_technical": 5576,
       "non_us": 1279,
       "undergrad:phd_required": 273,
       "undergrad:masters_required": 78,
@@ -257,7 +257,7 @@
     },
     "Stripe": {
       "status": "ok",
-      "count": 732,
+      "count": 731,
       "ats": "greenhouse"
     },
     "Databricks": {
@@ -332,7 +332,7 @@
     },
     "Elastic": {
       "status": "ok",
-      "count": 347,
+      "count": 341,
       "ats": "greenhouse"
     },
     "Peloton": {
@@ -378,7 +378,7 @@
     },
     "Brex": {
       "status": "ok",
-      "count": 285,
+      "count": 288,
       "ats": "greenhouse"
     },
     "Gusto": {
@@ -408,7 +408,7 @@
     },
     "Cloudflare": {
       "status": "ok",
-      "count": 551,
+      "count": 553,
       "ats": "greenhouse"
     },
     "Notion": {
@@ -496,16 +496,16 @@
       "count": 24,
       "ats": "ashby"
     },
-    "SoFi": {
-      "status": "ok",
-      "count": 60,
-      "ats": "greenhouse"
-    },
     "Cursor": {
       "status": "not_found",
       "count": 0,
       "ats": "ashby",
       "error": "HTTP 404"
+    },
+    "SoFi": {
+      "status": "ok",
+      "count": 60,
+      "ats": "greenhouse"
     },
     "Chime": {
       "status": "ok",
@@ -517,11 +517,6 @@
       "count": 146,
       "ats": "ashby"
     },
-    "Palantir": {
-      "status": "ok",
-      "count": 309,
-      "ats": "lever"
-    },
     "Postman": {
       "status": "not_found",
       "count": 0,
@@ -532,6 +527,11 @@
       "status": "ok",
       "count": 201,
       "ats": "ashby"
+    },
+    "Palantir": {
+      "status": "ok",
+      "count": 309,
+      "ats": "lever"
     },
     "Instabase": {
       "status": "not_found",
@@ -554,15 +554,9 @@
       "count": 44,
       "ats": "ashby"
     },
-    "Adobe": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "workday",
-      "error": "HTTP 403"
-    },
     "Harvey": {
       "status": "ok",
-      "count": 337,
+      "count": 335,
       "ats": "ashby"
     },
     "Jane Street": {
@@ -611,7 +605,13 @@
       "count": 144,
       "ats": "greenhouse"
     },
-    "Boeing": {
+    "Adobe": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "workday",
+      "error": "HTTP 429"
+    },
+    "Cisco": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
@@ -622,16 +622,11 @@
       "count": 39,
       "ats": "greenhouse"
     },
-    "Workday": {
+    "Boeing": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
       "error": "HTTP 429"
-    },
-    "Flow Traders": {
-      "status": "ok",
-      "count": 43,
-      "ats": "greenhouse"
     },
     "Mastercard": {
       "status": "fetch_error",
@@ -639,9 +634,20 @@
       "ats": "workday",
       "error": "HTTP 429"
     },
+    "Flow Traders": {
+      "status": "ok",
+      "count": 42,
+      "ats": "greenhouse"
+    },
+    "Visa": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "workday",
+      "error": "HTTP 429"
+    },
     "Waymo": {
       "status": "ok",
-      "count": 332,
+      "count": 333,
       "ats": "greenhouse"
     },
     "Nuro": {
@@ -659,12 +665,6 @@
       "count": 176,
       "ats": "greenhouse"
     },
-    "Cisco": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "workday",
-      "error": "HTTP 429"
-    },
     "Samsung": {
       "status": "fetch_error",
       "count": 0,
@@ -673,7 +673,7 @@
     },
     "Grafana Labs": {
       "status": "ok",
-      "count": 118,
+      "count": 116,
       "ats": "greenhouse"
     },
     "ElevenLabs": {
@@ -692,26 +692,15 @@
       "count": 112,
       "ats": "ashby"
     },
-    "Writer": {
-      "status": "ok",
-      "count": 49,
-      "ats": "ashby"
-    },
     "Carta": {
       "status": "ok",
       "count": 64,
       "ats": "greenhouse"
     },
-    "Visa": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "workday",
-      "error": "HTTP 429"
-    },
-    "Ubisoft": {
+    "Writer": {
       "status": "ok",
-      "count": 0,
-      "ats": "smartrecruiters"
+      "count": 49,
+      "ats": "ashby"
     },
     "Marqeta": {
       "status": "not_found",
@@ -723,6 +712,11 @@
       "status": "ok",
       "count": 88,
       "ats": "ashby"
+    },
+    "Ubisoft": {
+      "status": "ok",
+      "count": 0,
+      "ats": "smartrecruiters"
     },
     "Betterment": {
       "status": "ok",
@@ -749,19 +743,14 @@
       "count": 26,
       "ats": "greenhouse"
     },
-    "Astronomer": {
-      "status": "ok",
-      "count": 21,
-      "ats": "ashby"
-    },
     "Riot Games": {
       "status": "ok",
       "count": 196,
       "ats": "greenhouse"
     },
-    "Weaviate": {
+    "Astronomer": {
       "status": "ok",
-      "count": 2,
+      "count": 21,
       "ats": "ashby"
     },
     "Scopely": {
@@ -769,9 +758,9 @@
       "count": 160,
       "ats": "greenhouse"
     },
-    "LangChain": {
+    "Weaviate": {
       "status": "ok",
-      "count": 105,
+      "count": 2,
       "ats": "ashby"
     },
     "Snorkel AI": {
@@ -779,17 +768,27 @@
       "count": 40,
       "ats": "greenhouse"
     },
+    "LangChain": {
+      "status": "ok",
+      "count": 105,
+      "ats": "ashby"
+    },
     "Modal": {
       "status": "ok",
       "count": 63,
       "ats": "ashby"
+    },
+    "Netlify": {
+      "status": "ok",
+      "count": 5,
+      "ats": "greenhouse"
     },
     "Fireworks AI": {
       "status": "ok",
       "count": 103,
       "ats": "ashby"
     },
-    "Netlify": {
+    "PlanetScale": {
       "status": "ok",
       "count": 5,
       "ats": "greenhouse"
@@ -799,20 +798,15 @@
       "count": 9,
       "ats": "ashby"
     },
-    "PlanetScale": {
+    "PagerDuty": {
       "status": "ok",
-      "count": 5,
+      "count": 52,
       "ats": "greenhouse"
     },
     "LlamaIndex": {
       "status": "ok",
       "count": 5,
       "ats": "ashby"
-    },
-    "PagerDuty": {
-      "status": "ok",
-      "count": 52,
-      "ats": "greenhouse"
     },
     "RunPod": {
       "status": "ok",
@@ -824,19 +818,14 @@
       "count": 16,
       "ats": "greenhouse"
     },
-    "Cerebras": {
-      "status": "ok",
-      "count": 113,
-      "ats": "ashby"
-    },
     "Contentful": {
       "status": "ok",
       "count": 47,
       "ats": "greenhouse"
     },
-    "WorkOS": {
+    "Cerebras": {
       "status": "ok",
-      "count": 27,
+      "count": 113,
       "ats": "ashby"
     },
     "Fastly": {
@@ -844,19 +833,25 @@
       "count": 52,
       "ats": "greenhouse"
     },
-    "Neon": {
+    "WorkOS": {
       "status": "ok",
-      "count": 1,
+      "count": 27,
       "ats": "ashby"
+    },
+    "Workday": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "workday",
+      "error": "HTTP 429"
     },
     "Together AI": {
       "status": "ok",
       "count": 83,
       "ats": "greenhouse"
     },
-    "Airbyte": {
+    "Neon": {
       "status": "ok",
-      "count": 12,
+      "count": 1,
       "ats": "ashby"
     },
     "CoreWeave": {
@@ -864,9 +859,9 @@
       "count": 330,
       "ats": "greenhouse"
     },
-    "Prefect": {
+    "Airbyte": {
       "status": "ok",
-      "count": 4,
+      "count": 12,
       "ats": "ashby"
     },
     "Temporal": {
@@ -875,9 +870,9 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Materialize": {
+    "Prefect": {
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "ats": "ashby"
     },
     "LaunchDarkly": {
@@ -885,9 +880,9 @@
       "count": 31,
       "ats": "greenhouse"
     },
-    "PostHog": {
+    "Materialize": {
       "status": "ok",
-      "count": 11,
+      "count": 5,
       "ats": "ashby"
     },
     "Tailscale": {
@@ -895,9 +890,9 @@
       "count": 90,
       "ats": "greenhouse"
     },
-    "Render": {
+    "PostHog": {
       "status": "ok",
-      "count": 40,
+      "count": 11,
       "ats": "ashby"
     },
     "Chainguard": {
@@ -905,9 +900,9 @@
       "count": 100,
       "ats": "greenhouse"
     },
-    "Railway": {
+    "Render": {
       "status": "ok",
-      "count": 7,
+      "count": 40,
       "ats": "ashby"
     },
     "Mixpanel": {
@@ -915,9 +910,9 @@
       "count": 43,
       "ats": "greenhouse"
     },
-    "Doppler": {
+    "Railway": {
       "status": "ok",
-      "count": 3,
+      "count": 7,
       "ats": "ashby"
     },
     "Checkr": {
@@ -925,9 +920,9 @@
       "count": 34,
       "ats": "greenhouse"
     },
-    "Socket": {
+    "Doppler": {
       "status": "ok",
-      "count": 22,
+      "count": 3,
       "ats": "ashby"
     },
     "Abnormal Security": {
@@ -936,9 +931,9 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Semgrep": {
+    "Socket": {
       "status": "ok",
-      "count": 17,
+      "count": 22,
       "ats": "ashby"
     },
     "Orca Security": {
@@ -946,9 +941,9 @@
       "count": 15,
       "ats": "greenhouse"
     },
-    "n8n": {
+    "Semgrep": {
       "status": "ok",
-      "count": 84,
+      "count": 17,
       "ats": "ashby"
     },
     "Backblaze": {
@@ -956,9 +951,9 @@
       "count": 31,
       "ats": "greenhouse"
     },
-    "Secureframe": {
+    "n8n": {
       "status": "ok",
-      "count": 11,
+      "count": 80,
       "ats": "ashby"
     },
     "Sauce Labs": {
@@ -966,9 +961,9 @@
       "count": 12,
       "ats": "greenhouse"
     },
-    "Drata": {
+    "Secureframe": {
       "status": "ok",
-      "count": 5,
+      "count": 11,
       "ats": "ashby"
     },
     "Stability AI": {
@@ -976,9 +971,9 @@
       "count": 5,
       "ats": "greenhouse"
     },
-    "ClickUp": {
+    "Drata": {
       "status": "ok",
-      "count": 50,
+      "count": 5,
       "ats": "ashby"
     },
     "SingleStore": {
@@ -986,9 +981,9 @@
       "count": 38,
       "ats": "greenhouse"
     },
-    "Physical Intelligence": {
+    "ClickUp": {
       "status": "ok",
-      "count": 43,
+      "count": 50,
       "ats": "ashby"
     },
     "Yugabyte": {
@@ -996,9 +991,9 @@
       "count": 18,
       "ats": "greenhouse"
     },
-    "Suno": {
+    "Physical Intelligence": {
       "status": "ok",
-      "count": 48,
+      "count": 43,
       "ats": "ashby"
     },
     "Descript": {
@@ -1006,9 +1001,9 @@
       "count": 12,
       "ats": "greenhouse"
     },
-    "Poolside": {
+    "Suno": {
       "status": "ok",
-      "count": 4,
+      "count": 48,
       "ats": "ashby"
     },
     "Honeycomb": {
@@ -1016,7 +1011,7 @@
       "count": 17,
       "ats": "greenhouse"
     },
-    "Unstructured": {
+    "Poolside": {
       "status": "ok",
       "count": 4,
       "ats": "ashby"
@@ -1032,9 +1027,9 @@
       "ats": "lever",
       "error": "HTTP 404"
     },
-    "Ideogram": {
+    "Unstructured": {
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "ats": "ashby"
     },
     "Treasury Prime": {
@@ -1042,9 +1037,9 @@
       "count": 2,
       "ats": "greenhouse"
     },
-    "Luma AI": {
+    "Ideogram": {
       "status": "ok",
-      "count": 11,
+      "count": 2,
       "ats": "ashby"
     },
     "Solaris": {
@@ -1052,15 +1047,20 @@
       "count": 14,
       "ats": "greenhouse"
     },
-    "Vanta": {
+    "Luma AI": {
       "status": "ok",
-      "count": 49,
+      "count": 11,
       "ats": "ashby"
     },
     "tastytrade": {
       "status": "ok",
       "count": 19,
       "ats": "greenhouse"
+    },
+    "Vanta": {
+      "status": "ok",
+      "count": 49,
+      "ats": "ashby"
     },
     "Strike": {
       "status": "ok",
@@ -1199,30 +1199,25 @@
       "count": 102,
       "ats": "greenhouse"
     },
-    "Ro": {
+    "BigID": {
       "status": "ok",
-      "count": 54,
-      "ats": "lever"
+      "count": 14,
+      "ats": "greenhouse"
     },
     "Insitro": {
       "status": "ok",
       "count": 14,
       "ats": "ashby"
     },
-    "BigID": {
+    "Ro": {
       "status": "ok",
-      "count": 14,
-      "ats": "greenhouse"
+      "count": 54,
+      "ats": "lever"
     },
     "Osano": {
       "status": "ok",
       "count": 12,
       "ats": "greenhouse"
-    },
-    "Salesforce": {
-      "status": "ok",
-      "count": 526,
-      "ats": "workday"
     },
     "Ping Identity": {
       "status": "ok",
@@ -1231,7 +1226,7 @@
     },
     "Transmit Security": {
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "ats": "greenhouse"
     },
     "Veriff": {
@@ -1243,6 +1238,11 @@
       "status": "ok",
       "count": 21,
       "ats": "greenhouse"
+    },
+    "Salesforce": {
+      "status": "ok",
+      "count": 526,
+      "ats": "workday"
     },
     "Aurora Solar": {
       "status": "ok",
@@ -1363,7 +1363,7 @@
     },
     "Community · SimplifyJobs S2026": {
       "status": "ok",
-      "count": 5046,
+      "count": 5040,
       "ats": "community_listings"
     },
     "Attentive": {
@@ -1373,7 +1373,7 @@
     },
     "Community · vanshb03 S2027": {
       "status": "ok",
-      "count": 2710,
+      "count": 2724,
       "ats": "community_listings"
     },
     "Braze": {
@@ -1638,26 +1638,26 @@
       "count": 10,
       "ats": "lever"
     },
-    "GrayMatter Robotics": {
-      "status": "ok",
-      "count": 16,
-      "ats": "ashby"
-    },
     "Hightouch": {
       "status": "not_found",
       "count": 0,
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "PDT Partners": {
+    "GrayMatter Robotics": {
       "status": "ok",
-      "count": 15,
-      "ats": "greenhouse"
+      "count": 16,
+      "ats": "ashby"
     },
     "Charge Robotics": {
       "status": "ok",
       "count": 14,
       "ats": "ashby"
+    },
+    "PDT Partners": {
+      "status": "ok",
+      "count": 15,
+      "ats": "greenhouse"
     },
     "Enterpret": {
       "status": "ok",
@@ -1689,11 +1689,6 @@
       "count": 16,
       "ats": "ashby"
     },
-    "PlusAI": {
-      "status": "ok",
-      "count": 42,
-      "ats": "lever"
-    },
     "Overjet": {
       "status": "ok",
       "count": 35,
@@ -1704,15 +1699,20 @@
       "count": 26,
       "ats": "ashby"
     },
-    "SpreeAI": {
+    "PlusAI": {
       "status": "ok",
-      "count": 0,
-      "ats": "rippling"
+      "count": 42,
+      "ats": "lever"
     },
     "Podium Automation": {
       "status": "ok",
       "count": 12,
       "ats": "ashby"
+    },
+    "SpreeAI": {
+      "status": "ok",
+      "count": 0,
+      "ats": "rippling"
     },
     "pony.ai": {
       "status": "ok",
@@ -1729,6 +1729,11 @@
       "count": 9,
       "ats": "ashby"
     },
+    "Seven Research": {
+      "status": "ok",
+      "count": 16,
+      "ats": "greenhouse"
+    },
     "Canva": {
       "status": "ok",
       "count": 40,
@@ -1738,11 +1743,6 @@
       "status": "ok",
       "count": 32,
       "ats": "ashby"
-    },
-    "Seven Research": {
-      "status": "ok",
-      "count": 16,
-      "ats": "greenhouse"
     },
     "SpaceX": {
       "status": "ok",
@@ -1775,11 +1775,6 @@
       "count": 5,
       "ats": "ashby"
     },
-    "Xsolla": {
-      "status": "ok",
-      "count": 181,
-      "ats": "lever"
-    },
     "kos.ai": {
       "status": "ok",
       "count": 5,
@@ -1795,15 +1790,15 @@
       "count": 160,
       "ats": "ashby"
     },
-    "TMEIC": {
-      "status": "ok",
-      "count": 57,
-      "ats": "workable"
-    },
     "Cybernetic Labs": {
       "status": "ok",
       "count": 29,
       "ats": "ashby"
+    },
+    "TMEIC": {
+      "status": "ok",
+      "count": 57,
+      "ats": "workable"
     },
     "Fab2": {
       "status": "ok",
@@ -1815,11 +1810,6 @@
       "count": 21,
       "ats": "ashby"
     },
-    "Diversified Automation": {
-      "status": "ok",
-      "count": 5,
-      "ats": "lever"
-    },
     "Western Digital": {
       "status": "ok",
       "count": 358,
@@ -1830,9 +1820,19 @@
       "count": 189,
       "ats": "ashby"
     },
+    "Diversified Automation": {
+      "status": "ok",
+      "count": 5,
+      "ats": "lever"
+    },
     "Persona AI": {
       "status": "ok",
       "count": 35,
+      "ats": "ashby"
+    },
+    "Etched.ai": {
+      "status": "ok",
+      "count": 122,
       "ats": "ashby"
     },
     "HPR (Hyannis Port Research)": {
@@ -1840,9 +1840,9 @@
       "count": 11,
       "ats": "greenhouse"
     },
-    "Etched.ai": {
+    "Melotech": {
       "status": "ok",
-      "count": 122,
+      "count": 13,
       "ats": "ashby"
     },
     "Rendezvous Robotics": {
@@ -1855,11 +1855,6 @@
       "count": 228,
       "ats": "smartrecruiters"
     },
-    "Melotech": {
-      "status": "ok",
-      "count": 13,
-      "ats": "ashby"
-    },
     "Atomic Semi": {
       "status": "not_found",
       "count": 0,
@@ -1871,34 +1866,44 @@
       "count": 1000,
       "ats": "smartrecruiters"
     },
-    "Mobius Renewables": {
-      "status": "ok",
-      "count": 0,
-      "ats": "rippling"
-    },
     "Terranova": {
       "status": "ok",
       "count": 14,
       "ats": "ashby"
     },
-    "ShyftLabs": {
+    "Mobius Renewables": {
       "status": "ok",
-      "count": 23,
-      "ats": "lever"
+      "count": 0,
+      "ats": "rippling"
     },
     "Terminal": {
       "status": "ok",
       "count": 6,
       "ats": "ashby"
     },
+    "Valstad": {
+      "status": "ok",
+      "count": 8,
+      "ats": "ashby"
+    },
+    "Xsolla": {
+      "status": "ok",
+      "count": 181,
+      "ats": "lever"
+    },
     "Voloridge": {
       "status": "ok",
       "count": 8,
       "ats": "greenhouse"
     },
-    "Valstad": {
+    "ShyftLabs": {
       "status": "ok",
-      "count": 8,
+      "count": 22,
+      "ats": "lever"
+    },
+    "Melius": {
+      "status": "ok",
+      "count": 5,
       "ats": "ashby"
     },
     "Eulerity": {
@@ -1906,9 +1911,9 @@
       "count": 12,
       "ats": "greenhouse"
     },
-    "Melius": {
+    "Yotta Labs": {
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "ats": "ashby"
     },
     "Figure": {
@@ -1916,9 +1921,9 @@
       "count": 112,
       "ats": "greenhouse"
     },
-    "Yotta Labs": {
+    "Astera": {
       "status": "ok",
-      "count": 4,
+      "count": 47,
       "ats": "ashby"
     },
     "Docugami": {
@@ -1926,24 +1931,24 @@
       "count": 0,
       "ats": "greenhouse"
     },
-    "Astera": {
+    "Heliux": {
       "status": "ok",
-      "count": 47,
+      "count": 11,
       "ats": "ashby"
-    },
-    "Magnet Forensics": {
-      "status": "ok",
-      "count": 31,
-      "ats": "lever"
     },
     "Veeam Software": {
       "status": "ok",
       "count": 203,
       "ats": "greenhouse"
     },
-    "Heliux": {
+    "Magnet Forensics": {
       "status": "ok",
-      "count": 11,
+      "count": 31,
+      "ats": "lever"
+    },
+    "Anthelion Capital": {
+      "status": "ok",
+      "count": 1,
       "ats": "ashby"
     },
     "Axiomatic AI": {
@@ -1961,9 +1966,9 @@
       "count": 15,
       "ats": "lever"
     },
-    "Anthelion Capital": {
+    "Quadrillion": {
       "status": "ok",
-      "count": 1,
+      "count": 6,
       "ats": "ashby"
     },
     "Integra FEC": {
@@ -1976,20 +1981,15 @@
       "count": 0,
       "ats": "workable"
     },
-    "Quadrillion": {
+    "WallStreetQuants": {
       "status": "ok",
-      "count": 6,
-      "ats": "ashby"
+      "count": 4,
+      "ats": "workable"
     },
     "Atoms": {
       "status": "ok",
       "count": 327,
       "ats": "greenhouse"
-    },
-    "WallStreetQuants": {
-      "status": "ok",
-      "count": 4,
-      "ats": "workable"
     },
     "impact.com": {
       "status": "ok",
@@ -2001,30 +2001,41 @@
       "count": 60,
       "ats": "workable"
     },
-    "NBCUniversal": {
-      "status": "ok",
-      "count": 445,
-      "ats": "smartrecruiters"
-    },
     "StudyFetch": {
       "status": "ok",
       "count": 0,
       "ats": "rippling"
     },
-    "Bot Auto": {
+    "NBCUniversal": {
       "status": "ok",
-      "count": 19,
-      "ats": "greenhouse"
+      "count": 444,
+      "ats": "smartrecruiters"
     },
     "Phonely": {
       "status": "ok",
       "count": 11,
       "ats": "ashby"
     },
+    "Bot Auto": {
+      "status": "ok",
+      "count": 19,
+      "ats": "greenhouse"
+    },
+    "Cirrus Logic": {
+      "status": "not_found",
+      "count": 0,
+      "ats": "lever",
+      "error": "HTTP 404"
+    },
     "Brio Water Technology": {
       "status": "ok",
       "count": 0,
       "ats": "rippling"
+    },
+    "Vital Lyfe": {
+      "status": "ok",
+      "count": 15,
+      "ats": "ashby"
     },
     "InstaLILY": {
       "status": "ok",
@@ -2036,9 +2047,14 @@
       "count": 0,
       "ats": "rippling"
     },
-    "Vital Lyfe": {
+    "HyperLight": {
       "status": "ok",
-      "count": 15,
+      "count": 13,
+      "ats": "workable"
+    },
+    "Droyd Robotics": {
+      "status": "ok",
+      "count": 25,
       "ats": "ashby"
     },
     "SK Hynix Memory Solution": {
@@ -2051,29 +2067,14 @@
       "count": 69,
       "ats": "lever"
     },
-    "HyperLight": {
-      "status": "ok",
-      "count": 13,
-      "ats": "workable"
-    },
-    "Droyd Robotics": {
-      "status": "ok",
-      "count": 25,
-      "ats": "ashby"
-    },
-    "Redwood Materials": {
-      "status": "ok",
-      "count": 102,
-      "ats": "greenhouse"
-    },
     "Cohere": {
       "status": "ok",
       "count": 117,
       "ats": "ashby"
     },
-    "Chicago Trading Company": {
+    "Redwood Materials": {
       "status": "ok",
-      "count": 2,
+      "count": 102,
       "ats": "greenhouse"
     },
     "Moon": {
@@ -2086,9 +2087,9 @@
       "count": 19,
       "ats": "ashby"
     },
-    "Prophet": {
+    "Chicago Trading Company": {
       "status": "ok",
-      "count": 17,
+      "count": 2,
       "ats": "greenhouse"
     },
     "Dexterra Group": {
@@ -2101,14 +2102,34 @@
       "count": 10,
       "ats": "ashby"
     },
+    "Prophet": {
+      "status": "ok",
+      "count": 17,
+      "ats": "greenhouse"
+    },
+    "Kepler Communications": {
+      "status": "ok",
+      "count": 15,
+      "ats": "lever"
+    },
+    "Denari": {
+      "status": "ok",
+      "count": 0,
+      "ats": "rippling"
+    },
+    "NTT DATA AIVista": {
+      "status": "ok",
+      "count": 8,
+      "ats": "ashby"
+    },
     "Stevens Capital Management": {
       "status": "ok",
       "count": 28,
       "ats": "greenhouse"
     },
-    "NTT DATA AIVista": {
+    "GRITT ROBOTICS INC": {
       "status": "ok",
-      "count": 8,
+      "count": 18,
       "ats": "ashby"
     },
     "BlackEdge Capital": {
@@ -2116,14 +2137,9 @@
       "count": 2,
       "ats": "greenhouse"
     },
-    "Denari": {
+    "OpusClip": {
       "status": "ok",
-      "count": 0,
-      "ats": "rippling"
-    },
-    "GRITT ROBOTICS INC": {
-      "status": "ok",
-      "count": 18,
+      "count": 14,
       "ats": "ashby"
     },
     "Five Rings": {
@@ -2131,9 +2147,15 @@
       "count": 21,
       "ats": "greenhouse"
     },
-    "OpusClip": {
+    "Gitar, Inc.": {
+      "status": "not_found",
+      "count": 0,
+      "ats": "rippling",
+      "error": "HTTP 404"
+    },
+    "Bild AI": {
       "status": "ok",
-      "count": 14,
+      "count": 5,
       "ats": "ashby"
     },
     "Radix Trading": {
@@ -2141,33 +2163,22 @@
       "count": 3,
       "ats": "greenhouse"
     },
-    "Bild AI": {
-      "status": "ok",
-      "count": 5,
-      "ats": "ashby"
-    },
-    "Gitar, Inc.": {
-      "status": "not_found",
-      "count": 0,
-      "ats": "rippling",
-      "error": "HTTP 404"
-    },
     "Bloxd": {
       "status": "ok",
       "count": 0,
       "ats": "ashby"
+    },
+    "Onware": {
+      "status": "ok",
+      "count": 0,
+      "ats": "rippling"
     },
     "Dexmate": {
       "status": "ok",
       "count": 38,
       "ats": "ashby"
     },
-    "Kepler Communications": {
-      "status": "ok",
-      "count": 15,
-      "ats": "lever"
-    },
-    "Onware": {
+    "Pendulum Intelligence": {
       "status": "ok",
       "count": 0,
       "ats": "rippling"
@@ -2177,11 +2188,6 @@
       "count": 0,
       "ats": "ashby",
       "error": "HTTP 404"
-    },
-    "Pendulum Intelligence": {
-      "status": "ok",
-      "count": 0,
-      "ats": "rippling"
     },
     "Eragon": {
       "status": "ok",
@@ -2208,25 +2214,25 @@
       "count": 3,
       "ats": "ashby"
     },
-    "Hubs.is": {
-      "status": "ok",
-      "count": 9,
-      "ats": "ashby"
-    },
     "Argmax": {
       "status": "ok",
       "count": 3,
       "ats": "greenhouse"
     },
-    "Kirin": {
+    "Hubs.is": {
       "status": "ok",
-      "count": 28,
+      "count": 9,
       "ats": "ashby"
     },
     "Hone Health": {
       "status": "ok",
       "count": 12,
       "ats": "greenhouse"
+    },
+    "Kirin": {
+      "status": "ok",
+      "count": 28,
+      "ats": "ashby"
     },
     "NationGraph": {
       "status": "ok",
@@ -2238,17 +2244,6 @@
       "count": 4,
       "ats": "ashby"
     },
-    "Cirrus Logic": {
-      "status": "not_found",
-      "count": 0,
-      "ats": "lever",
-      "error": "HTTP 404"
-    },
-    "Phonic": {
-      "status": "ok",
-      "count": 7,
-      "ats": "ashby"
-    },
     "ConnectPrep": {
       "status": "ok",
       "count": 3,
@@ -2258,6 +2253,11 @@
       "status": "ok",
       "count": 27,
       "ats": "greenhouse"
+    },
+    "Phonic": {
+      "status": "ok",
+      "count": 7,
+      "ats": "ashby"
     },
     "Veeda AI": {
       "status": "not_found",
@@ -2301,15 +2301,15 @@
       "count": 12,
       "ats": "ashby"
     },
-    "Institute of Foundation Models": {
-      "status": "ok",
-      "count": 48,
-      "ats": "lever"
-    },
     "Evolver": {
       "status": "ok",
       "count": 14,
       "ats": "greenhouse"
+    },
+    "Institute of Foundation Models": {
+      "status": "ok",
+      "count": 48,
+      "ats": "lever"
     },
     "1X": {
       "status": "ok",
@@ -2366,16 +2366,21 @@
       "count": 0,
       "ats": "workable"
     },
+    "Maxima": {
+      "status": "ok",
+      "count": 17,
+      "ats": "ashby"
+    },
     "Apera AI": {
       "status": "not_found",
       "count": 0,
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Maxima": {
+    "Reply": {
       "status": "ok",
-      "count": 17,
-      "ats": "ashby"
+      "count": 38,
+      "ats": "lever"
     },
     "Binance": {
       "status": "ok",
@@ -2392,20 +2397,20 @@
       "count": 43,
       "ats": "ashby"
     },
-    "Lawrence Livermore National Laboratory (LLNL)": {
+    "Eluvio": {
       "status": "ok",
-      "count": 191,
+      "count": 2,
+      "ats": "workable"
+    },
+    "Intuitive Surgical": {
+      "status": "ok",
+      "count": 863,
       "ats": "smartrecruiters"
     },
     "Hiverge": {
       "status": "ok",
       "count": 8,
       "ats": "ashby"
-    },
-    "Eluvio": {
-      "status": "ok",
-      "count": 2,
-      "ats": "workable"
     },
     "Acceldata": {
       "status": "ok",
@@ -2417,20 +2422,15 @@
       "count": 0,
       "ats": "workable"
     },
-    "Intuitive Surgical": {
+    "Rainmaker": {
       "status": "ok",
-      "count": 864,
-      "ats": "smartrecruiters"
+      "count": 22,
+      "ats": "lever"
     },
     "Meshy": {
       "status": "ok",
       "count": 20,
       "ats": "ashby"
-    },
-    "Rainmaker": {
-      "status": "ok",
-      "count": 22,
-      "ats": "lever"
     },
     "Workato": {
       "status": "ok",
@@ -2451,11 +2451,6 @@
       "status": "ok",
       "count": 162,
       "ats": "greenhouse"
-    },
-    "Cloudforce": {
-      "status": "ok",
-      "count": 4,
-      "ats": "lever"
     },
     "Tessera Labs": {
       "status": "ok",
@@ -2482,6 +2477,11 @@
       "count": 137,
       "ats": "ashby"
     },
+    "Cloudforce": {
+      "status": "ok",
+      "count": 4,
+      "ats": "lever"
+    },
     "AXQ Capital": {
       "status": "ok",
       "count": 17,
@@ -2507,20 +2507,20 @@
       "count": 17,
       "ats": "ashby"
     },
-    "Codeage": {
+    "Blockhouse": {
       "status": "ok",
-      "count": 3,
-      "ats": "smartrecruiters"
+      "count": 2,
+      "ats": "ashby"
     },
     "Octaura": {
       "status": "ok",
       "count": 8,
       "ats": "greenhouse"
     },
-    "Blockhouse": {
+    "Codeage": {
       "status": "ok",
-      "count": 2,
-      "ats": "ashby"
+      "count": 3,
+      "ats": "smartrecruiters"
     },
     "Poshmark": {
       "status": "ok",
@@ -2537,40 +2537,25 @@
       "count": 8,
       "ats": "ashby"
     },
-    "Smiths Detection": {
+    "Uncountable": {
       "status": "ok",
-      "count": 595,
-      "ats": "smartrecruiters"
+      "count": 30,
+      "ats": "ashby"
     },
     "MCG Health": {
       "status": "ok",
       "count": 9,
       "ats": "greenhouse"
     },
-    "Uncountable": {
-      "status": "ok",
-      "count": 30,
-      "ats": "ashby"
-    },
     "Internship": {
       "status": "ok",
       "count": 11,
       "ats": "ashby"
     },
-    "Waabi": {
+    "Smiths Detection": {
       "status": "ok",
-      "count": 69,
-      "ats": "lever"
-    },
-    "RESPEC": {
-      "status": "ok",
-      "count": 152,
+      "count": 595,
       "ats": "smartrecruiters"
-    },
-    "Community · SimplifyJobs New-Grad": {
-      "status": "ok",
-      "count": 3055,
-      "ats": "community_listings"
     },
     "Tilde Research": {
       "status": "not_found",
@@ -2578,19 +2563,29 @@
       "ats": "ashby",
       "error": "HTTP 404"
     },
-    "Community · vanshb03 New-Grad 2026": {
+    "Community · SimplifyJobs New-Grad": {
       "status": "ok",
-      "count": 907,
+      "count": 3046,
       "ats": "community_listings"
+    },
+    "RESPEC": {
+      "status": "ok",
+      "count": 152,
+      "ats": "smartrecruiters"
+    },
+    "Waabi": {
+      "status": "ok",
+      "count": 69,
+      "ats": "lever"
     },
     "Fundwell": {
       "status": "ok",
       "count": 6,
       "ats": "ashby"
     },
-    "Community · SimplifyJobs S2027": {
+    "Community · vanshb03 New-Grad 2026": {
       "status": "ok",
-      "count": 5046,
+      "count": 907,
       "ats": "community_listings"
     },
     "HCompany": {
@@ -2598,15 +2593,20 @@
       "count": 28,
       "ats": "ashby"
     },
+    "Community · SimplifyJobs S2027": {
+      "status": "ok",
+      "count": 5040,
+      "ats": "community_listings"
+    },
+    "Lawrence Livermore National Laboratory (LLNL)": {
+      "status": "ok",
+      "count": 190,
+      "ats": "smartrecruiters"
+    },
     "Bree": {
       "status": "ok",
       "count": 10,
       "ats": "ashby"
-    },
-    "Reply": {
-      "status": "ok",
-      "count": 38,
-      "ats": "lever"
     },
     "Auctor": {
       "status": "ok",
@@ -4133,6 +4133,38 @@
         }
       ],
       "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Koch Industries",
+      "title": "Software Engineer Co-op",
+      "url": "https://go.vansh.nyc/1Zb",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Wichita, KS",
+      "posted": {
+        "value": "2026-12-11",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "a83269fe-7310-4e17-96d7-44ac52d4a1a1",
+      "remote": null,
+      "department": "Spring",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/1Zb",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "location_display": "Wichita, KS",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/1Zb",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
       "misses": 0,
       "status": "open"
     },
@@ -5993,6 +6025,38 @@
       "status": "open"
     },
     {
+      "company": "B. Braun Group",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1Z5",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Allentown, PA",
+      "posted": {
+        "value": "2026-12-10",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "ccce11cc-c4de-40a9-b2a2-d656f1a356a3",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/1Z5",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "location_display": "Allentown, PA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/1Z5",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
       "company": "Booz Allen",
       "title": "Systems Engineer Intern",
       "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053",
@@ -6695,6 +6759,38 @@
       "status": "open"
     },
     {
+      "company": "Hyundai Motor Company",
+      "title": "ADAS Perception & ML Engineering Intern",
+      "url": "https://go.vansh.nyc/1Z4",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Superior Charter Township, MI",
+      "posted": {
+        "value": "2026-12-10",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "6141be70-4fe7-44f7-a6cd-46afd3c5b5df",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/1Z4",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "location_display": "Superior Charter Township, MI",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/1Z4",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
       "company": "IDEMIA",
       "title": "Full Stack Software Engineer Intern",
       "url": "https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false",
@@ -7090,6 +7186,12 @@
       "canonical_url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500",
       "term_inferred": true,
       "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/1Zd"
+        }
+      ],
       "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
@@ -10936,7 +11038,7 @@
       "level": "intern",
       "identity": "url:https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-13",
       "location_display": "Plymouth, MN",
       "is_remote": false,
       "canonical_url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2",
@@ -15334,7 +15436,7 @@
       "level": "intern",
       "identity": "url:https://jobs.smartrecruiters.com/BoschGroup/744000165827644",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-13",
       "location_display": "Pittsburgh, PA",
       "is_remote": false,
       "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165827644",
@@ -78558,6 +78660,44 @@
     },
     {
       "company": "WEP Clinical",
+      "title": "IT Intern: AI & Transformation",
+      "url": "https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Morrisville, NC",
+      "posted": {
+        "value": "2026-11-10",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "880b1885-c063-47e9-a837-0a19b875ac2a",
+      "remote": null,
+      "department": "N/A",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-13",
+      "location_display": "Morrisville, NC",
+      "is_remote": false,
+      "canonical_url": "https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/1JR"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "WEP Clinical",
       "title": "IT Intern, AI & Transformation",
       "url": "https://go.vansh.nyc/1JR",
       "source": "community",
@@ -78585,44 +78725,6 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "vanshb03 S2027",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "WEP Clinical",
-      "title": "IT Intern: AI & Transformation",
-      "url": "https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Morrisville, NC",
-      "posted": {
-        "value": "2026-11-10",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "880b1885-c063-47e9-a837-0a19b875ac2a",
-      "remote": null,
-      "department": "N/A",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-12",
-      "location_display": "Morrisville, NC",
-      "is_remote": false,
-      "canonical_url": "https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/1JR"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
     },
@@ -83176,7 +83278,7 @@
       "level": "new_grad",
       "identity": "url:https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "location_display": "New York, NY",
       "is_remote": false,
       "canonical_url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true",
@@ -112930,620 +113032,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Machine Learning Engineer Intern, Recommendation Global E-Commerce",
-      "url": "https://go.vansh.nyc/18l",
-      "source": "community",
-      "source_name": "Community · vanshb03 S2027",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "dca8497a-36e4-4a4a-89c1-10cea740a02d",
-      "remote": null,
-      "department": "Summer",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://go.vansh.nyc/18l",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/18l",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "vanshb03 S2027",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern, Global E-Commerce Search",
-      "url": "https://go.vansh.nyc/18r",
-      "source": "community",
-      "source_name": "Community · vanshb03 S2027",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "05e6c7f9-bb1a-448c-bdca-295a4c73d7d8",
-      "remote": null,
-      "department": "Summer",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://go.vansh.nyc/18r",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/18r",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "vanshb03 S2027",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Backend Software Engineer (Risk & Response)",
-      "url": "https://go.vansh.nyc/15L",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "622b4862-36b8-43a4-bb04-67b6aa5efe4d",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/15L",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/15L",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Backend Software Engineer (Feed Safety)",
-      "url": "https://go.vansh.nyc/15R",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "3d172baf-a1fc-4f1c-b731-5154fe35ff95",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/15R",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/15R",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Software Engineer (Data Arch - E-commerce)",
-      "url": "https://go.vansh.nyc/15Z",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "6cd55831-f2f8-4658-a078-845792724ea3",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/15Z",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/15Z",
-      "term_inferred": false,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 New-Grad 2026",
-          "url": "https://go.vansh.nyc/16Q"
-        }
-      ],
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation/Search Alliance)",
-      "url": "https://go.vansh.nyc/161",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "a041c2c8-866f-478d-bc41-e4f3ab4aefea",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/161",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/161",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation Live)",
-      "url": "https://go.vansh.nyc/166",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "d6a1db67-0bbb-49ce-b477-76174e29a405",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/166",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/166",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Backend Software Engineer (Trust & Safety)",
-      "url": "https://go.vansh.nyc/167",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "82f61443-6f02-4ebb-ad34-33282b41354f",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/167",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/167",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Backend Software Engineer (Machine Moderation Platform)",
-      "url": "https://go.vansh.nyc/16c",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "c4952b8d-115e-4b55-b336-449c9808d9c6",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/16c",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/16c",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Foundation",
-      "url": "https://go.vansh.nyc/16m",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "a2de12bd-a675-4643-92f1-1cca635a66b6",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/16m",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/16m",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer, TikTok Trust and Safety",
-      "url": "https://go.vansh.nyc/16p",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "6bd9fb98-d28d-4b1b-9755-72106164c63c",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/16p",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/16p",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Mall",
-      "url": "https://go.vansh.nyc/16r",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "329d13e8-c506-4848-8165-de736e273df8",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/16r",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/16r",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Software Engineer (Global E-commerce-Search)",
-      "url": "https://go.vansh.nyc/16s",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "164433a7-8268-4ccb-872e-ff691c7436cd",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/16s",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/16s",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Fullstack Software Engineer, Global E-commerce",
-      "url": "https://go.vansh.nyc/16z",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "be1f29ea-8398-43c0-bc86-ebecfcd98b65",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/16z",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/16z",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer (TikTok-Data-Search-Recommendation-Global E-Commerce)",
-      "url": "https://go.vansh.nyc/16N",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "113f06b0-e59a-445a-b4e8-b7015b806e9f",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/16N",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/16N",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Governance",
-      "url": "https://go.vansh.nyc/16W",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "fe8e5156-723b-48df-afdd-a8160a89e419",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/16W",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/16W",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Software Engineer (Recommendation Architecture, Feeds Infrastructure)",
-      "url": "https://go.vansh.nyc/170",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "be55ad35-41e4-44c8-b177-a12a3af174dd",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/170",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/170",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer, TikTok-Data-Search-Local Service",
-      "url": "https://go.vansh.nyc/179",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "8d3c3e72-a3a8-4717-8865-811acd3f06c4",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/179",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/179",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Backend Software Engineer (Global E-commerce)",
-      "url": "https://go.vansh.nyc/17b",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-11-01",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "7dea4367-4726-4ca4-883a-7f7ddd8b18c4",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/17b",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/17b",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Data Science Intern, TikTok Integrity and Safety",
       "url": "https://go.vansh.nyc/17R",
       "source": "community",
@@ -115776,6 +115264,620 @@
       "location_display": "San Jose, CA",
       "is_remote": false,
       "canonical_url": "https://go.vansh.nyc/17m",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern, Recommendation Global E-Commerce",
+      "url": "https://go.vansh.nyc/18l",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "dca8497a-36e4-4a4a-89c1-10cea740a02d",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/18l",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/18l",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern, Global E-Commerce Search",
+      "url": "https://go.vansh.nyc/18r",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "05e6c7f9-bb1a-448c-bdca-295a4c73d7d8",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/18r",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/18r",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Backend Software Engineer (Risk & Response)",
+      "url": "https://go.vansh.nyc/15L",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "622b4862-36b8-43a4-bb04-67b6aa5efe4d",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/15L",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/15L",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Backend Software Engineer (Feed Safety)",
+      "url": "https://go.vansh.nyc/15R",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "3d172baf-a1fc-4f1c-b731-5154fe35ff95",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/15R",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/15R",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Software Engineer (Data Arch - E-commerce)",
+      "url": "https://go.vansh.nyc/15Z",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "6cd55831-f2f8-4658-a078-845792724ea3",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/15Z",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/15Z",
+      "term_inferred": false,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 New-Grad 2026",
+          "url": "https://go.vansh.nyc/16Q"
+        }
+      ],
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation/Search Alliance)",
+      "url": "https://go.vansh.nyc/161",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "a041c2c8-866f-478d-bc41-e4f3ab4aefea",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/161",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/161",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation Live)",
+      "url": "https://go.vansh.nyc/166",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "d6a1db67-0bbb-49ce-b477-76174e29a405",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/166",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/166",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Backend Software Engineer (Trust & Safety)",
+      "url": "https://go.vansh.nyc/167",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "82f61443-6f02-4ebb-ad34-33282b41354f",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/167",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/167",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Backend Software Engineer (Machine Moderation Platform)",
+      "url": "https://go.vansh.nyc/16c",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "c4952b8d-115e-4b55-b336-449c9808d9c6",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/16c",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/16c",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Foundation",
+      "url": "https://go.vansh.nyc/16m",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "a2de12bd-a675-4643-92f1-1cca635a66b6",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/16m",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/16m",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer, TikTok Trust and Safety",
+      "url": "https://go.vansh.nyc/16p",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "6bd9fb98-d28d-4b1b-9755-72106164c63c",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/16p",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/16p",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Mall",
+      "url": "https://go.vansh.nyc/16r",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "329d13e8-c506-4848-8165-de736e273df8",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/16r",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/16r",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Software Engineer (Global E-commerce-Search)",
+      "url": "https://go.vansh.nyc/16s",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "164433a7-8268-4ccb-872e-ff691c7436cd",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/16s",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/16s",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Fullstack Software Engineer, Global E-commerce",
+      "url": "https://go.vansh.nyc/16z",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "be1f29ea-8398-43c0-bc86-ebecfcd98b65",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/16z",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/16z",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer (TikTok-Data-Search-Recommendation-Global E-Commerce)",
+      "url": "https://go.vansh.nyc/16N",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "113f06b0-e59a-445a-b4e8-b7015b806e9f",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/16N",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/16N",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer, E-Commerce Governance",
+      "url": "https://go.vansh.nyc/16W",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "fe8e5156-723b-48df-afdd-a8160a89e419",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/16W",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/16W",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Software Engineer (Recommendation Architecture, Feeds Infrastructure)",
+      "url": "https://go.vansh.nyc/170",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "be55ad35-41e4-44c8-b177-a12a3af174dd",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/170",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/170",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer, TikTok-Data-Search-Local Service",
+      "url": "https://go.vansh.nyc/179",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "8d3c3e72-a3a8-4717-8865-811acd3f06c4",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/179",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/179",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Backend Software Engineer (Global E-commerce)",
+      "url": "https://go.vansh.nyc/17b",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-11-01",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "7dea4367-4726-4ca4-883a-7f7ddd8b18c4",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/17b",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/17b",
       "term_inferred": false,
       "is_phd": false,
       "health_key": "vanshb03 New-Grad 2026",
@@ -167935,38 +168037,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Software Development Engineer Intern, Global E-Commerce Quality Platform & AI Test Automation",
-      "url": "https://go.vansh.nyc/RQ",
-      "source": "community",
-      "source_name": "Community · vanshb03 S2027",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-10-18",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "a6a71817-77ac-47c6-8106-e59371cde542",
-      "remote": null,
-      "department": "Summer",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://go.vansh.nyc/RQ",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/RQ",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "vanshb03 S2027",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Site Reliability Engineer Intern, Global SRE",
       "url": "https://go.vansh.nyc/RR",
       "source": "community",
@@ -167991,6 +168061,38 @@
       "location_display": "San Jose, CA",
       "is_remote": false,
       "canonical_url": "https://go.vansh.nyc/RR",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Software Development Engineer Intern, Global E-Commerce Quality Platform & AI Test Automation",
+      "url": "https://go.vansh.nyc/RQ",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-10-18",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "a6a71817-77ac-47c6-8106-e59371cde542",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/RQ",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/RQ",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "vanshb03 S2027",
@@ -188308,38 +188410,6 @@
     },
     {
       "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer, Conversational AI",
-      "url": "https://go.vansh.nyc/HY",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-10-09",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "a8cbcf95-a20c-4dd6-9419-981f7bf4dac4",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/HY",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/HY",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
       "url": "https://lifeattiktok.com/search/7694354937320868149",
       "source": "community",
@@ -188460,6 +188530,38 @@
       "location_display": "San Jose, CA",
       "is_remote": false,
       "canonical_url": "https://go.vansh.nyc/HZ",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer, Conversational AI",
+      "url": "https://go.vansh.nyc/HY",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-10-09",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "a8cbcf95-a20c-4dd6-9419-981f7bf4dac4",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/HY",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/HY",
       "term_inferred": false,
       "is_phd": false,
       "health_key": "vanshb03 New-Grad 2026",
@@ -191496,6 +191598,108 @@
     },
     {
       "company": "TikTok",
+      "title": "Machine Learning Engineer Intern - Monetization Technology - Ads Core Global",
+      "url": "https://lifeattiktok.com/search/7687630614472149301",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-10-08",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "5b324f86-93db-4206-a6be-2406d36267e0",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7687630614472149301",
+      "first_seen": "2026-10-08",
+      "last_seen": "2026-12-13",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7687630614472149301",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/G8"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer New Grad - E-Commerce User Growth",
+      "url": "https://lifeattiktok.com/search/7694352871949682997",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs New-Grad",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-10-08",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "e2182c1b-5804-476c-b3e7-fd9a76bfa949",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "new_grad",
+      "identity": "url:https://lifeattiktok.com/search/7694352871949682997",
+      "first_seen": "2026-10-09",
+      "last_seen": "2026-12-13",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7694352871949682997",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "New Grad 2027: Machine Learning Engineer, E-Commerce User Growth",
+      "url": "https://go.vansh.nyc/HS",
+      "source": "community",
+      "source_name": "Community · vanshb03 New-Grad 2026",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-10-08",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "1e7cff22-11a2-4cef-9a37-46efff6c5b94",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "2027",
+      "term_priority": 4,
+      "level": "new_grad",
+      "identity": "url:https://go.vansh.nyc/HS",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-13",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/HS",
+      "term_inferred": false,
+      "is_phd": false,
+      "health_key": "vanshb03 New-Grad 2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
       "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
       "url": "https://lifeattiktok.com/search/7694040502082521397",
       "source": "community",
@@ -191598,108 +191802,6 @@
       "location_display": "Seattle, WA",
       "is_remote": false,
       "canonical_url": "https://go.vansh.nyc/HT",
-      "term_inferred": false,
-      "is_phd": false,
-      "health_key": "vanshb03 New-Grad 2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern - Monetization Technology - Ads Core Global",
-      "url": "https://lifeattiktok.com/search/7687630614472149301",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "San Jose, CA",
-      "posted": {
-        "value": "2026-10-08",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "5b324f86-93db-4206-a6be-2406d36267e0",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7687630614472149301",
-      "first_seen": "2026-10-08",
-      "last_seen": "2026-12-13",
-      "location_display": "San Jose, CA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7687630614472149301",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/G8"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer New Grad - E-Commerce User Growth",
-      "url": "https://lifeattiktok.com/search/7694352871949682997",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs New-Grad",
-      "location": "San Jose, CA",
-      "posted": {
-        "value": "2026-10-08",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "e2182c1b-5804-476c-b3e7-fd9a76bfa949",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "new_grad",
-      "identity": "url:https://lifeattiktok.com/search/7694352871949682997",
-      "first_seen": "2026-10-09",
-      "last_seen": "2026-12-13",
-      "location_display": "San Jose, CA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7694352871949682997",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs New-Grad",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "New Grad 2027: Machine Learning Engineer, E-Commerce User Growth",
-      "url": "https://go.vansh.nyc/HS",
-      "source": "community",
-      "source_name": "Community · vanshb03 New-Grad 2026",
-      "location": "San Jose, CA",
-      "posted": {
-        "value": "2026-10-08",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "1e7cff22-11a2-4cef-9a37-46efff6c5b94",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "2027",
-      "term_priority": 4,
-      "level": "new_grad",
-      "identity": "url:https://go.vansh.nyc/HS",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-13",
-      "location_display": "San Jose, CA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/HS",
       "term_inferred": false,
       "is_phd": false,
       "health_key": "vanshb03 New-Grad 2026",
@@ -289144,6 +289246,38 @@
     {
       "company": "TikTok",
       "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
+      "url": "https://lifeattiktok.com/search/7676652813409552645",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-08-31",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "4b81bd00-4b97-4ec4-954b-892368c48de0",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7676652813409552645",
+      "first_seen": "2026-08-31",
+      "last_seen": "2026-12-13",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7676652813409552645",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
       "url": "https://lifeattiktok.com/search/7676650607912601861",
       "source": "community",
       "source_name": "Community · SimplifyJobs S2026",
@@ -289183,38 +289317,6 @@
           "url": "https://lifeattiktok.com/search/7679220954338494773"
         }
       ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-      "url": "https://lifeattiktok.com/search/7676652813409552645",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "San Jose, CA",
-      "posted": {
-        "value": "2026-08-31",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "4b81bd00-4b97-4ec4-954b-892368c48de0",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7676652813409552645",
-      "first_seen": "2026-08-31",
-      "last_seen": "2026-12-13",
-      "location_display": "San Jose, CA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7676652813409552645",
-      "term_inferred": true,
-      "is_phd": false,
       "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
@@ -305853,102 +305955,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-      "url": "https://lifeattiktok.com/search/7672926068681951493",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-20",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "dcab0a63-0790-4990-ad6c-517c42b6436b",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7672926068681951493",
-      "first_seen": "2026-08-20",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7672926068681951493",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://lifeattiktok.com/search/7674029284224092421"
-        },
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/18A"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://lifeattiktok.com/search/7674029284224092421"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern",
-      "url": "https://lifeattiktok.com/search/7675847556668295429",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-20",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "a908b011-3049-4c5c-831e-b0a4e17ddebf",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7675847556668295429",
-      "first_seen": "2026-08-20",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7675847556668295429",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://lifeattiktok.com/search/7694045969844209973"
-        },
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://lifeattiktok.com/search/7694356134081972533"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://lifeattiktok.com/search/7694045969844209973"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://lifeattiktok.com/search/7694356134081972533"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Software Engineer Intern - Recommendation Infra - Performance Efficiency",
       "url": "https://lifeattiktok.com/search/7675159726676101381",
       "source": "community",
@@ -306118,6 +306124,102 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
+      "url": "https://lifeattiktok.com/search/7672926068681951493",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-20",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "dcab0a63-0790-4990-ad6c-517c42b6436b",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7672926068681951493",
+      "first_seen": "2026-08-20",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7672926068681951493",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://lifeattiktok.com/search/7674029284224092421"
+        },
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/18A"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://lifeattiktok.com/search/7674029284224092421"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern",
+      "url": "https://lifeattiktok.com/search/7675847556668295429",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-20",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "a908b011-3049-4c5c-831e-b0a4e17ddebf",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7675847556668295429",
+      "first_seen": "2026-08-20",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7675847556668295429",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://lifeattiktok.com/search/7694045969844209973"
+        },
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://lifeattiktok.com/search/7694356134081972533"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://lifeattiktok.com/search/7694045969844209973"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://lifeattiktok.com/search/7694356134081972533"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
     },
@@ -310403,6 +310505,44 @@
     },
     {
       "company": "TikTok",
+      "title": "Data Engineer Intern - Data Platform Global Live",
+      "url": "https://lifeattiktok.com/search/7674032146438162693",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-08-17",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "e95cee0e-a2ed-44d1-9017-9befd82e1561",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7674032146438162693",
+      "first_seen": "2026-08-17",
+      "last_seen": "2026-12-13",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7674032146438162693",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/18d"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
       "title": "Machine Learning Engineer Intern - E-Commerce Governance",
       "url": "https://lifeattiktok.com/search/7674029136531015941",
       "source": "community",
@@ -310441,44 +310581,6 @@
         {
           "source": "Community · SimplifyJobs S2027",
           "url": "https://lifeattiktok.com/search/7694366551807265029"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Data Engineer Intern - Data Platform Global Live",
-      "url": "https://lifeattiktok.com/search/7674032146438162693",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "San Jose, CA",
-      "posted": {
-        "value": "2026-08-17",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "e95cee0e-a2ed-44d1-9017-9befd82e1561",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7674032146438162693",
-      "first_seen": "2026-08-17",
-      "last_seen": "2026-12-13",
-      "location_display": "San Jose, CA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7674032146438162693",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/18d"
         }
       ],
       "health_key": "SimplifyJobs S2026",
@@ -315337,116 +315439,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Product Manager Intern - Ads Interface and Platform",
-      "url": "https://lifeattiktok.com/search/7672569081632229685",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-12",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "0e6104ee-b59a-435c-af2d-24c7e880c109",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Product Management",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7672569081632229685",
-      "first_seen": "2026-08-13",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7672569081632229685",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-      "url": "https://lifeattiktok.com/search/7672920375646488885",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-12",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "baeedb05-7415-43b1-a352-ff0efdc23b6b",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7672920375646488885",
-      "first_seen": "2026-08-13",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7672920375646488885",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://lifeattiktok.com/search/7694362229701069109"
-        },
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/Cw"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://lifeattiktok.com/search/7694362229701069109"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
-      "url": "https://lifeattiktok.com/search/7672881840860940597",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-12",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "0d1a5d14-2cc4-4c85-a1a6-aa02ecc2b4f8",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7672881840860940597",
-      "first_seen": "2026-08-13",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7672881840860940597",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Product Manager Intern - Signal and Identity Product",
       "url": "https://lifeattiktok.com/search/7672554809555192117",
       "source": "community",
@@ -315602,6 +315594,116 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Product Manager Intern - Ads Interface and Platform",
+      "url": "https://lifeattiktok.com/search/7672569081632229685",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-12",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "0e6104ee-b59a-435c-af2d-24c7e880c109",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Product Management",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7672569081632229685",
+      "first_seen": "2026-08-13",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7672569081632229685",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
+      "url": "https://lifeattiktok.com/search/7672920375646488885",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-12",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "baeedb05-7415-43b1-a352-ff0efdc23b6b",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7672920375646488885",
+      "first_seen": "2026-08-13",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7672920375646488885",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://lifeattiktok.com/search/7694362229701069109"
+        },
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/Cw"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://lifeattiktok.com/search/7694362229701069109"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
+      "url": "https://lifeattiktok.com/search/7672881840860940597",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-12",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "0d1a5d14-2cc4-4c85-a1a6-aa02ecc2b4f8",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7672881840860940597",
+      "first_seen": "2026-08-13",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7672881840860940597",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
     },
@@ -318518,6 +318620,44 @@
     },
     {
       "company": "TikTok",
+      "title": "Data Engineer Intern - Monetization Data",
+      "url": "https://lifeattiktok.com/search/7671232204182276405",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-08-10",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "fdd7e7ec-c300-4a26-931c-56c3adc48425",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7671232204182276405",
+      "first_seen": "2026-08-10",
+      "last_seen": "2026-12-13",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7671232204182276405",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/18f"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
       "title": "Software Engineer Intern - Global E-commerce-Search",
       "url": "https://lifeattiktok.com/search/7670839727059339525",
       "source": "community",
@@ -318560,44 +318700,6 @@
         {
           "source": "Community · SimplifyJobs S2027",
           "url": "https://lifeattiktok.com/search/7670839752644233525"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Data Engineer Intern - Monetization Data",
-      "url": "https://lifeattiktok.com/search/7671232204182276405",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "San Jose, CA",
-      "posted": {
-        "value": "2026-08-10",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "fdd7e7ec-c300-4a26-931c-56c3adc48425",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7671232204182276405",
-      "first_seen": "2026-08-10",
-      "last_seen": "2026-12-13",
-      "location_display": "San Jose, CA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7671232204182276405",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/18f"
         }
       ],
       "health_key": "SimplifyJobs S2026",
@@ -321242,52 +321344,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
-      "url": "https://lifeattiktok.com/search/7670247810111768837",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-06",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "d22b9a28-466e-4bdc-aa6e-bb61ca96a1e7",
-      "remote": null,
-      "department": "Fall 2026",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7670247810111768837",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7670247810111768837",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · SimplifyJobs S2026",
-          "url": "https://lifeattiktok.com/search/7694360101507762485"
-        },
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/CA"
-        },
-        {
-          "source": "Community · SimplifyJobs S2027",
-          "url": "https://lifeattiktok.com/search/7694360101507762485"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "LLM Post-training Engineer Intern - Research & Product",
       "url": "https://lifeattiktok.com/search/7670285031018432773",
       "source": "community",
@@ -321519,6 +321575,52 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
+      "url": "https://lifeattiktok.com/search/7670247810111768837",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-06",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "d22b9a28-466e-4bdc-aa6e-bb61ca96a1e7",
+      "remote": null,
+      "department": "Fall 2026",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7670247810111768837",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7670247810111768837",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · SimplifyJobs S2026",
+          "url": "https://lifeattiktok.com/search/7694360101507762485"
+        },
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/CA"
+        },
+        {
+          "source": "Community · SimplifyJobs S2027",
+          "url": "https://lifeattiktok.com/search/7694360101507762485"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
     },
@@ -322304,38 +322406,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Machine Learning Engineer Intern - Search",
-      "url": "https://lifeattiktok.com/search/7668396597746862341",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-05",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "633fde2a-eea3-462a-91b6-f0c8025fba8d",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7668396597746862341",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7668396597746862341",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Data Science Intern - TikTok Product",
       "url": "https://lifeattiktok.com/search/7669683639101884725",
       "source": "community",
@@ -322506,6 +322576,38 @@
       "location_display": "San Jose, CA",
       "is_remote": false,
       "canonical_url": "https://lifeattiktok.com/search/7670120579999385861",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern - Search",
+      "url": "https://lifeattiktok.com/search/7668396597746862341",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-05",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "633fde2a-eea3-462a-91b6-f0c8025fba8d",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7668396597746862341",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7668396597746862341",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
@@ -323928,114 +324030,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Backend Software Engineer Intern - Global E-Commerce",
-      "url": "https://lifeattiktok.com/search/7668834837268416821",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-04",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "08be4cf5-fcc4-47ed-82fc-2dc64c84d1b4",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7668834837268416821",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7668834837268416821",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/67"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce",
-      "url": "https://lifeattiktok.com/search/7668383643375257909",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-04",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "b6428bbb-bf53-4e9c-8121-3217159bb9b6",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7668383643375257909",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7668383643375257909",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Software Engineer Intern, Data Arch - E-commerce",
-      "url": "https://go.vansh.nyc/6n",
-      "source": "community",
-      "source_name": "Community · vanshb03 S2027",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-04",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "0d7566d2-73ff-4625-bcea-36fbbfa2bde4",
-      "remote": null,
-      "department": "Summer",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://go.vansh.nyc/6n",
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://go.vansh.nyc/6n",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/6s"
-        }
-      ],
-      "health_key": "vanshb03 S2027",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Machine Learning Engineer Intern - Data Search Local Service",
       "url": "https://lifeattiktok.com/search/7668381860191734021",
       "source": "community",
@@ -325205,6 +325199,114 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Backend Software Engineer Intern - Global E-Commerce",
+      "url": "https://lifeattiktok.com/search/7668834837268416821",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-04",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "08be4cf5-fcc4-47ed-82fc-2dc64c84d1b4",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7668834837268416821",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7668834837268416821",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/67"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce",
+      "url": "https://lifeattiktok.com/search/7668383643375257909",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-04",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "b6428bbb-bf53-4e9c-8121-3217159bb9b6",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7668383643375257909",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7668383643375257909",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Software Engineer Intern, Data Arch - E-commerce",
+      "url": "https://go.vansh.nyc/6n",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-04",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "0d7566d2-73ff-4625-bcea-36fbbfa2bde4",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/6n",
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/6n",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/6s"
+        }
+      ],
+      "health_key": "vanshb03 S2027",
       "misses": 0,
       "status": "open"
     },
@@ -328570,300 +328672,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Research Scientist Intern - Trust and Safety",
-      "url": "https://lifeattiktok.com/search/7662672903447988485",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "aa8461e0-479c-42e8-b21c-4489e4881002",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7662672903447988485",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7662672903447988485",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Software Engineer Intern - Trust and Safety Engineering",
-      "url": "https://lifeattiktok.com/search/7662684280234232117",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "55417269-0302-4607-96a4-1ed2b420ba05",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7662684280234232117",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7662684280234232117",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/6c"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Software Engineer Intern - Data Architecture - E-commerce",
-      "url": "https://lifeattiktok.com/search/7668582146236631349",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "b39e7951-0395-4c53-8303-28b2f26bd237",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7668582146236631349",
-      "first_seen": "2026-08-07",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7668582146236631349",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Software Engineer Intern",
-      "url": "https://lifeattiktok.com/search/7668582086899763461",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "53a8204a-f36a-48a4-acc6-87134c891a73",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7668582086899763461",
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7668582086899763461",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
-      "url": "https://lifeattiktok.com/search/7667934792727906565",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "ac3e3883-21b0-4ad1-8011-bf5060c01aab",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7667934792727906565",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7667934792727906565",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Backend Software Engineer New Grad - Feed Safety",
-      "url": "https://lifeattiktok.com/search/7663028952600807733",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs New-Grad",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "50d9a250-7c25-4fe5-861d-0c8ad7f9299a",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "new_grad",
-      "identity": "url:https://lifeattiktok.com/search/7663028952600807733",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7663028952600807733",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs New-Grad",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Backend Software Engineer New Grad - Trust & Safety",
-      "url": "https://lifeattiktok.com/search/7664533229944178949",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs New-Grad",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "3bf4faa5-c7e0-48ae-bb7e-3da108f4ae3d",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "new_grad",
-      "identity": "url:https://lifeattiktok.com/search/7664533229944178949",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7664533229944178949",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs New-Grad",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer New Grad",
-      "url": "https://lifeattiktok.com/search/7668376903708281141",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs New-Grad",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "b027e384-ef72-4db9-8ff3-c63ea36f4583",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "new_grad",
-      "identity": "url:https://lifeattiktok.com/search/7668376903708281141",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7668376903708281141",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs New-Grad",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Research Scientist New Grad - Trust and Safety",
-      "url": "https://lifeattiktok.com/search/7665977123255896325",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs New-Grad",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-08-03",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "c6c812c9-3a93-463d-b69d-ca06233a2c82",
-      "remote": null,
-      "department": "",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "new_grad",
-      "identity": "url:https://lifeattiktok.com/search/7665977123255896325",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7665977123255896325",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs New-Grad",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Research Scientist Intern - Content Intelligence",
       "url": "https://lifeattiktok.com/search/7662662842545539381",
       "source": "community",
@@ -330556,6 +330364,300 @@
       "location_display": "San Jose, CA",
       "is_remote": false,
       "canonical_url": "https://lifeattiktok.com/search/7668693662561634613",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Research Scientist Intern - Trust and Safety",
+      "url": "https://lifeattiktok.com/search/7662672903447988485",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "aa8461e0-479c-42e8-b21c-4489e4881002",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7662672903447988485",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7662672903447988485",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Software Engineer Intern - Trust and Safety Engineering",
+      "url": "https://lifeattiktok.com/search/7662684280234232117",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "55417269-0302-4607-96a4-1ed2b420ba05",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7662684280234232117",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7662684280234232117",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/6c"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Software Engineer Intern - Data Architecture - E-commerce",
+      "url": "https://lifeattiktok.com/search/7668582146236631349",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "b39e7951-0395-4c53-8303-28b2f26bd237",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7668582146236631349",
+      "first_seen": "2026-08-07",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7668582146236631349",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Software Engineer Intern",
+      "url": "https://lifeattiktok.com/search/7668582086899763461",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "53a8204a-f36a-48a4-acc6-87134c891a73",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7668582086899763461",
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7668582086899763461",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
+      "url": "https://lifeattiktok.com/search/7667934792727906565",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "ac3e3883-21b0-4ad1-8011-bf5060c01aab",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7667934792727906565",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7667934792727906565",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Backend Software Engineer New Grad - Feed Safety",
+      "url": "https://lifeattiktok.com/search/7663028952600807733",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs New-Grad",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "50d9a250-7c25-4fe5-861d-0c8ad7f9299a",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "new_grad",
+      "identity": "url:https://lifeattiktok.com/search/7663028952600807733",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7663028952600807733",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Backend Software Engineer New Grad - Trust & Safety",
+      "url": "https://lifeattiktok.com/search/7664533229944178949",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs New-Grad",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "3bf4faa5-c7e0-48ae-bb7e-3da108f4ae3d",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "new_grad",
+      "identity": "url:https://lifeattiktok.com/search/7664533229944178949",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7664533229944178949",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer New Grad",
+      "url": "https://lifeattiktok.com/search/7668376903708281141",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs New-Grad",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "b027e384-ef72-4db9-8ff3-c63ea36f4583",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "new_grad",
+      "identity": "url:https://lifeattiktok.com/search/7668376903708281141",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7668376903708281141",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Research Scientist New Grad - Trust and Safety",
+      "url": "https://lifeattiktok.com/search/7665977123255896325",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs New-Grad",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-08-03",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "c6c812c9-3a93-463d-b69d-ca06233a2c82",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "new_grad",
+      "identity": "url:https://lifeattiktok.com/search/7665977123255896325",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7665977123255896325",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs New-Grad",
@@ -346155,38 +346257,6 @@
     },
     {
       "company": "TikTok",
-      "title": "Applied Scientist Intern - Multiple Teams",
-      "url": "https://lifeattiktok.com/search/7633668456744503557",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-06-15",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "959910b0-58e2-40fa-be1a-bb91cbb1a2e9",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7633668456744503557",
-      "first_seen": "2026-09-04",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7633668456744503557",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
       "title": "Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program",
       "url": "https://lifeattiktok.com/search/7629248119245261061",
       "source": "community",
@@ -346243,6 +346313,102 @@
       "location_display": "San Jose, CA",
       "is_remote": false,
       "canonical_url": "https://lifeattiktok.com/search/7598849238706735365",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Research Scientist Intern - LLM Applications",
+      "url": "https://lifeattiktok.com/search/7629187524074342709",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "San Jose, CA",
+      "posted": {
+        "value": "2026-06-15",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "74c89fde-4677-4b10-b706-43f45065e8e4",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7629187524074342709",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "San Jose, CA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7629187524074342709",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Applied Scientist Intern - Multiple Teams",
+      "url": "https://lifeattiktok.com/search/7633668456744503557",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-06-15",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "959910b0-58e2-40fa-be1a-bb91cbb1a2e9",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7633668456744503557",
+      "first_seen": "2026-09-04",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7633668456744503557",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TikTok",
+      "title": "Research Scientist Intern-E-commerce Recommendation - LLM Applications",
+      "url": "https://lifeattiktok.com/search/7629188397976586501",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Seattle, WA",
+      "posted": {
+        "value": "2026-06-15",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "55c29391-7472-4e4d-a26f-2f38c7efc55e",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://lifeattiktok.com/search/7629188397976586501",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-13",
+      "location_display": "Seattle, WA",
+      "is_remote": false,
+      "canonical_url": "https://lifeattiktok.com/search/7629188397976586501",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
@@ -356351,70 +356517,6 @@
       "location_display": "San Jose, CA",
       "is_remote": false,
       "canonical_url": "https://jobs.bytedance.com/en/position/7629166796528535813/detail",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Research Scientist Intern - E-commerce Recommendation - Multiple Teams",
-      "url": "https://lifeattiktok.com/search/7629188397976586501",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Seattle, WA",
-      "posted": {
-        "value": "2026-04-17",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "55c29391-7472-4e4d-a26f-2f38c7efc55e",
-      "remote": null,
-      "department": "Summer 2026",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7629188397976586501",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "Seattle, WA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7629188397976586501",
-      "term_inferred": true,
-      "is_phd": false,
-      "health_key": "SimplifyJobs S2026",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TikTok",
-      "title": "Research Scientist Intern - E-commerce Recommendation - LLM Applications",
-      "url": "https://lifeattiktok.com/search/7629187524074342709",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "San Jose, CA",
-      "posted": {
-        "value": "2026-04-17",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "74c89fde-4677-4b10-b706-43f45065e8e4",
-      "remote": null,
-      "department": "Summer 2026",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://lifeattiktok.com/search/7629187524074342709",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-12-13",
-      "location_display": "San Jose, CA",
-      "is_remote": false,
-      "canonical_url": "https://lifeattiktok.com/search/7629187524074342709",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs S2026",
@@ -371562,7 +371664,7 @@
       "source_name": "Workday · Salesforce",
       "location": "California - San Francisco; Washington - Bellevue",
       "posted": {
-        "value": "2026-12-11",
+        "value": "2026-12-10",
         "precision": "approximate",
         "field": "postedOn"
       },
