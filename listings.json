@@ -1,27 +1,27 @@
 {
   "schema": 4,
-  "updated": "2026-12-20T07:28:28+00:00",
-  "count": 11382,
+  "updated": "2026-12-20T18:06:43+00:00",
+  "count": 11391,
   "metrics": {
-    "roles_open": 11382,
+    "roles_open": 11391,
     "roles_closed_tracked": 196,
-    "companies": 2280,
+    "companies": 2283,
     "sources_configured": 506,
     "sources_ok": 428,
     "sources_dead": 26,
     "sources_failed": 19,
     "by_level": {
-      "intern": 9896,
-      "new_grad": 1486
+      "intern": 9904,
+      "new_grad": 1487
     },
     "by_category": {
-      "Software Engineering": 5596,
-      "Data / ML / AI": 3723,
-      "Other Technical": 1586,
+      "Software Engineering": 5597,
+      "Data / ML / AI": 3728,
+      "Other Technical": 1589,
       "Product Management": 477
     },
     "by_source": {
-      "community": 10819,
+      "community": 10828,
       "greenhouse": 229,
       "ashby": 133,
       "workday": 54,
@@ -33,31 +33,31 @@
       "Ashby": 3,
       "workable": 2
     },
-    "dates_trusted": 11261,
+    "dates_trusted": 11270,
     "dates_trusted_pct": 98.9,
-    "dates_known": 11379,
+    "dates_known": 11388,
     "dates_known_pct": 100.0,
     "dates_unknown": 3,
-    "terms_inferred": 10270,
+    "terms_inferred": 10279,
     "first_party": 537,
     "first_party_pct": 4.7,
     "dedupe": {
       "input": 8233,
-      "merged": 3865,
+      "merged": 3862,
       "near_dupes": 18,
-      "output": 4350
+      "output": 4353
     },
     "lifecycle": {
-      "new": 3,
+      "new": 9,
       "returning": 0,
-      "still_open": 4347,
-      "closed": 1,
+      "still_open": 4344,
+      "closed": 0,
       "reopened": 0
     },
     "filtered_out": {
-      "not_early_career": 40341,
-      "not_technical": 5715,
-      "non_us": 1346,
+      "not_early_career": 40328,
+      "not_technical": 5716,
+      "non_us": 1345,
       "undergrad:phd_required": 275,
       "undergrad:masters_required": 82,
       "location_unknown": 66,
@@ -66,7 +66,7 @@
       "undergrad:advanced_degree_in_description": 2,
       "undergrad:senior_role": 1
     },
-    "remote_roles": 365
+    "remote_roles": 367
   },
   "source_health": {
     "dbt Labs": {
@@ -256,12 +256,12 @@
     },
     "Stripe": {
       "status": "ok",
-      "count": 741,
+      "count": 740,
       "ats": "greenhouse"
     },
     "Databricks": {
       "status": "ok",
-      "count": 745,
+      "count": 744,
       "ats": "greenhouse"
     },
     "Coinbase": {
@@ -276,7 +276,7 @@
     },
     "Airbnb": {
       "status": "ok",
-      "count": 189,
+      "count": 190,
       "ats": "greenhouse"
     },
     "Lyft": {
@@ -301,7 +301,7 @@
     },
     "Anthropic": {
       "status": "ok",
-      "count": 727,
+      "count": 725,
       "ats": "greenhouse"
     },
     "Scale AI": {
@@ -377,7 +377,7 @@
     },
     "Brex": {
       "status": "ok",
-      "count": 283,
+      "count": 278,
       "ats": "greenhouse"
     },
     "Gusto": {
@@ -387,7 +387,7 @@
     },
     "Samsara": {
       "status": "ok",
-      "count": 312,
+      "count": 308,
       "ats": "greenhouse"
     },
     "Flexport": {
@@ -422,7 +422,7 @@
     },
     "OpenAI": {
       "status": "ok",
-      "count": 906,
+      "count": 904,
       "ats": "ashby"
     },
     "Reddit": {
@@ -442,7 +442,7 @@
     },
     "Vercel": {
       "status": "ok",
-      "count": 82,
+      "count": 81,
       "ats": "greenhouse"
     },
     "Instacart": {
@@ -506,6 +506,11 @@
       "ats": "ashby",
       "error": "HTTP 404"
     },
+    "Palantir": {
+      "status": "ok",
+      "count": 315,
+      "ats": "lever"
+    },
     "Chime": {
       "status": "ok",
       "count": 76,
@@ -526,11 +531,6 @@
       "status": "ok",
       "count": 192,
       "ats": "ashby"
-    },
-    "Palantir": {
-      "status": "ok",
-      "count": 315,
-      "ats": "lever"
     },
     "Instabase": {
       "status": "not_found",
@@ -588,12 +588,18 @@
       "count": 31,
       "ats": "greenhouse"
     },
+    "NVIDIA": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "workday",
+      "error": "HTTP 429"
+    },
     "Point72": {
       "status": "ok",
       "count": 200,
       "ats": "greenhouse"
     },
-    "NVIDIA": {
+    "Adobe": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
@@ -604,7 +610,7 @@
       "count": 144,
       "ats": "greenhouse"
     },
-    "Adobe": {
+    "Workday": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
@@ -615,13 +621,7 @@
       "count": 40,
       "ats": "greenhouse"
     },
-    "Cisco": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "workday",
-      "error": "HTTP 429"
-    },
-    "Workday": {
+    "Visa": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
@@ -632,7 +632,7 @@
       "count": 43,
       "ats": "greenhouse"
     },
-    "Mastercard": {
+    "Cisco": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
@@ -642,12 +642,6 @@
       "status": "ok",
       "count": 312,
       "ats": "greenhouse"
-    },
-    "Visa": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "workday",
-      "error": "HTTP 429"
     },
     "Nuro": {
       "status": "ok",
@@ -664,12 +658,18 @@
       "count": 168,
       "ats": "greenhouse"
     },
+    "Samsung": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "workday",
+      "error": "HTTP 429"
+    },
     "Grafana Labs": {
       "status": "ok",
       "count": 104,
       "ats": "greenhouse"
     },
-    "Boeing": {
+    "Mastercard": {
       "status": "fetch_error",
       "count": 0,
       "ats": "workday",
@@ -679,12 +679,6 @@
       "status": "ok",
       "count": 87,
       "ats": "ashby"
-    },
-    "Samsung": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "workday",
-      "error": "HTTP 429"
     },
     "ClickHouse": {
       "status": "not_found",
@@ -713,11 +707,6 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Ubisoft": {
-      "status": "ok",
-      "count": 0,
-      "ats": "smartrecruiters"
-    },
     "Decagon": {
       "status": "ok",
       "count": 87,
@@ -738,6 +727,11 @@
       "count": 0,
       "ats": "greenhouse"
     },
+    "Ubisoft": {
+      "status": "ok",
+      "count": 0,
+      "ats": "smartrecruiters"
+    },
     "Hex": {
       "status": "ok",
       "count": 41,
@@ -748,19 +742,14 @@
       "count": 27,
       "ats": "greenhouse"
     },
-    "Astronomer": {
-      "status": "ok",
-      "count": 17,
-      "ats": "ashby"
-    },
     "Riot Games": {
       "status": "ok",
       "count": 191,
       "ats": "greenhouse"
     },
-    "Weaviate": {
+    "Astronomer": {
       "status": "ok",
-      "count": 1,
+      "count": 17,
       "ats": "ashby"
     },
     "Scopely": {
@@ -768,24 +757,30 @@
       "count": 154,
       "ats": "greenhouse"
     },
-    "LangChain": {
+    "Weaviate": {
       "status": "ok",
-      "count": 101,
+      "count": 1,
       "ats": "ashby"
+    },
+    "Boeing": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "workday",
+      "error": "HTTP 429"
     },
     "Snorkel AI": {
       "status": "ok",
       "count": 42,
       "ats": "greenhouse"
     },
+    "LangChain": {
+      "status": "ok",
+      "count": 101,
+      "ats": "ashby"
+    },
     "Modal": {
       "status": "ok",
       "count": 70,
-      "ats": "ashby"
-    },
-    "Fireworks AI": {
-      "status": "ok",
-      "count": 102,
       "ats": "ashby"
     },
     "Netlify": {
@@ -793,9 +788,9 @@
       "count": 2,
       "ats": "greenhouse"
     },
-    "Pinecone": {
+    "Fireworks AI": {
       "status": "ok",
-      "count": 9,
+      "count": 102,
       "ats": "ashby"
     },
     "PlanetScale": {
@@ -803,9 +798,9 @@
       "count": 4,
       "ats": "greenhouse"
     },
-    "LlamaIndex": {
+    "Pinecone": {
       "status": "ok",
-      "count": 5,
+      "count": 9,
       "ats": "ashby"
     },
     "PagerDuty": {
@@ -813,9 +808,9 @@
       "count": 43,
       "ats": "greenhouse"
     },
-    "RunPod": {
+    "LlamaIndex": {
       "status": "ok",
-      "count": 17,
+      "count": 5,
       "ats": "ashby"
     },
     "CircleCI": {
@@ -823,14 +818,9 @@
       "count": 18,
       "ats": "greenhouse"
     },
-    "Cerebras": {
+    "RunPod": {
       "status": "ok",
-      "count": 109,
-      "ats": "ashby"
-    },
-    "WorkOS": {
-      "status": "ok",
-      "count": 27,
+      "count": 17,
       "ats": "ashby"
     },
     "Contentful": {
@@ -838,14 +828,19 @@
       "count": 44,
       "ats": "greenhouse"
     },
+    "Cerebras": {
+      "status": "ok",
+      "count": 109,
+      "ats": "ashby"
+    },
     "Fastly": {
       "status": "ok",
       "count": 50,
       "ats": "greenhouse"
     },
-    "Neon": {
+    "WorkOS": {
       "status": "ok",
-      "count": 1,
+      "count": 27,
       "ats": "ashby"
     },
     "Together AI": {
@@ -853,19 +848,19 @@
       "count": 81,
       "ats": "greenhouse"
     },
-    "Airbyte": {
+    "Neon": {
       "status": "ok",
-      "count": 10,
+      "count": 1,
       "ats": "ashby"
     },
     "CoreWeave": {
       "status": "ok",
-      "count": 329,
+      "count": 330,
       "ats": "greenhouse"
     },
-    "Prefect": {
+    "Airbyte": {
       "status": "ok",
-      "count": 3,
+      "count": 10,
       "ats": "ashby"
     },
     "Temporal": {
@@ -874,9 +869,9 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Materialize": {
+    "Prefect": {
       "status": "ok",
-      "count": 5,
+      "count": 3,
       "ats": "ashby"
     },
     "LaunchDarkly": {
@@ -884,9 +879,9 @@
       "count": 32,
       "ats": "greenhouse"
     },
-    "PostHog": {
+    "Materialize": {
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "ats": "ashby"
     },
     "Tailscale": {
@@ -894,9 +889,9 @@
       "count": 98,
       "ats": "greenhouse"
     },
-    "Render": {
+    "PostHog": {
       "status": "ok",
-      "count": 40,
+      "count": 6,
       "ats": "ashby"
     },
     "Chainguard": {
@@ -904,9 +899,9 @@
       "count": 95,
       "ats": "greenhouse"
     },
-    "Railway": {
+    "Render": {
       "status": "ok",
-      "count": 7,
+      "count": 40,
       "ats": "ashby"
     },
     "Mixpanel": {
@@ -914,9 +909,9 @@
       "count": 37,
       "ats": "greenhouse"
     },
-    "Doppler": {
+    "Railway": {
       "status": "ok",
-      "count": 3,
+      "count": 7,
       "ats": "ashby"
     },
     "Checkr": {
@@ -924,9 +919,9 @@
       "count": 33,
       "ats": "greenhouse"
     },
-    "Socket": {
+    "Doppler": {
       "status": "ok",
-      "count": 25,
+      "count": 3,
       "ats": "ashby"
     },
     "Abnormal Security": {
@@ -935,9 +930,9 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Semgrep": {
+    "Socket": {
       "status": "ok",
-      "count": 16,
+      "count": 25,
       "ats": "ashby"
     },
     "Orca Security": {
@@ -945,9 +940,9 @@
       "count": 14,
       "ats": "greenhouse"
     },
-    "n8n": {
+    "Semgrep": {
       "status": "ok",
-      "count": 78,
+      "count": 16,
       "ats": "ashby"
     },
     "Backblaze": {
@@ -955,9 +950,9 @@
       "count": 35,
       "ats": "greenhouse"
     },
-    "Secureframe": {
+    "n8n": {
       "status": "ok",
-      "count": 12,
+      "count": 78,
       "ats": "ashby"
     },
     "Sauce Labs": {
@@ -965,9 +960,9 @@
       "count": 12,
       "ats": "greenhouse"
     },
-    "Drata": {
+    "Secureframe": {
       "status": "ok",
-      "count": 5,
+      "count": 12,
       "ats": "ashby"
     },
     "Stability AI": {
@@ -975,9 +970,9 @@
       "count": 5,
       "ats": "greenhouse"
     },
-    "ClickUp": {
+    "Drata": {
       "status": "ok",
-      "count": 42,
+      "count": 5,
       "ats": "ashby"
     },
     "SingleStore": {
@@ -985,9 +980,9 @@
       "count": 36,
       "ats": "greenhouse"
     },
-    "Physical Intelligence": {
+    "ClickUp": {
       "status": "ok",
-      "count": 40,
+      "count": 42,
       "ats": "ashby"
     },
     "Yugabyte": {
@@ -995,12 +990,22 @@
       "count": 21,
       "ats": "greenhouse"
     },
+    "Physical Intelligence": {
+      "status": "ok",
+      "count": 40,
+      "ats": "ashby"
+    },
+    "Descript": {
+      "status": "ok",
+      "count": 13,
+      "ats": "greenhouse"
+    },
     "Suno": {
       "status": "ok",
       "count": 44,
       "ats": "ashby"
     },
-    "Descript": {
+    "Honeycomb": {
       "status": "ok",
       "count": 13,
       "ats": "greenhouse"
@@ -1010,9 +1015,15 @@
       "count": 4,
       "ats": "ashby"
     },
-    "Honeycomb": {
+    "Ledger": {
+      "status": "not_found",
+      "count": 0,
+      "ats": "lever",
+      "error": "HTTP 404"
+    },
+    "Alloy": {
       "status": "ok",
-      "count": 13,
+      "count": 31,
       "ats": "greenhouse"
     },
     "Unstructured": {
@@ -1020,25 +1031,19 @@
       "count": 4,
       "ats": "ashby"
     },
-    "Alloy": {
+    "Treasury Prime": {
       "status": "ok",
-      "count": 31,
+      "count": 2,
       "ats": "greenhouse"
-    },
-    "Ledger": {
-      "status": "not_found",
-      "count": 0,
-      "ats": "lever",
-      "error": "HTTP 404"
     },
     "Ideogram": {
       "status": "ok",
       "count": 2,
       "ats": "ashby"
     },
-    "Treasury Prime": {
+    "Solaris": {
       "status": "ok",
-      "count": 2,
+      "count": 15,
       "ats": "greenhouse"
     },
     "Luma AI": {
@@ -1046,20 +1051,15 @@
       "count": 11,
       "ats": "ashby"
     },
-    "Solaris": {
+    "tastytrade": {
       "status": "ok",
-      "count": 14,
+      "count": 18,
       "ats": "greenhouse"
     },
     "Vanta": {
       "status": "ok",
       "count": 37,
       "ats": "ashby"
-    },
-    "tastytrade": {
-      "status": "ok",
-      "count": 18,
-      "ats": "greenhouse"
     },
     "Strike": {
       "status": "ok",
@@ -1132,6 +1132,11 @@
       "count": 10,
       "ats": "greenhouse"
     },
+    "Salesforce": {
+      "status": "ok",
+      "count": 517,
+      "ats": "workday"
+    },
     "Oscar Health": {
       "status": "ok",
       "count": 166,
@@ -1144,7 +1149,7 @@
     },
     "Wiz": {
       "status": "ok",
-      "count": 84,
+      "count": 83,
       "ats": "greenhouse"
     },
     "BeyondTrust": {
@@ -1152,15 +1157,15 @@
       "count": 33,
       "ats": "greenhouse"
     },
-    "Tanium": {
-      "status": "ok",
-      "count": 67,
-      "ats": "greenhouse"
-    },
     "Stytch": {
       "status": "ok",
       "count": 0,
       "ats": "ashby"
+    },
+    "Tanium": {
+      "status": "ok",
+      "count": 67,
+      "ats": "greenhouse"
     },
     "Bugcrowd": {
       "status": "ok",
@@ -1169,7 +1174,7 @@
     },
     "Axonius": {
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "ats": "greenhouse"
     },
     "Cribl": {
@@ -1183,14 +1188,24 @@
       "count": 15,
       "ats": "greenhouse"
     },
+    "Rula": {
+      "status": "ok",
+      "count": 29,
+      "ats": "ashby"
+    },
+    "Ro": {
+      "status": "ok",
+      "count": 52,
+      "ats": "lever"
+    },
     "Expel": {
       "status": "ok",
       "count": 3,
       "ats": "greenhouse"
     },
-    "Rula": {
+    "Insitro": {
       "status": "ok",
-      "count": 29,
+      "count": 17,
       "ats": "ashby"
     },
     "OneTrust": {
@@ -1202,16 +1217,6 @@
       "status": "ok",
       "count": 14,
       "ats": "greenhouse"
-    },
-    "Insitro": {
-      "status": "ok",
-      "count": 17,
-      "ats": "ashby"
-    },
-    "Ro": {
-      "status": "ok",
-      "count": 52,
-      "ats": "lever"
     },
     "Osano": {
       "status": "ok",
@@ -1225,7 +1230,7 @@
     },
     "Transmit Security": {
       "status": "ok",
-      "count": 14,
+      "count": 13,
       "ats": "greenhouse"
     },
     "Veriff": {
@@ -1238,25 +1243,20 @@
       "count": 19,
       "ats": "greenhouse"
     },
-    "Zocdoc": {
-      "status": "ok",
-      "count": 59,
-      "ats": "greenhouse"
-    },
     "Aurora Solar": {
       "status": "ok",
       "count": 2,
       "ats": "ashby"
     },
+    "Zocdoc": {
+      "status": "ok",
+      "count": 59,
+      "ats": "greenhouse"
+    },
     "Elation Health": {
       "status": "ok",
       "count": 10,
       "ats": "greenhouse"
-    },
-    "Salesforce": {
-      "status": "ok",
-      "count": 519,
-      "ats": "workday"
     },
     "Komodo Health": {
       "status": "ok",
@@ -1362,7 +1362,7 @@
     },
     "Community · SimplifyJobs S2026": {
       "status": "ok",
-      "count": 5153,
+      "count": 5152,
       "ats": "community_listings"
     },
     "Attentive": {
@@ -1372,7 +1372,7 @@
     },
     "Community · vanshb03 S2027": {
       "status": "ok",
-      "count": 2946,
+      "count": 2954,
       "ats": "community_listings"
     },
     "Braze": {
@@ -1512,6 +1512,11 @@
       "count": 7,
       "ats": "greenhouse"
     },
+    "Hermeus": {
+      "status": "ok",
+      "count": 80,
+      "ats": "lever"
+    },
     "Column": {
       "status": "ok",
       "count": 27,
@@ -1527,11 +1532,6 @@
       "status": "ok",
       "count": 324,
       "ats": "ashby"
-    },
-    "Hermeus": {
-      "status": "ok",
-      "count": 80,
-      "ats": "lever"
     },
     "Haize Labs": {
       "status": "ok",
@@ -1633,16 +1633,16 @@
       "count": 66,
       "ats": "ashby"
     },
-    "Belvedere Trading": {
-      "status": "ok",
-      "count": 9,
-      "ats": "lever"
-    },
     "Hightouch": {
       "status": "not_found",
       "count": 0,
       "ats": "greenhouse",
       "error": "HTTP 404"
+    },
+    "Belvedere Trading": {
+      "status": "ok",
+      "count": 9,
+      "ats": "lever"
     },
     "GrayMatter Robotics": {
       "status": "ok",
@@ -1684,15 +1684,15 @@
       "count": 55,
       "ats": "greenhouse"
     },
-    "Middesk": {
-      "status": "ok",
-      "count": 15,
-      "ats": "ashby"
-    },
     "PlusAI": {
       "status": "ok",
       "count": 42,
       "ats": "lever"
+    },
+    "Middesk": {
+      "status": "ok",
+      "count": 15,
+      "ats": "ashby"
     },
     "Overjet": {
       "status": "ok",
@@ -1715,20 +1715,20 @@
       "count": 9,
       "ats": "ashby"
     },
-    "pony.ai": {
+    "Canva": {
       "status": "ok",
-      "count": 9,
-      "ats": "workable"
+      "count": 39,
+      "ats": "smartrecruiters"
     },
     "Tenstorrent": {
       "status": "ok",
       "count": 12,
       "ats": "greenhouse"
     },
-    "Canva": {
+    "pony.ai": {
       "status": "ok",
-      "count": 39,
-      "ats": "smartrecruiters"
+      "count": 9,
+      "ats": "workable"
     },
     "Genesis Molecular AI": {
       "status": "ok",
@@ -1760,46 +1760,51 @@
       "count": 161,
       "ats": "greenhouse"
     },
+    "Walleye Capital": {
+      "status": "ok",
+      "count": 0,
+      "ats": "greenhouse"
+    },
     "Mach Industries": {
       "status": "not_found",
       "count": 0,
       "ats": "ashby",
       "error": "HTTP 404"
     },
-    "Walleye Capital": {
-      "status": "ok",
-      "count": 0,
-      "ats": "greenhouse"
-    },
     "Mercator": {
       "status": "ok",
       "count": 5,
       "ats": "ashby"
     },
-    "kos.ai": {
+    "Xsolla": {
       "status": "ok",
-      "count": 5,
-      "ats": "ashby"
+      "count": 183,
+      "ats": "lever"
     },
     "Neuralink": {
       "status": "ok",
       "count": 78,
       "ats": "greenhouse"
     },
+    "kos.ai": {
+      "status": "ok",
+      "count": 5,
+      "ats": "ashby"
+    },
     "Rivian and Volkswagen Group Technologies": {
       "status": "ok",
       "count": 164,
-      "ats": "ashby"
-    },
-    "Cybernetic Labs": {
-      "status": "ok",
-      "count": 30,
       "ats": "ashby"
     },
     "TMEIC": {
       "status": "ok",
       "count": 51,
       "ats": "workable"
+    },
+    "Cybernetic Labs": {
+      "status": "ok",
+      "count": 30,
+      "ats": "ashby"
     },
     "Fab2": {
       "status": "ok",
@@ -1811,29 +1816,24 @@
       "count": 17,
       "ats": "ashby"
     },
-    "Skydio": {
+    "Diversified Automation": {
       "status": "ok",
-      "count": 197,
-      "ats": "ashby"
+      "count": 5,
+      "ats": "lever"
     },
     "Western Digital": {
       "status": "ok",
       "count": 371,
       "ats": "smartrecruiters"
     },
+    "Skydio": {
+      "status": "ok",
+      "count": 197,
+      "ats": "ashby"
+    },
     "Persona AI": {
       "status": "ok",
       "count": 30,
-      "ats": "ashby"
-    },
-    "Diversified Automation": {
-      "status": "ok",
-      "count": 5,
-      "ats": "lever"
-    },
-    "Etched.ai": {
-      "status": "ok",
-      "count": 129,
       "ats": "ashby"
     },
     "HPR (Hyannis Port Research)": {
@@ -1841,20 +1841,20 @@
       "count": 10,
       "ats": "greenhouse"
     },
-    "Melotech": {
+    "Etched.ai": {
       "status": "ok",
-      "count": 13,
+      "count": 129,
       "ats": "ashby"
-    },
-    "LinkedIn": {
-      "status": "ok",
-      "count": 201,
-      "ats": "smartrecruiters"
     },
     "Rendezvous Robotics": {
       "status": "ok",
       "count": 19,
       "ats": "greenhouse"
+    },
+    "Melotech": {
+      "status": "ok",
+      "count": 13,
+      "ats": "ashby"
     },
     "Atomic Semi": {
       "status": "not_found",
@@ -1862,14 +1862,14 @@
       "ats": "ashby",
       "error": "HTTP 404"
     },
-    "Bosch": {
-      "status": "ok",
-      "count": 1000,
-      "ats": "smartrecruiters"
-    },
     "Terranova": {
       "status": "ok",
       "count": 14,
+      "ats": "ashby"
+    },
+    "Terminal": {
+      "status": "ok",
+      "count": 6,
       "ats": "ashby"
     },
     "Mobius Renewables": {
@@ -1878,50 +1878,50 @@
       "ats": "rippling",
       "error": "HTTP 403"
     },
-    "Terminal": {
-      "status": "ok",
-      "count": 6,
-      "ats": "ashby"
-    },
     "Valstad": {
       "status": "ok",
       "count": 1,
       "ats": "ashby"
-    },
-    "Voloridge": {
-      "status": "ok",
-      "count": 10,
-      "ats": "greenhouse"
     },
     "ShyftLabs": {
       "status": "ok",
       "count": 23,
       "ats": "lever"
     },
+    "Voloridge": {
+      "status": "ok",
+      "count": 10,
+      "ats": "greenhouse"
+    },
     "Melius": {
       "status": "ok",
       "count": 5,
       "ats": "ashby"
-    },
-    "Eulerity": {
-      "status": "ok",
-      "count": 13,
-      "ats": "greenhouse"
     },
     "Yotta Labs": {
       "status": "ok",
       "count": 4,
       "ats": "ashby"
     },
-    "Figure": {
+    "LinkedIn": {
       "status": "ok",
-      "count": 116,
+      "count": 201,
+      "ats": "smartrecruiters"
+    },
+    "Eulerity": {
+      "status": "ok",
+      "count": 13,
       "ats": "greenhouse"
     },
     "Astera": {
       "status": "ok",
       "count": 46,
       "ats": "ashby"
+    },
+    "Figure": {
+      "status": "ok",
+      "count": 116,
+      "ats": "greenhouse"
     },
     "Docugami": {
       "status": "ok",
@@ -1935,13 +1935,8 @@
     },
     "Veeam Software": {
       "status": "ok",
-      "count": 215,
+      "count": 217,
       "ats": "greenhouse"
-    },
-    "Magnet Forensics": {
-      "status": "ok",
-      "count": 30,
-      "ats": "lever"
     },
     "Anthelion Capital": {
       "status": "ok",
@@ -1953,25 +1948,25 @@
       "count": 0,
       "ats": "greenhouse"
     },
-    "ProNexus": {
-      "status": "ok",
-      "count": 0,
-      "ats": "workable"
-    },
     "Quadrillion": {
       "status": "ok",
       "count": 6,
       "ats": "ashby"
     },
-    "Integra FEC": {
-      "status": "ok",
-      "count": 12,
-      "ats": "greenhouse"
-    },
     "Multiply Labs": {
       "status": "ok",
       "count": 17,
       "ats": "lever"
+    },
+    "ProNexus": {
+      "status": "ok",
+      "count": 0,
+      "ats": "workable"
+    },
+    "Integra FEC": {
+      "status": "ok",
+      "count": 12,
+      "ats": "greenhouse"
     },
     "Turabify": {
       "status": "ok",
@@ -1983,20 +1978,20 @@
       "count": 301,
       "ats": "greenhouse"
     },
+    "Magnet Forensics": {
+      "status": "ok",
+      "count": 30,
+      "ats": "lever"
+    },
     "WallStreetQuants": {
       "status": "ok",
       "count": 4,
       "ats": "workable"
     },
-    "impact.com": {
+    "Phonely": {
       "status": "ok",
-      "count": 48,
-      "ats": "greenhouse"
-    },
-    "Luminance": {
-      "status": "ok",
-      "count": 58,
-      "ats": "workable"
+      "count": 7,
+      "ats": "ashby"
     },
     "StudyFetch": {
       "status": "fetch_error",
@@ -2004,26 +1999,10 @@
       "ats": "rippling",
       "error": "HTTP 403"
     },
-    "Phonely": {
+    "impact.com": {
       "status": "ok",
-      "count": 7,
-      "ats": "ashby"
-    },
-    "Bot Auto": {
-      "status": "ok",
-      "count": 19,
+      "count": 48,
       "ats": "greenhouse"
-    },
-    "Brio Water Technology": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "rippling",
-      "error": "HTTP 403"
-    },
-    "NBCUniversal": {
-      "status": "ok",
-      "count": 428,
-      "ats": "smartrecruiters"
     },
     "Cirrus Logic": {
       "status": "not_found",
@@ -2031,15 +2010,31 @@
       "ats": "lever",
       "error": "HTTP 404"
     },
+    "Luminance": {
+      "status": "ok",
+      "count": 58,
+      "ats": "workable"
+    },
     "Vital Lyfe": {
       "status": "ok",
       "count": 15,
       "ats": "ashby"
     },
-    "InstaLILY": {
+    "Brio Water Technology": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "rippling",
+      "error": "HTTP 403"
+    },
+    "Bot Auto": {
       "status": "ok",
-      "count": 20,
+      "count": 19,
       "ats": "greenhouse"
+    },
+    "Droyd Robotics": {
+      "status": "ok",
+      "count": 25,
+      "ats": "ashby"
     },
     "LightGuide, Inc.": {
       "status": "fetch_error",
@@ -2047,19 +2042,9 @@
       "ats": "rippling",
       "error": "HTTP 403"
     },
-    "Droyd Robotics": {
+    "InstaLILY": {
       "status": "ok",
-      "count": 25,
-      "ats": "ashby"
-    },
-    "HyperLight": {
-      "status": "ok",
-      "count": 14,
-      "ats": "workable"
-    },
-    "SK Hynix Memory Solution": {
-      "status": "ok",
-      "count": 27,
+      "count": 20,
       "ats": "greenhouse"
     },
     "Field AI": {
@@ -2067,10 +2052,25 @@
       "count": 68,
       "ats": "lever"
     },
+    "HyperLight": {
+      "status": "ok",
+      "count": 14,
+      "ats": "workable"
+    },
     "Cohere": {
       "status": "ok",
       "count": 135,
       "ats": "ashby"
+    },
+    "SK Hynix Memory Solution": {
+      "status": "ok",
+      "count": 27,
+      "ats": "greenhouse"
+    },
+    "Bosch": {
+      "status": "ok",
+      "count": 1000,
+      "ats": "smartrecruiters"
     },
     "Redwood Materials": {
       "status": "ok",
@@ -2093,20 +2093,10 @@
       "count": 2,
       "ats": "greenhouse"
     },
-    "Xsolla": {
-      "status": "ok",
-      "count": 183,
-      "ats": "lever"
-    },
     "Tacit": {
       "status": "ok",
       "count": 10,
       "ats": "ashby"
-    },
-    "Prophet": {
-      "status": "ok",
-      "count": 25,
-      "ats": "greenhouse"
     },
     "Kepler Communications": {
       "status": "ok",
@@ -2116,6 +2106,16 @@
     "NTT DATA AIVista": {
       "status": "ok",
       "count": 8,
+      "ats": "ashby"
+    },
+    "Prophet": {
+      "status": "ok",
+      "count": 25,
+      "ats": "greenhouse"
+    },
+    "GRITT ROBOTICS INC": {
+      "status": "ok",
+      "count": 18,
       "ats": "ashby"
     },
     "Denari": {
@@ -2129,9 +2129,9 @@
       "count": 28,
       "ats": "greenhouse"
     },
-    "GRITT ROBOTICS INC": {
+    "OpusClip": {
       "status": "ok",
-      "count": 18,
+      "count": 13,
       "ats": "ashby"
     },
     "BlackEdge Capital": {
@@ -2139,26 +2139,10 @@
       "count": 2,
       "ats": "greenhouse"
     },
-    "OpusClip": {
-      "status": "ok",
-      "count": 13,
-      "ats": "ashby"
-    },
     "Five Rings": {
       "status": "ok",
       "count": 22,
       "ats": "greenhouse"
-    },
-    "Dexterra Group": {
-      "status": "ok",
-      "count": 506,
-      "ats": "smartrecruiters"
-    },
-    "Gitar, Inc.": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "rippling",
-      "error": "HTTP 403"
     },
     "Bild AI": {
       "status": "ok",
@@ -2170,10 +2154,27 @@
       "count": 3,
       "ats": "greenhouse"
     },
+    "Gitar, Inc.": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "rippling",
+      "error": "HTTP 403"
+    },
     "Bloxd": {
       "status": "ok",
       "count": 0,
       "ats": "ashby"
+    },
+    "Dexmate": {
+      "status": "ok",
+      "count": 39,
+      "ats": "ashby"
+    },
+    "Egra": {
+      "status": "not_found",
+      "count": 0,
+      "ats": "ashby",
+      "error": "HTTP 404"
     },
     "Onware": {
       "status": "fetch_error",
@@ -2181,22 +2182,16 @@
       "ats": "rippling",
       "error": "HTTP 403"
     },
-    "Dexmate": {
+    "NBCUniversal": {
       "status": "ok",
-      "count": 39,
-      "ats": "ashby"
+      "count": 428,
+      "ats": "smartrecruiters"
     },
     "Pendulum Intelligence": {
       "status": "fetch_error",
       "count": 0,
       "ats": "rippling",
       "error": "HTTP 403"
-    },
-    "Egra": {
-      "status": "not_found",
-      "count": 0,
-      "ats": "ashby",
-      "error": "HTTP 404"
     },
     "Eragon": {
       "status": "ok",
@@ -2218,19 +2213,24 @@
       "count": 3,
       "ats": "ashby"
     },
-    "Red Bull": {
+    "Hubs.is": {
       "status": "ok",
-      "count": 1000,
-      "ats": "smartrecruiters"
+      "count": 9,
+      "ats": "ashby"
+    },
+    "Kirin": {
+      "status": "ok",
+      "count": 28,
+      "ats": "ashby"
     },
     "Argmax": {
       "status": "ok",
       "count": 3,
       "ats": "greenhouse"
     },
-    "Hubs.is": {
+    "NationGraph": {
       "status": "ok",
-      "count": 9,
+      "count": 0,
       "ats": "ashby"
     },
     "Hone Health": {
@@ -2238,42 +2238,37 @@
       "count": 10,
       "ats": "greenhouse"
     },
-    "Kirin": {
-      "status": "ok",
-      "count": 28,
-      "ats": "ashby"
-    },
-    "NationGraph": {
-      "status": "ok",
-      "count": 0,
-      "ats": "ashby"
-    },
     "Oligo Space": {
       "status": "not_found",
       "count": 0,
       "ats": "ashby",
       "error": "HTTP 404"
     },
-    "ConnectPrep": {
-      "status": "ok",
-      "count": 3,
-      "ats": "workable"
-    },
-    "Moment Energy": {
-      "status": "ok",
-      "count": 23,
-      "ats": "greenhouse"
-    },
     "Phonic": {
       "status": "ok",
       "count": 6,
       "ats": "ashby"
+    },
+    "Dexterra Group": {
+      "status": "ok",
+      "count": 505,
+      "ats": "smartrecruiters"
     },
     "Veeda AI": {
       "status": "not_found",
       "count": 0,
       "ats": "ashby",
       "error": "HTTP 404"
+    },
+    "Moment Energy": {
+      "status": "ok",
+      "count": 23,
+      "ats": "greenhouse"
+    },
+    "ConnectPrep": {
+      "status": "ok",
+      "count": 3,
+      "ats": "workable"
     },
     "Zuru": {
       "status": "ok",
@@ -2296,11 +2291,6 @@
       "count": 8,
       "ats": "ashby"
     },
-    "VetsEZ": {
-      "status": "ok",
-      "count": 75,
-      "ats": "breezy"
-    },
     "Constellation Space": {
       "status": "ok",
       "count": 4,
@@ -2311,6 +2301,16 @@
       "count": 12,
       "ats": "ashby"
     },
+    "VetsEZ": {
+      "status": "ok",
+      "count": 75,
+      "ats": "breezy"
+    },
+    "Institute of Foundation Models": {
+      "status": "ok",
+      "count": 48,
+      "ats": "lever"
+    },
     "Evolver": {
       "status": "ok",
       "count": 15,
@@ -2318,23 +2318,23 @@
     },
     "1X": {
       "status": "ok",
-      "count": 142,
+      "count": 143,
       "ats": "ashby"
     },
-    "Institute of Foundation Models": {
+    "WindBorne Systems": {
       "status": "ok",
-      "count": 48,
-      "ats": "lever"
+      "count": 5,
+      "ats": "ashby"
     },
     "TribalScale": {
       "status": "ok",
       "count": 12,
       "ats": "greenhouse"
     },
-    "WindBorne Systems": {
+    "Red Bull": {
       "status": "ok",
-      "count": 5,
-      "ats": "ashby"
+      "count": 1000,
+      "ats": "smartrecruiters"
     },
     "XPENG Motors": {
       "status": "ok",
@@ -2356,29 +2356,39 @@
       "count": 2,
       "ats": "ashby"
     },
-    "Instead": {
-      "status": "ok",
-      "count": 11,
-      "ats": "greenhouse"
-    },
     "Fluxergy": {
       "status": "ok",
       "count": 8,
       "ats": "lever"
+    },
+    "Instead": {
+      "status": "ok",
+      "count": 11,
+      "ats": "greenhouse"
     },
     "Astera Labs": {
       "status": "ok",
       "count": 0,
       "ats": "greenhouse"
     },
+    "Maxima": {
+      "status": "ok",
+      "count": 18,
+      "ats": "ashby"
+    },
+    "Reply": {
+      "status": "ok",
+      "count": 39,
+      "ats": "lever"
+    },
     "Quadric": {
       "status": "ok",
       "count": 0,
       "ats": "workable"
     },
-    "Maxima": {
+    "Binance": {
       "status": "ok",
-      "count": 18,
+      "count": 6,
       "ats": "ashby"
     },
     "Apera AI": {
@@ -2387,20 +2397,15 @@
       "ats": "greenhouse",
       "error": "HTTP 404"
     },
-    "Reply": {
+    "Lawrence Livermore National Laboratory (LLNL)": {
       "status": "ok",
-      "count": 39,
-      "ats": "lever"
-    },
-    "Binance": {
-      "status": "ok",
-      "count": 6,
-      "ats": "ashby"
-    },
-    "InfiniteQuant": {
-      "status": "ok",
-      "count": 3,
+      "count": 196,
       "ats": "smartrecruiters"
+    },
+    "Acceldata": {
+      "status": "ok",
+      "count": 41,
+      "ats": "lever"
     },
     "AfterQuery": {
       "status": "ok",
@@ -2412,9 +2417,9 @@
       "count": 2,
       "ats": "workable"
     },
-    "Lawrence Livermore National Laboratory (LLNL)": {
+    "InfiniteQuant": {
       "status": "ok",
-      "count": 196,
+      "count": 3,
       "ats": "smartrecruiters"
     },
     "Hiverge": {
@@ -2422,51 +2427,36 @@
       "count": 8,
       "ats": "ashby"
     },
+    "Rainmaker": {
+      "status": "ok",
+      "count": 21,
+      "ats": "lever"
+    },
     "Al Warren Oil Company": {
       "status": "ok",
       "count": 0,
       "ats": "workable"
-    },
-    "Acceldata": {
-      "status": "ok",
-      "count": 41,
-      "ats": "lever"
-    },
-    "Intuitive Surgical": {
-      "status": "ok",
-      "count": 832,
-      "ats": "smartrecruiters"
     },
     "Meshy": {
       "status": "ok",
       "count": 20,
       "ats": "ashby"
     },
-    "Rainmaker": {
-      "status": "ok",
-      "count": 21,
-      "ats": "lever"
-    },
     "Workato": {
       "status": "ok",
       "count": 37,
       "ats": "greenhouse"
-    },
-    "Omnis": {
-      "status": "fetch_error",
-      "count": 0,
-      "ats": "rippling",
-      "error": "HTTP 403"
     },
     "Sweatpals": {
       "status": "ok",
       "count": 3,
       "ats": "ashby"
     },
-    "Cloudforce": {
-      "status": "ok",
-      "count": 3,
-      "ats": "lever"
+    "Omnis": {
+      "status": "fetch_error",
+      "count": 0,
+      "ats": "rippling",
+      "error": "HTTP 403"
     },
     "SharkNinja": {
       "status": "ok",
@@ -2493,11 +2483,6 @@
       "count": 2,
       "ats": "greenhouse"
     },
-    "AXQ Capital": {
-      "status": "ok",
-      "count": 15,
-      "ats": "greenhouse"
-    },
     "Apex Technology, Inc.": {
       "status": "ok",
       "count": 138,
@@ -2508,9 +2493,9 @@
       "count": 56,
       "ats": "ashby"
     },
-    "Samaya": {
+    "AXQ Capital": {
       "status": "ok",
-      "count": 3,
+      "count": 15,
       "ats": "greenhouse"
     },
     "Super": {
@@ -2518,14 +2503,9 @@
       "count": 10,
       "ats": "ashby"
     },
-    "Codeage": {
+    "Samaya": {
       "status": "ok",
       "count": 3,
-      "ats": "smartrecruiters"
-    },
-    "Octaura": {
-      "status": "ok",
-      "count": 8,
       "ats": "greenhouse"
     },
     "Homebase": {
@@ -2538,35 +2518,55 @@
       "count": 2,
       "ats": "ashby"
     },
-    "Barkback": {
+    "Cloudforce": {
       "status": "ok",
-      "count": 6,
-      "ats": "smartrecruiters"
+      "count": 3,
+      "ats": "lever"
+    },
+    "Octaura": {
+      "status": "ok",
+      "count": 8,
+      "ats": "greenhouse"
     },
     "Poshmark": {
       "status": "ok",
       "count": 29,
       "ats": "ashby"
     },
+    "Codeage": {
+      "status": "ok",
+      "count": 3,
+      "ats": "smartrecruiters"
+    },
     "Output Biosciences": {
       "status": "ok",
       "count": 8,
       "ats": "ashby"
-    },
-    "MCG Health": {
-      "status": "ok",
-      "count": 9,
-      "ats": "greenhouse"
     },
     "Uncountable": {
       "status": "ok",
       "count": 30,
       "ats": "ashby"
     },
-    "RESPEC": {
+    "Barkback": {
       "status": "ok",
-      "count": 174,
+      "count": 6,
       "ats": "smartrecruiters"
+    },
+    "MCG Health": {
+      "status": "ok",
+      "count": 9,
+      "ats": "greenhouse"
+    },
+    "Intuitive Surgical": {
+      "status": "ok",
+      "count": 832,
+      "ats": "smartrecruiters"
+    },
+    "Waabi": {
+      "status": "ok",
+      "count": 68,
+      "ats": "lever"
     },
     "Internship": {
       "status": "ok",
@@ -2575,18 +2575,8 @@
     },
     "Community · SimplifyJobs New-Grad": {
       "status": "ok",
-      "count": 3048,
+      "count": 3045,
       "ats": "community_listings"
-    },
-    "Smiths Detection": {
-      "status": "ok",
-      "count": 628,
-      "ats": "smartrecruiters"
-    },
-    "Waabi": {
-      "status": "ok",
-      "count": 68,
-      "ats": "lever"
     },
     "Tilde Research": {
       "status": "not_found",
@@ -2596,7 +2586,7 @@
     },
     "Community · vanshb03 New-Grad 2026": {
       "status": "ok",
-      "count": 927,
+      "count": 925,
       "ats": "community_listings"
     },
     "Fundwell": {
@@ -2606,8 +2596,13 @@
     },
     "Community · SimplifyJobs S2027": {
       "status": "ok",
-      "count": 5153,
+      "count": 5152,
       "ats": "community_listings"
+    },
+    "RESPEC": {
+      "status": "ok",
+      "count": 174,
+      "ats": "smartrecruiters"
     },
     "HCompany": {
       "status": "ok",
@@ -2628,6 +2623,11 @@
       "status": "ok",
       "count": 16,
       "ats": "ashby"
+    },
+    "Smiths Detection": {
+      "status": "ok",
+      "count": 628,
+      "ats": "smartrecruiters"
     },
     "Prior Labs": {
       "status": "ok",
@@ -2675,6 +2675,70 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Chicago Transit Authority",
+      "title": "Transit Data Analyst Intern",
+      "url": "https://go.vansh.nyc/26l",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Chicago, IL",
+      "posted": {
+        "value": "2026-12-19",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "d6f8b055-f755-4b19-8f82-4d9430fe66ba",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/26l",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Chicago, IL",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/26l",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Chicago Transit Authority",
+      "title": "Safety Data Analyst Intern",
+      "url": "https://go.vansh.nyc/26n",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Chicago, IL",
+      "posted": {
+        "value": "2026-12-19",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "ff30553f-121f-4706-b864-7f19c7a749c0",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/26n",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Chicago, IL",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/26n",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
       "misses": 0,
       "status": "open"
     },
@@ -2768,6 +2832,38 @@
       "location_display": "Valencia, CA",
       "is_remote": false,
       "canonical_url": "https://go.vansh.nyc/26b",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Spectrum Brands",
+      "title": "AI & Automation Development Intern",
+      "url": "https://go.vansh.nyc/26k",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "United States",
+      "posted": {
+        "value": "2026-12-19",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "5aba2ac0-f6fd-4b2a-92f8-b435a4fd9589",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/26k",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "United States",
+      "is_remote": false,
+      "canonical_url": "https://go.vansh.nyc/26k",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "vanshb03 S2027",
@@ -4297,6 +4393,102 @@
       "status": "open"
     },
     {
+      "company": "Infleqtion",
+      "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
+      "url": "https://apply.workable.com/infleqtion/j/588EF5FDD7/apply",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Madison, WI; Chicago, IL",
+      "posted": {
+        "value": "2026-12-18",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "da9d9471-8b37-4378-8e09-fba3a159599b",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Other Technical",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://apply.workable.com/infleqtion/j/588EF5FDD7/apply",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Madison, WI; Chicago, IL",
+      "is_remote": false,
+      "canonical_url": "https://apply.workable.com/infleqtion/j/588EF5FDD7/apply",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Infleqtion",
+      "title": "Embedded Systems Intern - Distributed Online Decoders",
+      "url": "https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Madison, WI; Chicago, IL",
+      "posted": {
+        "value": "2026-12-18",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "6757830f-f771-47fc-9d9a-df816bca557d",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Other Technical",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Madison, WI; Chicago, IL",
+      "is_remote": false,
+      "canonical_url": "https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Infleqtion",
+      "title": "Embedded Systems Intern - Time-Sensitive Networks",
+      "url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Madison, WI; Chicago, IL",
+      "posted": {
+        "value": "2026-12-18",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "0f71552f-e4ed-419c-b53b-7f05cfde40df",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Other Technical",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://apply.workable.com/infleqtion/j/08C5925B21/apply",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Madison, WI; Chicago, IL",
+      "is_remote": false,
+      "canonical_url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
       "company": "Investure",
       "title": "Software Engineer Intern",
       "url": "https://investure.bamboohr.com/careers/87/",
@@ -5535,6 +5727,70 @@
         }
       ],
       "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Unanet",
+      "title": "AI Builder Intern",
+      "url": "https://go.vansh.nyc/26g",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Remote; United States",
+      "posted": {
+        "value": "2026-12-18",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "11fe9f28-3c6a-47ba-9923-0a2c9191e450",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/26g",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Remote; United States",
+      "is_remote": true,
+      "canonical_url": "https://go.vansh.nyc/26g",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "Unanet",
+      "title": "AI Data Strategy Intern",
+      "url": "https://go.vansh.nyc/26h",
+      "source": "community",
+      "source_name": "Community · vanshb03 S2027",
+      "location": "Remote; United States",
+      "posted": {
+        "value": "2026-12-18",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "2b7e5d14-2fec-4945-b2d9-da4a52a23250",
+      "remote": null,
+      "department": "Summer",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://go.vansh.nyc/26h",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Remote; United States",
+      "is_remote": true,
+      "canonical_url": "https://go.vansh.nyc/26h",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "vanshb03 S2027",
       "misses": 0,
       "status": "open"
     },
@@ -9401,6 +9657,44 @@
     {
       "company": "TerraPower",
       "title": "AI Developer Intern",
+      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Bellevue, WA",
+      "posted": {
+        "value": "2026-12-16",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
+      "remote": null,
+      "department": "Summer 2027",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "location_display": "Bellevue, WA",
+      "is_remote": false,
+      "canonical_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/22Y"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "TerraPower",
+      "title": "AI Developer Intern",
       "url": "https://go.vansh.nyc/22Y",
       "source": "community",
       "source_name": "Community · vanshb03 S2027",
@@ -9427,44 +9721,6 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "vanshb03 S2027",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "TerraPower",
-      "title": "AI Developer Intern",
-      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Bellevue, WA",
-      "posted": {
-        "value": "2026-12-16",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
-      "remote": null,
-      "department": "Summer 2027",
-      "is_first_party": false,
-      "category": "Software Engineering",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "location_display": "Bellevue, WA",
-      "is_remote": false,
-      "canonical_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/22Y"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
     },
@@ -13235,6 +13491,44 @@
     {
       "company": "WSP",
       "title": "Data Science Intern",
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs S2026",
+      "location": "Exton, PA",
+      "posted": {
+        "value": "2026-12-15",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
+      "remote": null,
+      "department": "N/A",
+      "is_first_party": false,
+      "category": "Data / ML / AI",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "intern",
+      "identity": "url:https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-20",
+      "location_display": "Exton, PA",
+      "is_remote": false,
+      "canonical_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
+      "term_inferred": true,
+      "is_phd": false,
+      "merged_from": [
+        {
+          "source": "Community · vanshb03 S2027",
+          "url": "https://go.vansh.nyc/213"
+        }
+      ],
+      "health_key": "SimplifyJobs S2026",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "WSP",
+      "title": "Data Science Intern",
       "url": "https://go.vansh.nyc/213",
       "source": "community",
       "source_name": "Community · vanshb03 S2027",
@@ -13261,44 +13555,6 @@
       "term_inferred": true,
       "is_phd": false,
       "health_key": "vanshb03 S2027",
-      "misses": 0,
-      "status": "open"
-    },
-    {
-      "company": "WSP",
-      "title": "Data Science Intern",
-      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
-      "source": "community",
-      "source_name": "Community · SimplifyJobs S2026",
-      "location": "Exton, PA",
-      "posted": {
-        "value": "2026-12-15",
-        "precision": "exact",
-        "field": "date_posted"
-      },
-      "ats_job_id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
-      "remote": null,
-      "department": "N/A",
-      "is_first_party": false,
-      "category": "Data / ML / AI",
-      "term": "Summer 2027",
-      "term_priority": 0,
-      "level": "intern",
-      "identity": "url:https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "location_display": "Exton, PA",
-      "is_remote": false,
-      "canonical_url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
-      "term_inferred": true,
-      "is_phd": false,
-      "merged_from": [
-        {
-          "source": "Community · vanshb03 S2027",
-          "url": "https://go.vansh.nyc/213"
-        }
-      ],
-      "health_key": "SimplifyJobs S2026",
       "misses": 0,
       "status": "open"
     },
@@ -25999,6 +26255,38 @@
       "location_display": "Redmond, WA; Santa Clara, CA",
       "is_remote": false,
       "canonical_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918",
+      "term_inferred": true,
+      "is_phd": false,
+      "health_key": "SimplifyJobs New-Grad",
+      "misses": 0,
+      "status": "open"
+    },
+    {
+      "company": "NewsBreak",
+      "title": "Data Infrastructure Engineer New Grad",
+      "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+      "source": "community",
+      "source_name": "Community · SimplifyJobs New-Grad",
+      "location": "Mountain View, CA",
+      "posted": {
+        "value": "2026-12-09",
+        "precision": "exact",
+        "field": "date_posted"
+      },
+      "ats_job_id": "5b3eafec-a328-4448-a9bc-570c116fd430",
+      "remote": null,
+      "department": "",
+      "is_first_party": false,
+      "category": "Software Engineering",
+      "term": "Summer 2027",
+      "term_priority": 0,
+      "level": "new_grad",
+      "identity": "url:https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Mountain View, CA",
+      "is_remote": false,
+      "canonical_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006",
       "term_inferred": true,
       "is_phd": false,
       "health_key": "SimplifyJobs New-Grad",
@@ -76419,7 +76707,7 @@
       "level": "intern",
       "identity": "url:https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?embed=true",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-20",
       "location_display": "Washington, DC",
       "is_remote": false,
       "canonical_url": "https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?embed=true",
@@ -145595,7 +145883,7 @@
       "level": "intern",
       "identity": "url:https://job-boards.greenhouse.io/gardacp/jobs/6238021004",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-20",
       "location_display": "Wayzata, MN",
       "is_remote": false,
       "canonical_url": "https://job-boards.greenhouse.io/gardacp/jobs/6238021004",
@@ -358295,7 +358583,7 @@
       "level": "intern",
       "identity": "url:https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application",
       "first_seen": "2026-08-09",
-      "last_seen": "2026-10-23",
+      "last_seen": "2026-12-20",
       "location_display": "San Carlos, CA",
       "is_remote": false,
       "canonical_url": "https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application",
@@ -388989,7 +389277,7 @@
       "source_name": "Workday · Salesforce",
       "location": "New York - New York",
       "posted": {
-        "value": "2026-12-15",
+        "value": "2026-12-14",
         "precision": "approximate",
         "field": "postedOn"
       },
@@ -389021,7 +389309,7 @@
       "source_name": "Workday · Salesforce",
       "location": "California - San Francisco; Washington - Bellevue",
       "posted": {
-        "value": "2026-12-11",
+        "value": "2026-12-10",
         "precision": "approximate",
         "field": "postedOn"
       },
