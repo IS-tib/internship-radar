@@ -2,8 +2,8 @@
 
 A self-updating board of **US software, data/ML, and product roles for undergraduates**, scraped straight from company job boards and ranked **newest-first**.
 
-**11615 open roles** · **2326 companies** · **426/506 sources healthy** · updated 2026-12-24 19:45 UTC  
-10102 internships · 1513 new-grad · SWE 5684 · Data/ML 3832 · Tech 1616 · PM 483
+**11627 open roles** · **2332 companies** · **426/506 sources healthy** · updated 2026-12-25 08:26 UTC  
+10113 internships · 1514 new-grad · SWE 5689 · Data/ML 3837 · Tech 1617 · PM 484
 
 > **Scope.** Undergraduate-eligible roles located in the United States. Postings restricted to PhD, Master's, or graduate students are filtered out, as are senior/experienced positions. A role is only included when its location gives positive evidence of being US-based — a bare "Remote" with no country is excluded rather than assumed.
 
@@ -19,439 +19,439 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 >
 > Only exact dates earn the 🆕 badge. A `~` before a term (e.g. `~Summer 2027`) means the term was inferred from the posting date because the title didn't state one.
 
-## 🆕 Just posted — last 7 days (363)
+## 🆕 Just posted — last 7 days (297)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ByteDance | Software Engineer Project Intern, AI Agent Security 🆕 | SWE | Intern | ~Summer 2027 | San Jose, CA | 0 days ago | [apply](https://go.vansh.nyc/28L) |
-| Consumers Credit Union | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Lake Forest, IL | 0 days ago | [apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) |
-| Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 0 days ago | [apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
-| Evolve Technology | Applied Scientist Intern, CV and Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 0 days ago | [apply](https://go.vansh.nyc/28Q) |
-| Guardant Health | Software AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 0 days ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) |
-| Guardant Health | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 0 days ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
-| Guardant Health | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 0 days ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) |
-| Guardant Health | AI/Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 0 days ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) |
-| Intuitive Surgical | AI Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA, us | 0 days ago | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168821019) |
-| Summit Credit Union | Software/Application Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Cottage Grove, WI | 0 days ago | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) |
-| Summit Credit Union | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Cottage Grove, WI | 0 days ago | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
-| United Mailing Services | Entry-Level Data Analyst 🆕 | Data/ML | New grad | ~Summer 2027 | Brookfield, WI | 0 days ago | [apply](https://unitedmailingservices.bamboohr.com/careers/48/) |
-| Adobe | GTM AI Product Management Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
-| Adobe | GTM AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
-| Analog Devices | AI and Agentic Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA; Canada | 1 day ago | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) |
-| Analog Devices | AI and Agentic Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 1 day ago | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128) |
-| Cincinnati Financial | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Fairfield, OH | 1 day ago | [apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
-| Cognitiv | Machine Learning Engineer New Grad - Features 🆕 | Data/ML | New grad | ~Summer 2027 | San Mateo, CA | 1 day ago | [apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) |
-| Cognitiv | New Grad 2027: Machine Learning Engineer, Features 🆕 | Data/ML | New grad | 2027 | San Mateo, CA | 1 day ago | [apply](https://go.vansh.nyc/28j) |
-| Databricks | AI Forward Deployed Engineer New Grad 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA; New York, NY | 1 day ago | [apply](https://boards.greenhouse.io/embed/job_app?token=8975456002) |
-| Databricks | New Grad: AI Forward Deployed Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA; New York, NY | 1 day ago | [apply](https://go.vansh.nyc/28l) |
-| Datalab USA | Production Programmer – Entry Level SQL Developer 🆕 | SWE | New grad | ~Summer 2027 | Germantown, MD | 1 day ago | [apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
-| Engelhart | Quantitative Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 1 day ago | [apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
-| Evolv Technologies | ML Engineer Intern, Edge AI & Model Optimization 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://go.vansh.nyc/28B) |
-| Evolve Technology | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
-| Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
-| INNIO | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Waukesha, WI | 1 day ago | [apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
-| KIPP DC | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Washington, DC | 1 day ago | [apply](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) |
-| NVIDIA | New Grad 2027: Software Engineer, Full Stack 🆕 | SWE | New grad | 2027 | Santa Clara, CA | 1 day ago | [apply](https://go.vansh.nyc/27W) |
-| NetApp | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) |
-| Neurocrine Biosciences | R&D IT Analyst & Applied AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 1 day ago | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) |
-| Neurocrine Biosciences | Clinical Solutions Data Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 1 day ago | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
-| OceanX | Data & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) |
-| OceanX | Data & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://go.vansh.nyc/28G) |
-| Overview Energy | Electrical Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Ashburn, VA | 1 day ago | [apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true) |
-| Overview Energy | Embedded Systems Intern 🆕 | Tech | Intern | ~Summer 2027 | Ashburn, VA | 1 day ago | [apply](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true) |
-| QuEra Computing | Applied AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 1 day ago | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) |
-| Qube Research & Technologies | Quantitative Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 1 day ago | [apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |
-| SPS Commerce | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 1 day ago | [apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
-| Samsung Research America | Research Intern - Agentic Browser Research Engineer 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 1 day ago | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
-| SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) 🆕 | Tech | Intern | Summer 2027 | Needham, MA, United States | 1 day ago | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006) |
-| Silna Health | AI Deployment Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) |
-| Silna Health | AI Deployment Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://go.vansh.nyc/28J) |
-| United Educators | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Bethesda, MD | 1 day ago | [apply](https://go.vansh.nyc/287) |
-| Vallourec | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 1 day ago | [apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
-| Veolia | Manufacturing Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boulder, CO | 1 day ago | [apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
-| Viavi Solutions | Software Engineering Co-op 🆕 | SWE | Intern | ~Summer 2027 | Bothell, WA | 1 day ago | [apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
-| Weave | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Lehi, UT | 1 day ago | [apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) |
-| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://go.vansh.nyc/28T) |
-| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 1 day ago | [apply](https://go.vansh.nyc/28U) |
-| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | Chicago, IL | 1 day ago | [apply](https://go.vansh.nyc/28V) |
-| Zions Bancorporation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Midvale, UT | 1 day ago | [apply](https://go.vansh.nyc/28N) |
-| AeroVironment | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Simi Valley, CA | 2 days ago | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
-| AeroVironment | Software Engineering Intern - Underwater Robotics 🆕 | SWE | Intern | ~Summer 2027 | Pottstown, PA | 2 days ago | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
-| Amazon | Software Engineer Early Career - AWS Data Services 🆕 | SWE | New grad | ~Summer 2027 | Boston, MA; Seattle, WA | 2 days ago | [apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
-| Amentum | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Huntsville, AL | 2 days ago | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
-| BEUMER Group | AI Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Somerset, NJ | 2 days ago | [apply](https://go.vansh.nyc/27o) |
-| Bloom Energy | System Test Engineering Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Fremont, CA | 2 days ago | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
-| Bosch | AI/ML: Foundation Models - Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA, us | 2 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| Bosch | Software Engineering Intern – Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA, us | 2 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| Bosch | Foundation Models Intern, AI/ML 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://go.vansh.nyc/27h) |
-| Bosch | Software Engineer Intern, Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://go.vansh.nyc/27t) |
-| CYLNDR Studios | Junior Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Durham, NC; New York, NY | 2 days ago | [apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
-| CYLNDR Studios | Junior Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/27H) |
-| Capstone Research Corporation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Colorado Springs, CO | 2 days ago | [apply](https://go.vansh.nyc/283) |
-| Collaborative Robotics | Robotics Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Santa Clara, CA | 2 days ago | [apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) |
-| Eaton | Electronics Hardware Engineer Intern - Research & Development Engineering 🆕 | Tech | Intern | ~Summer 2027 | Moon Twp, PA | 2 days ago | [apply](https://eaton.eightfold.ai/careers/job/687240985494) |
-| Element Biosciences | Embedded Systems Intern 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
-| Element Biosciences | Embedded System Intern 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://go.vansh.nyc/27N) |
-| Entergy | Data Scientist/Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New Orleans, LA | 2 days ago | [apply](https://go.vansh.nyc/28g) |
-| Faith Technologies | Data Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Menasha, WI | 2 days ago | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
-| Faith Technologies | AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Menasha, WI | 2 days ago | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
-| Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 2 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
-| Idaho National Laboratory | Embedded Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Idaho Falls, ID | 2 days ago | [apply](https://go.vansh.nyc/27x) |
-| Infleqtion | Quantum Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Chicago, IL | 2 days ago | [apply](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) |
-| Intuitive Surgical | Computer Vision Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA, us | 2 days ago | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
-| Kodiak Robotics | Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Mountain View, CA | 2 days ago | [apply](https://go.vansh.nyc/27p) |
-| Leidos | AI/Automation Development Intern, Assessment & Authorization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 2 days ago | [apply](https://go.vansh.nyc/27Q) |
-| Leidos | AI/Automation Development Intern - Assessment & Authorization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote (US) | 2 days ago | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) |
-| Lockheed Martin | Cyber Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Herndon, VA | 2 days ago | [apply](https://go.vansh.nyc/28v) |
-| MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op, Group 11-80 🆕 | Data/ML | Intern | ~Summer 2027 | Lexington, MA | 2 days ago | [apply](https://go.vansh.nyc/285) |
-| Medicus Economics | Early-Career Health Data Analyst Using R 🆕 | Data/ML | New grad | ~Summer 2027 | Boston, MA | 2 days ago | [apply](https://medicuseconomics.bamboohr.com/careers/66/) |
-| NVIDIA | Technical Marketing Engineer Intern - Physical AI 🆕 | Data/ML | Intern | ~Summer 2027 | Santa Clara, CA | 2 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
-| NVIDIA | New Grad 2027: System Software Engineer 🆕 | SWE | New grad | 2027 | Santa Clara, CA | 2 days ago | [apply](https://go.vansh.nyc/27q) |
-| NVIDIA | Software Engineer New Grad - Full Stack 🆕 | SWE | New grad | ~Summer 2027 | United States | 2 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
-| Northwell Health | Software Engineer Intern, Urology 🆕 | SWE | Intern | ~Summer 2027 | Lake Success, NY | 2 days ago | [apply](https://go.vansh.nyc/27X) |
-| Riddell | AI and Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irving, TX | 2 days ago | [apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
-| Riddell | AI and Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irving, TX | 2 days ago | [apply](https://go.vansh.nyc/27f) |
-| Rio Tinto | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Superior, AZ | 2 days ago | [apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
-| Robert Bosch LLC | Software Engineering Intern, Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://go.vansh.nyc/284) |
-| Rolls-Royce Motorcars | Digitalization Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodruff, SC | 2 days ago | [apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) |
-| Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI 🆕 | SWE | Intern | ~Summer 2027 | Greenville, SC | 2 days ago | [apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) |
-| Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI 🆕 | SWE | Intern | ~Summer 2027 | Greenville, SC | 2 days ago | [apply](https://go.vansh.nyc/27i) |
-| Rolls-Royce Motorcars | Digitalization Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodruff, SC | 2 days ago | [apply](https://go.vansh.nyc/27j) |
-| Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern 🆕 | SWE | Intern | ~Summer 2027 | Aiken, SC | 2 days ago | [apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
-| Savannah River National Laboratory | Global Security Software Engineer Undergraduate Intern 🆕 | SWE | Intern | ~Summer 2027 | Aiken, SC | 2 days ago | [apply](https://go.vansh.nyc/27v) |
-| Seagate Technology | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 2 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) |
-| Seagate Technology | Embedded Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 2 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineering-Intern-CO-80501/1440878400/?ats=successfactors) |
-| Seagate Technology | Advanced Signal Processing and Embedded Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 2 days ago | [apply](https://seagatecareers.com/job/Shakopee-Intern-Advanced-Signal-Processing-and-Embedded-Engineer-MN/1454953700/?ats=successfactors) |
-| Seagate Technology | Embedded Software Engineer – Early Career 🆕 | SWE | New grad | ~Summer 2027 | Shakopee, MN; Longmont, CO | 2 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
-| Seagate Technology | Research Intern - ML and Security 🆕 | Data/ML | Intern | ~Summer 2027 | Shakopee, MN | 2 days ago | [apply](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) |
-| Seagate Technology | Hardware Engineering Design Intern 🆕 | Tech | Intern | ~Summer 2027 | Shakopee, MN | 2 days ago | [apply](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) |
-| Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software 🆕 | SWE | Intern | ~Summer 2027 | Bloomington, MN; Fremont, CA | 2 days ago | [apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
-| Seagate Technology | Generative AI & Machine Learning Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | United States | 2 days ago | [apply](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors) |
-| Sierra Nevada Corporation | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Lone Tree, CO | 2 days ago | [apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
-| Synopsys | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20168) |
-| Synopsys | Agentic AI for Digital Implementation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20153) |
-| T-Mobile | CyberSecurity Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Atlanta, GA | 2 days ago | [apply](https://go.vansh.nyc/27G) |
-| TD Synnex | AI Pioneer Internship 🆕 | Data/ML | Intern | ~Summer 2027 | Greenville, SC; Gilbert, AZ | 2 days ago | [apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
-| Tapestry | Software Engineer Intern - Backend 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) |
-| Tapestry | Software Engineer Intern, Backend 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/27I) |
-| Tesla | Software Engineer Intern - Integration Tools 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 2 days ago | [apply](https://www.tesla.com/careers/search/job/293543) |
-| Waymo | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 2 days ago | [apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
-| Zendrop | AI-First Fullstack Developer – Early Career 🆕 | SWE | New grad | ~Summer 2027 | West Palm Beach, FL | 2 days ago | [apply](https://zendrop.bamboohr.com/careers/53/) |
-| AMETEK | Electrical Engineer Intern - Power Electronics 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 3 days ago | [apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
-| ASML | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Wilton, CT | 3 days ago | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
-| Airbnb | Data Science Intern - Guest & Host 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 3 days ago | [apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
-| Applied Research Associates | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Alexandria, VA | 3 days ago | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
-| Applied Research Associates | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Alexandria, VA | 3 days ago | [apply](https://go.vansh.nyc/26D) |
-| Baxter International | Embedded Software Intern - R&D 🆕 | SWE | Intern | ~Summer 2027 | Raleigh, NC | 3 days ago | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
+| Airborne Maintenance and Engineering Services | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Wilmington, OH | 0 days ago | [apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
+| Phlux Technologies | Software Engineer Co-op 🆕 | SWE | Intern | ~Summer 2027 | Pittsburgh, PA | 0 days ago | [apply](https://go.vansh.nyc/29d) |
+| Amazon | New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning 🆕 | Data/ML | New grad | 2027 | Seattle, WA | 1 day ago | [apply](https://go.vansh.nyc/28W) |
+| ByteDance | Software Engineer Project Intern, AI Agent Security 🆕 | SWE | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://go.vansh.nyc/28L) |
+| Consumers Credit Union | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Lake Forest, IL | 1 day ago | [apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) |
+| Evolv Technologies | Applied Scientist Intern, CV & Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://go.vansh.nyc/298) |
+| Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
+| Evolve Technology | Applied Scientist Intern, CV and Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://go.vansh.nyc/28Q) |
+| Guardant Health | Software AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 1 day ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) |
+| Guardant Health | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 1 day ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
+| Guardant Health | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 1 day ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) |
+| Guardant Health | AI/Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 1 day ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) |
+| Intuitive Surgical | AI Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA, us | 1 day ago | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168821019) |
+| Summit Credit Union | Software/Application Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Cottage Grove, WI | 1 day ago | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) |
+| Summit Credit Union | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Cottage Grove, WI | 1 day ago | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
+| United Mailing Services | Entry-Level Data Analyst 🆕 | Data/ML | New grad | ~Summer 2027 | Brookfield, WI | 1 day ago | [apply](https://unitedmailingservices.bamboohr.com/careers/48/) |
+| Adobe | GTM AI Product Management Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 2 days ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
+| Adobe | GTM AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 2 days ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
+| Analog Devices | AI and Agentic Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA; Canada | 2 days ago | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) |
+| Analog Devices | AI and Agentic Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 2 days ago | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128) |
+| Cincinnati Financial | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Fairfield, OH | 2 days ago | [apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
+| Cognitiv | Machine Learning Engineer New Grad - Features 🆕 | Data/ML | New grad | ~Summer 2027 | San Mateo, CA | 2 days ago | [apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) |
+| Cognitiv | New Grad 2027: Machine Learning Engineer, Features 🆕 | Data/ML | New grad | 2027 | San Mateo, CA | 2 days ago | [apply](https://go.vansh.nyc/28j) |
+| Databricks | AI Forward Deployed Engineer New Grad 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA; New York, NY | 2 days ago | [apply](https://boards.greenhouse.io/embed/job_app?token=8975456002) |
+| Databricks | New Grad: AI Forward Deployed Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA; New York, NY | 2 days ago | [apply](https://go.vansh.nyc/28l) |
+| Datalab USA | Production Programmer – Entry Level SQL Developer 🆕 | SWE | New grad | ~Summer 2027 | Germantown, MD | 2 days ago | [apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
+| Engelhart | Quantitative Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 2 days ago | [apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
+| Evolv Technologies | ML Engineer Intern, Edge AI & Model Optimization 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://go.vansh.nyc/28B) |
+| Evolve Technology | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
+| Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
+| INNIO | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Waukesha, WI | 2 days ago | [apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
+| KIPP DC | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Washington, DC | 2 days ago | [apply](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) |
+| NVIDIA | New Grad 2027: Software Engineer, Full Stack 🆕 | SWE | New grad | 2027 | Santa Clara, CA | 2 days ago | [apply](https://go.vansh.nyc/27W) |
+| NetApp | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 2 days ago | [apply](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) |
+| Neurocrine Biosciences | R&D IT Analyst & Applied AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) |
+| Neurocrine Biosciences | Clinical Solutions Data Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
+| OceanX | Data & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) |
+| OceanX | Data & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/28G) |
+| Overview Energy | Electrical Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Ashburn, VA | 2 days ago | [apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true) |
+| Overview Energy | Embedded Systems Intern 🆕 | Tech | Intern | ~Summer 2027 | Ashburn, VA | 2 days ago | [apply](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true) |
+| Pegasystems | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA; Manchester, NH | 2 days ago | [apply](https://go.vansh.nyc/295) |
+| Pegasystems | Software Engineering Intern, Customer Service and GenAI 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://go.vansh.nyc/292) |
+| Pegasystems | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://go.vansh.nyc/293) |
+| Pegasystems | Cloud Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://go.vansh.nyc/294) |
+| Primordiant | Robot Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Menlo Park, CA | 2 days ago | [apply](https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true) |
+| QuEra Computing | Applied AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 2 days ago | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) |
+| Qube Research & Technologies | Quantitative Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 2 days ago | [apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |
+| SPS Commerce | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 2 days ago | [apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
+| Samsung Research America | Research Intern - Agentic Browser Research Engineer 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 2 days ago | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
+| SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) 🆕 | Tech | Intern | Summer 2027 | Needham, MA, United States | 2 days ago | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006) |
+| Silna Health | AI Deployment Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) |
+| Silna Health | AI Deployment Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/28J) |
+| United Educators | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Bethesda, MD | 2 days ago | [apply](https://go.vansh.nyc/287) |
+| Vallourec | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 2 days ago | [apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
+| Veolia | Manufacturing Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boulder, CO | 2 days ago | [apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
+| Viavi Solutions | Software Engineering Co-op 🆕 | SWE | Intern | ~Summer 2027 | Bothell, WA | 2 days ago | [apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
+| Weave | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Lehi, UT | 2 days ago | [apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) |
+| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/28T) |
+| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 2 days ago | [apply](https://go.vansh.nyc/28U) |
+| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | Chicago, IL | 2 days ago | [apply](https://go.vansh.nyc/28V) |
+| Zions Bancorporation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Midvale, UT | 2 days ago | [apply](https://go.vansh.nyc/28N) |
+| AeroVironment | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Simi Valley, CA | 3 days ago | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
+| AeroVironment | Software Engineering Intern - Underwater Robotics 🆕 | SWE | Intern | ~Summer 2027 | Pottstown, PA | 3 days ago | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
+| Amazon | Software Engineer Early Career - AWS Data Services 🆕 | SWE | New grad | ~Summer 2027 | Boston, MA; Seattle, WA | 3 days ago | [apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
+| Amentum | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Huntsville, AL | 3 days ago | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
+| BEUMER Group | AI Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Somerset, NJ | 3 days ago | [apply](https://go.vansh.nyc/27o) |
+| Bloom Energy | System Test Engineering Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Fremont, CA | 3 days ago | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
+| Bosch | AI/ML: Foundation Models - Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA, us | 3 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
+| Bosch | Software Engineering Intern – Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA, us | 3 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
+| Bosch | Foundation Models Intern, AI/ML 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://go.vansh.nyc/27h) |
+| Bosch | Software Engineer Intern, Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://go.vansh.nyc/27t) |
+| CYLNDR Studios | Junior Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Durham, NC; New York, NY | 3 days ago | [apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
+| CYLNDR Studios | Junior Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 3 days ago | [apply](https://go.vansh.nyc/27H) |
+| Capstone Research Corporation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Colorado Springs, CO | 3 days ago | [apply](https://go.vansh.nyc/283) |
+| Collaborative Robotics | Robotics Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Santa Clara, CA | 3 days ago | [apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) |
+| Eaton | Electronics Hardware Engineer Intern - Research & Development Engineering 🆕 | Tech | Intern | ~Summer 2027 | Moon Twp, PA | 3 days ago | [apply](https://eaton.eightfold.ai/careers/job/687240985494) |
+| Element Biosciences | Embedded Systems Intern 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 3 days ago | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
+| Element Biosciences | Embedded System Intern 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 3 days ago | [apply](https://go.vansh.nyc/27N) |
+| Entergy | Data Scientist/Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New Orleans, LA | 3 days ago | [apply](https://go.vansh.nyc/28g) |
+| Faith Technologies | Data Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Menasha, WI | 3 days ago | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
+| Faith Technologies | AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Menasha, WI | 3 days ago | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
+| Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 3 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
+| Idaho National Laboratory | Embedded Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Idaho Falls, ID | 3 days ago | [apply](https://go.vansh.nyc/27x) |
+| Infleqtion | Quantum Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Chicago, IL | 3 days ago | [apply](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) |
+| Intuitive Surgical | Computer Vision Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA, us | 3 days ago | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
+| Kodiak Robotics | Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Mountain View, CA | 3 days ago | [apply](https://go.vansh.nyc/27p) |
+| Leidos | AI/Automation Development Intern, Assessment & Authorization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 3 days ago | [apply](https://go.vansh.nyc/27Q) |
+| Leidos | AI/Automation Development Intern - Assessment & Authorization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote (US) | 3 days ago | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) |
+| Lockheed Martin | Cyber Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Herndon, VA | 3 days ago | [apply](https://go.vansh.nyc/28v) |
+| MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op, Group 11-80 🆕 | Data/ML | Intern | ~Summer 2027 | Lexington, MA | 3 days ago | [apply](https://go.vansh.nyc/285) |
+| Medicus Economics | Early-Career Health Data Analyst Using R 🆕 | Data/ML | New grad | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://medicuseconomics.bamboohr.com/careers/66/) |
+| NVIDIA | Technical Marketing Engineer Intern - Physical AI 🆕 | Data/ML | Intern | ~Summer 2027 | Santa Clara, CA | 3 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
+| NVIDIA | New Grad 2027: System Software Engineer 🆕 | SWE | New grad | 2027 | Santa Clara, CA | 3 days ago | [apply](https://go.vansh.nyc/27q) |
+| NVIDIA | Software Engineer New Grad - Full Stack 🆕 | SWE | New grad | ~Summer 2027 | United States | 3 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
+| Northwell Health | Software Engineer Intern, Urology 🆕 | SWE | Intern | ~Summer 2027 | Lake Success, NY | 3 days ago | [apply](https://go.vansh.nyc/27X) |
+| Riddell | AI and Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irving, TX | 3 days ago | [apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+| Riddell | AI and Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irving, TX | 3 days ago | [apply](https://go.vansh.nyc/27f) |
+| Rio Tinto | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Superior, AZ | 3 days ago | [apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
+| Robert Bosch LLC | Software Engineering Intern, Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://go.vansh.nyc/284) |
+| Rolls-Royce Motorcars | Digitalization Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodruff, SC | 3 days ago | [apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) |
+| Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI 🆕 | SWE | Intern | ~Summer 2027 | Greenville, SC | 3 days ago | [apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) |
+| Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI 🆕 | SWE | Intern | ~Summer 2027 | Greenville, SC | 3 days ago | [apply](https://go.vansh.nyc/27i) |
+| Rolls-Royce Motorcars | Digitalization Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodruff, SC | 3 days ago | [apply](https://go.vansh.nyc/27j) |
+| Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern 🆕 | SWE | Intern | ~Summer 2027 | Aiken, SC | 3 days ago | [apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
+| Savannah River National Laboratory | Global Security Software Engineer Undergraduate Intern 🆕 | SWE | Intern | ~Summer 2027 | Aiken, SC | 3 days ago | [apply](https://go.vansh.nyc/27v) |
+| Seagate Technology | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 3 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) |
+| Seagate Technology | Embedded Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 3 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineering-Intern-CO-80501/1440878400/?ats=successfactors) |
+| Seagate Technology | Advanced Signal Processing and Embedded Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 3 days ago | [apply](https://seagatecareers.com/job/Shakopee-Intern-Advanced-Signal-Processing-and-Embedded-Engineer-MN/1454953700/?ats=successfactors) |
+| Seagate Technology | Embedded Software Engineer – Early Career 🆕 | SWE | New grad | ~Summer 2027 | Shakopee, MN; Longmont, CO | 3 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
+| Seagate Technology | Research Intern - ML and Security 🆕 | Data/ML | Intern | ~Summer 2027 | Shakopee, MN | 3 days ago | [apply](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) |
+| Seagate Technology | Hardware Engineering Design Intern 🆕 | Tech | Intern | ~Summer 2027 | Shakopee, MN | 3 days ago | [apply](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) |
+| Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software 🆕 | SWE | Intern | ~Summer 2027 | Bloomington, MN; Fremont, CA | 3 days ago | [apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
+| Seagate Technology | Generative AI & Machine Learning Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | United States | 3 days ago | [apply](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors) |
+| Sierra Nevada Corporation | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Lone Tree, CO | 3 days ago | [apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
+| Synopsys | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20168) |
+| Synopsys | Agentic AI for Digital Implementation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20153) |
+| T-Mobile | CyberSecurity Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Atlanta, GA | 3 days ago | [apply](https://go.vansh.nyc/27G) |
+| TD Synnex | AI Pioneer Internship 🆕 | Data/ML | Intern | ~Summer 2027 | Greenville, SC; Gilbert, AZ | 3 days ago | [apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
+| Tapestry | Software Engineer Intern - Backend 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 3 days ago | [apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) |
+| Tapestry | Software Engineer Intern, Backend 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 3 days ago | [apply](https://go.vansh.nyc/27I) |
 
-_+243 more in the full list below._
+_+177 more in the full list below._
 
-## 📋 All open roles — newest first (11615)
+## 📋 All open roles — newest first (11627)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ByteDance | Software Engineer Project Intern, AI Agent Security 🆕 | SWE | Intern | ~Summer 2027 | San Jose, CA | 0 days ago | [apply](https://go.vansh.nyc/28L) |
-| Consumers Credit Union | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Lake Forest, IL | 0 days ago | [apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) |
-| Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 0 days ago | [apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
-| Evolve Technology | Applied Scientist Intern, CV and Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 0 days ago | [apply](https://go.vansh.nyc/28Q) |
-| Guardant Health | Software AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 0 days ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) |
-| Guardant Health | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 0 days ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
-| Guardant Health | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 0 days ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) |
-| Guardant Health | AI/Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 0 days ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) |
-| Intuitive Surgical | AI Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA, us | 0 days ago | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168821019) |
-| Summit Credit Union | Software/Application Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Cottage Grove, WI | 0 days ago | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) |
-| Summit Credit Union | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Cottage Grove, WI | 0 days ago | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
-| United Mailing Services | Entry-Level Data Analyst 🆕 | Data/ML | New grad | ~Summer 2027 | Brookfield, WI | 0 days ago | [apply](https://unitedmailingservices.bamboohr.com/careers/48/) |
-| Adobe | GTM AI Product Management Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
-| Adobe | GTM AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
-| Analog Devices | AI and Agentic Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA; Canada | 1 day ago | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) |
-| Analog Devices | AI and Agentic Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 1 day ago | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128) |
-| Cincinnati Financial | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Fairfield, OH | 1 day ago | [apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
-| Cognitiv | Machine Learning Engineer New Grad - Features 🆕 | Data/ML | New grad | ~Summer 2027 | San Mateo, CA | 1 day ago | [apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) |
-| Cognitiv | New Grad 2027: Machine Learning Engineer, Features 🆕 | Data/ML | New grad | 2027 | San Mateo, CA | 1 day ago | [apply](https://go.vansh.nyc/28j) |
-| Databricks | AI Forward Deployed Engineer New Grad 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA; New York, NY | 1 day ago | [apply](https://boards.greenhouse.io/embed/job_app?token=8975456002) |
-| Databricks | New Grad: AI Forward Deployed Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA; New York, NY | 1 day ago | [apply](https://go.vansh.nyc/28l) |
-| Datalab USA | Production Programmer – Entry Level SQL Developer 🆕 | SWE | New grad | ~Summer 2027 | Germantown, MD | 1 day ago | [apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
-| Engelhart | Quantitative Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 1 day ago | [apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
-| Evolv Technologies | ML Engineer Intern, Edge AI & Model Optimization 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://go.vansh.nyc/28B) |
-| Evolve Technology | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
-| Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
-| INNIO | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Waukesha, WI | 1 day ago | [apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
-| KIPP DC | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Washington, DC | 1 day ago | [apply](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) |
-| NVIDIA | New Grad 2027: Software Engineer, Full Stack 🆕 | SWE | New grad | 2027 | Santa Clara, CA | 1 day ago | [apply](https://go.vansh.nyc/27W) |
-| NetApp | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) |
-| Neurocrine Biosciences | R&D IT Analyst & Applied AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 1 day ago | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) |
-| Neurocrine Biosciences | Clinical Solutions Data Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 1 day ago | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
-| OceanX | Data & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) |
-| OceanX | Data & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://go.vansh.nyc/28G) |
-| Overview Energy | Electrical Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Ashburn, VA | 1 day ago | [apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true) |
-| Overview Energy | Embedded Systems Intern 🆕 | Tech | Intern | ~Summer 2027 | Ashburn, VA | 1 day ago | [apply](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true) |
-| QuEra Computing | Applied AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 1 day ago | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) |
-| Qube Research & Technologies | Quantitative Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 1 day ago | [apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |
-| SPS Commerce | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 1 day ago | [apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
-| Samsung Research America | Research Intern - Agentic Browser Research Engineer 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 1 day ago | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
-| SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) 🆕 | Tech | Intern | Summer 2027 | Needham, MA, United States | 1 day ago | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006) |
-| Silna Health | AI Deployment Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) |
-| Silna Health | AI Deployment Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://go.vansh.nyc/28J) |
-| United Educators | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Bethesda, MD | 1 day ago | [apply](https://go.vansh.nyc/287) |
-| Vallourec | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 1 day ago | [apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
-| Veolia | Manufacturing Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boulder, CO | 1 day ago | [apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
-| Viavi Solutions | Software Engineering Co-op 🆕 | SWE | Intern | ~Summer 2027 | Bothell, WA | 1 day ago | [apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
-| Weave | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Lehi, UT | 1 day ago | [apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) |
-| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 1 day ago | [apply](https://go.vansh.nyc/28T) |
-| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 1 day ago | [apply](https://go.vansh.nyc/28U) |
-| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | Chicago, IL | 1 day ago | [apply](https://go.vansh.nyc/28V) |
-| Zions Bancorporation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Midvale, UT | 1 day ago | [apply](https://go.vansh.nyc/28N) |
-| AeroVironment | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Simi Valley, CA | 2 days ago | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
-| AeroVironment | Software Engineering Intern - Underwater Robotics 🆕 | SWE | Intern | ~Summer 2027 | Pottstown, PA | 2 days ago | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
-| Amazon | Software Engineer Early Career - AWS Data Services 🆕 | SWE | New grad | ~Summer 2027 | Boston, MA; Seattle, WA | 2 days ago | [apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
-| Amentum | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Huntsville, AL | 2 days ago | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
-| BEUMER Group | AI Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Somerset, NJ | 2 days ago | [apply](https://go.vansh.nyc/27o) |
-| Bloom Energy | System Test Engineering Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Fremont, CA | 2 days ago | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
-| Bosch | AI/ML: Foundation Models - Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA, us | 2 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| Bosch | Software Engineering Intern – Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA, us | 2 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| Bosch | Foundation Models Intern, AI/ML 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://go.vansh.nyc/27h) |
-| Bosch | Software Engineer Intern, Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://go.vansh.nyc/27t) |
-| CYLNDR Studios | Junior Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Durham, NC; New York, NY | 2 days ago | [apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
-| CYLNDR Studios | Junior Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/27H) |
-| Capstone Research Corporation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Colorado Springs, CO | 2 days ago | [apply](https://go.vansh.nyc/283) |
-| Collaborative Robotics | Robotics Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Santa Clara, CA | 2 days ago | [apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) |
-| Eaton | Electronics Hardware Engineer Intern - Research & Development Engineering 🆕 | Tech | Intern | ~Summer 2027 | Moon Twp, PA | 2 days ago | [apply](https://eaton.eightfold.ai/careers/job/687240985494) |
-| Element Biosciences | Embedded Systems Intern 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
-| Element Biosciences | Embedded System Intern 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://go.vansh.nyc/27N) |
-| Entergy | Data Scientist/Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New Orleans, LA | 2 days ago | [apply](https://go.vansh.nyc/28g) |
-| Faith Technologies | Data Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Menasha, WI | 2 days ago | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
-| Faith Technologies | AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Menasha, WI | 2 days ago | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
-| Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 2 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
-| Idaho National Laboratory | Embedded Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Idaho Falls, ID | 2 days ago | [apply](https://go.vansh.nyc/27x) |
-| Infleqtion | Quantum Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Chicago, IL | 2 days ago | [apply](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) |
-| Intuitive Surgical | Computer Vision Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA, us | 2 days ago | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
-| Kodiak Robotics | Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Mountain View, CA | 2 days ago | [apply](https://go.vansh.nyc/27p) |
-| Leidos | AI/Automation Development Intern, Assessment & Authorization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 2 days ago | [apply](https://go.vansh.nyc/27Q) |
-| Leidos | AI/Automation Development Intern - Assessment & Authorization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote (US) | 2 days ago | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) |
-| Lockheed Martin | Cyber Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Herndon, VA | 2 days ago | [apply](https://go.vansh.nyc/28v) |
-| MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op, Group 11-80 🆕 | Data/ML | Intern | ~Summer 2027 | Lexington, MA | 2 days ago | [apply](https://go.vansh.nyc/285) |
-| Medicus Economics | Early-Career Health Data Analyst Using R 🆕 | Data/ML | New grad | ~Summer 2027 | Boston, MA | 2 days ago | [apply](https://medicuseconomics.bamboohr.com/careers/66/) |
-| NVIDIA | Technical Marketing Engineer Intern - Physical AI 🆕 | Data/ML | Intern | ~Summer 2027 | Santa Clara, CA | 2 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
-| NVIDIA | New Grad 2027: System Software Engineer 🆕 | SWE | New grad | 2027 | Santa Clara, CA | 2 days ago | [apply](https://go.vansh.nyc/27q) |
-| NVIDIA | Software Engineer New Grad - Full Stack 🆕 | SWE | New grad | ~Summer 2027 | United States | 2 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
-| Northwell Health | Software Engineer Intern, Urology 🆕 | SWE | Intern | ~Summer 2027 | Lake Success, NY | 2 days ago | [apply](https://go.vansh.nyc/27X) |
-| Riddell | AI and Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irving, TX | 2 days ago | [apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
-| Riddell | AI and Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irving, TX | 2 days ago | [apply](https://go.vansh.nyc/27f) |
-| Rio Tinto | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Superior, AZ | 2 days ago | [apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
-| Robert Bosch LLC | Software Engineering Intern, Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://go.vansh.nyc/284) |
-| Rolls-Royce Motorcars | Digitalization Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodruff, SC | 2 days ago | [apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) |
-| Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI 🆕 | SWE | Intern | ~Summer 2027 | Greenville, SC | 2 days ago | [apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) |
-| Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI 🆕 | SWE | Intern | ~Summer 2027 | Greenville, SC | 2 days ago | [apply](https://go.vansh.nyc/27i) |
-| Rolls-Royce Motorcars | Digitalization Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodruff, SC | 2 days ago | [apply](https://go.vansh.nyc/27j) |
-| Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern 🆕 | SWE | Intern | ~Summer 2027 | Aiken, SC | 2 days ago | [apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
-| Savannah River National Laboratory | Global Security Software Engineer Undergraduate Intern 🆕 | SWE | Intern | ~Summer 2027 | Aiken, SC | 2 days ago | [apply](https://go.vansh.nyc/27v) |
-| Seagate Technology | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 2 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) |
-| Seagate Technology | Embedded Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 2 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineering-Intern-CO-80501/1440878400/?ats=successfactors) |
-| Seagate Technology | Advanced Signal Processing and Embedded Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 2 days ago | [apply](https://seagatecareers.com/job/Shakopee-Intern-Advanced-Signal-Processing-and-Embedded-Engineer-MN/1454953700/?ats=successfactors) |
-| Seagate Technology | Embedded Software Engineer – Early Career 🆕 | SWE | New grad | ~Summer 2027 | Shakopee, MN; Longmont, CO | 2 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
-| Seagate Technology | Research Intern - ML and Security 🆕 | Data/ML | Intern | ~Summer 2027 | Shakopee, MN | 2 days ago | [apply](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) |
-| Seagate Technology | Hardware Engineering Design Intern 🆕 | Tech | Intern | ~Summer 2027 | Shakopee, MN | 2 days ago | [apply](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) |
-| Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software 🆕 | SWE | Intern | ~Summer 2027 | Bloomington, MN; Fremont, CA | 2 days ago | [apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
-| Seagate Technology | Generative AI & Machine Learning Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | United States | 2 days ago | [apply](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors) |
-| Sierra Nevada Corporation | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Lone Tree, CO | 2 days ago | [apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
-| Synopsys | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20168) |
-| Synopsys | Agentic AI for Digital Implementation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 2 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20153) |
-| T-Mobile | CyberSecurity Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Atlanta, GA | 2 days ago | [apply](https://go.vansh.nyc/27G) |
-| TD Synnex | AI Pioneer Internship 🆕 | Data/ML | Intern | ~Summer 2027 | Greenville, SC; Gilbert, AZ | 2 days ago | [apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
-| Tapestry | Software Engineer Intern - Backend 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) |
-| Tapestry | Software Engineer Intern, Backend 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/27I) |
-| Tesla | Software Engineer Intern - Integration Tools 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 2 days ago | [apply](https://www.tesla.com/careers/search/job/293543) |
-| Waymo | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 2 days ago | [apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
-| Zendrop | AI-First Fullstack Developer – Early Career 🆕 | SWE | New grad | ~Summer 2027 | West Palm Beach, FL | 2 days ago | [apply](https://zendrop.bamboohr.com/careers/53/) |
-| AMETEK | Electrical Engineer Intern - Power Electronics 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 3 days ago | [apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
-| ASML | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Wilton, CT | 3 days ago | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
-| Airbnb | Data Science Intern - Guest & Host 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 3 days ago | [apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
-| Applied Research Associates | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Alexandria, VA | 3 days ago | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
-| Applied Research Associates | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Alexandria, VA | 3 days ago | [apply](https://go.vansh.nyc/26D) |
-| Baxter International | Embedded Software Intern - R&D 🆕 | SWE | Intern | ~Summer 2027 | Raleigh, NC | 3 days ago | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
-| Baxter International | Research and Development Intern - Embedded Software 🆕 | Tech | Intern | ~Summer 2027 | Round Lake, IL | 3 days ago | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) |
-| Baxter International | R&D Intern - Electrical Engineering 🆕 | Tech | Intern | ~Summer 2027 | Round Lake, IL | 3 days ago | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
-| Baxter International | Embedded Software Intern, R&D 🆕 | SWE | Intern | ~Summer 2027 | Raleigh, NC | 3 days ago | [apply](https://go.vansh.nyc/278) |
-| Baxter International | Research and Development Intern, Embedded Software 🆕 | Tech | Intern | ~Summer 2027 | Round Lake, IL | 3 days ago | [apply](https://go.vansh.nyc/279) |
-| Bessemer Trust | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodbridge Township, NJ | 3 days ago | [apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
-| Booz Allen | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | McLean, VA | 3 days ago | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712) |
-| Broadcom | Physical Design Engineer New Grad - ASIC Products Division 🆕 | Tech | New grad | ~Summer 2027 | San Jose, CA | 3 days ago | [apply](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028391) |
-| CapTech Consulting | New Grad 2027: Data Engineering Associate Consultant 🆕 | Data/ML | New grad | 2027 | Philadelphia, PA; Richmond, VA | 3 days ago | [apply](https://go.vansh.nyc/277) |
-| Centerfield | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 3 days ago | [apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true) |
-| Centerfield | Software Engineer Intern (6-Month) 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, California | 3 days ago | [apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb) |
-| Centerfield | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 3 days ago | [apply](https://go.vansh.nyc/26L) |
-| Cisco | Site Reliability Engineer I Intern 🆕 | Tech | Intern | ~Summer 2027 | Research Triangle Park, NC | 3 days ago | [apply](https://go.vansh.nyc/27g) |
-| Echo Neurotechnologies | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 3 days ago | [apply](https://job-boards.greenhouse.io/echo/jobs/4552580009) |
-| Echo Neurotechnologies | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 3 days ago | [apply](https://go.vansh.nyc/27b) |
-| Entergy | Student Intern - Data Scientist/Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | New Orleans, LA | 3 days ago | [apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
-| GEICO | AI Applied Research & Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 3 days ago | [apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025) |
-| Genentech | AI for Drug Discovery Intern - Small Molecule Team 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 3 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1) |
-| Genentech | AI Foundational Research Intern - Multiple Teams 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 3 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1) |
-| GlobalFoundries | New Product Development Test Engineer New Grad 🆕 | Tech | New grad | ~Summer 2027 | Richardson, TX | 3 days ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140) |
-| GlobalFoundries | New Product Development Test Engineer New Grad 🆕 | Tech | New grad | ~Summer 2027 | Richardson, TX | 3 days ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141) |
-| Human Computer Lab | Intern - Electrical Engineer 🆕 | Tech | Intern | ~Summer 2027 | San Francisco, CA | 3 days ago | [apply](https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4) |
-| ION Group | New Grad 2027: Software Developer, Leadership Development Program 🆕 | SWE | New grad | 2027 | Uniondale, NY | 3 days ago | [apply](https://go.vansh.nyc/26G) |
-| ION Group | New Grad 2027: Product Management Quantitative Analyst, Leadership Development Program 🆕 | PM | New grad | 2027 | Uniondale, NY | 3 days ago | [apply](https://go.vansh.nyc/26H) |
-| Lockheed Martin | AI Factory Apps Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 3 days ago | [apply](https://go.vansh.nyc/27C) |
-| MACOM | Linear Photonics Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Hamilton Township, NJ | 3 days ago | [apply](https://go.vansh.nyc/28r) |
-| ManTech | C/C++ Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Lexington Park, MD | 3 days ago | [apply](https://mantech.avature.net/en_US/careers/JobDetail/67703) |
-| Microsoft | Research Intern - MSR AI Interaction and Learning 🆕 | Data/ML | Intern | ~Summer 2027 | Redmond, WA; Mountain View, CA | 3 days ago | [apply](https://apply.careers.microsoft.com/careers/job/1970393557141753) |
-| Motional | Engineer Intern - Infrastructure, Data Foundry 🆕 | SWE | Intern | ~Summer 2027 | Pittsburgh, PA | 3 days ago | [apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
-| Motional | Research Engineering Intern - Behaviors 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA; Pittsburgh, PA | 3 days ago | [apply](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) |
-| Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System 🆕 | SWE | Intern | 2027 | Boston, MA; Pittsburgh, PA | 3 days ago | [apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
-| Motional | Research Engineering Intern - Actions, Motion Planning 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA; Pittsburgh, PA | 3 days ago | [apply](https://motional.com/open-positions/?gh_jid=8240164003#/8240164003) |
-| Motional | Research Engineer Intern - Infrastructure, ML Evaluation 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA; Pittsburgh, PA | 3 days ago | [apply](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) |
-| Motional | Engineer Intern, Infrastructure, Data Foundry 🆕 | SWE | Intern | ~Summer 2027 | Pittsburgh, PA | 3 days ago | [apply](https://go.vansh.nyc/26E) |
-| Motional | Engineer Intern, Infrastructure, Onboard Operating System 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA; Pittsburgh, PA | 3 days ago | [apply](https://go.vansh.nyc/26O) |
-| NVIDIA | Treasury Accounting AI Solution Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Santa Clara, CA; United States | 3 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
-| NVIDIA | System Software Engineer New Grad 🆕 | SWE | New grad | ~Summer 2027 | United States | 3 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
-| PURIS | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 3 days ago | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
-| PURIS | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 3 days ago | [apply](https://go.vansh.nyc/26N) |
-| RTX | Software Engineer New Grad 🆕 | SWE | New grad | ~Summer 2027 | Annapolis, MD | 3 days ago | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
-| Ryder System | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 3 days ago | [apply](https://go.vansh.nyc/27a) |
-| Ryder System | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Florida | 3 days ago | [apply](https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323) |
-| Samsung | Sales Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Plano, TX | 3 days ago | [apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
-| Santander | Digital Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
-| Siemens Digital Industries Software | Strategic Student Program Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Costa Mesa, CA | 3 days ago | [apply](https://go.vansh.nyc/26w) |
-| Siemens Digital Industries Software | Strategic Student Program AI Software Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Mason, OH | 3 days ago | [apply](https://go.vansh.nyc/26x) |
-| Siemens Digital Industries Software | Strategic Student Program Infrastructure Security Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Huntsville, AL | 3 days ago | [apply](https://go.vansh.nyc/26y) |
-| State Street | Software Engineer/AI Engineering Technology Intern 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA; Quincy, MA | 3 days ago | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
-| State Street | Software Engineer Intern, AI Engineering Technology 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA; Quincy, MA | 3 days ago | [apply](https://go.vansh.nyc/272) |
-| Synopsys | AI for Power and Ground Design Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20154) |
-| T-Mobile | Product Manager Intern - AI Consumer Services 🆕 | Data/ML | Intern | ~Summer 2027 | Bellevue, WA | 3 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
-| Tesla | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 3 days ago | [apply](https://www.tesla.com/careers/search/job/293546) |
-| Trane Technologies | New Grad 2027: Accelerated Development Program – AI & Analytics 🆕 | Data/ML | New grad | 2027 | Davidson, NC; Minneapolis, MN | 3 days ago | [apply](https://go.vansh.nyc/27P) |
-| Twenty-Six Defense | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Roanoke, VA | 3 days ago | [apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
-| Verkada | Hardware Engineer (Summer Co-Op 2027) 🆕 | Tech | Intern | Summer 2027 | San Mateo, CA United States | 3 days ago | [apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
-| AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate 🆕 | SWE | Intern | ~Summer 2027 | North Chicago, IL | 4 days ago | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
-| AbbVie | Undergraduate Business Technology Solutions Intern, Data & Software Engineering 🆕 | SWE | Intern | ~Summer 2027 | North Chicago, IL | 4 days ago | [apply](https://go.vansh.nyc/26u) |
-| Actively AI | Applied Research Engineer New Grad 🆕 | Data/ML | New grad | ~Summer 2027 | New York, NY | 4 days ago | [apply](http://www.actively.ai/careers?gh_jid=5516477008) |
-| Actively AI | New Grad: Applied Research Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | New York, NY | 4 days ago | [apply](https://go.vansh.nyc/26A) |
-| Tutor Intelligence | Electrical Engineer – Early Career - Robotics 🆕 | Tech | New grad | ~Summer 2027 | Watertown, MA | 4 days ago | [apply](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true) |
-| Boeing | Associate/Entry Level Design, Analysis and Test Engineer 🆕 | Tech | New grad | ~Summer 2027 | St Charles, MO; Berkeley, MO | 5 days ago | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330) |
-| Chicago Transit Authority | Transit Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Chicago, IL | 5 days ago | [apply](https://go.vansh.nyc/26l) |
-| Chicago Transit Authority | Safety Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Chicago, IL | 5 days ago | [apply](https://go.vansh.nyc/26n) |
-| Disney | Site Reliability Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Orlando, FL | 5 days ago | [apply](https://go.vansh.nyc/25T) |
-| Exowatt | Physical Systems & AI Intern - Austin 🆕 | Data/ML | Intern | ~Summer 2027 | Austin, TX; Miami, FL | 5 days ago | [apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
-| Setpoint Medical Corporation | Software/Firmware Engineering Co-op 🆕 | Tech | Intern | ~Summer 2027 | Valencia, CA | 5 days ago | [apply](https://go.vansh.nyc/26b) |
-| Spectrum Brands | AI & Automation Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | United States | 5 days ago | [apply](https://go.vansh.nyc/26k) |
-| Tesla | Data Engineer Intern - Fleet Data, Self-Driving 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 5 days ago | [apply](https://www.tesla.com/careers/search/job/293527) |
-| 7-Eleven | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Irving, TX | 6 days ago | [apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) |
-| Accenture | AI/ML Computational Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA; Seattle, WA | 6 days ago | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) |
-| Anthropic | Associate Applied AI, Rotational Program 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA | 6 days ago | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
-| Apex | Software Engineering Intern - FPGA 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 6 days ago | [apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true) |
-| Apex Technology, Inc. | Software Engineering (FPGA) Internship (Summer 2027) 🆕 | SWE | Intern | Summer 2027 | Los Angeles, CA | 6 days ago | [apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064) |
-| Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Pittsburgh, PA | 6 days ago | [apply](https://go.vansh.nyc/25U) |
-| Atlas Oil | AI Projects Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 6 days ago | [apply](https://go.vansh.nyc/25X) |
-| Boston Dynamics | Software Intern - Multiple Teams 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 6 days ago | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
-| Boston Dynamics | Software Engineer Intern - Multiple Teams 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 6 days ago | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
-| Boston Dynamics | Software Intern, Multiple Teams 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 6 days ago | [apply](https://go.vansh.nyc/252) |
-| Brookhaven Lab | Student Assistant Intern - High-Frequency ASIC Design 🆕 | Tech | Intern | ~Summer 2027 | Upton, Brookhaven, NY | 6 days ago | [apply](https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) |
-| CCC Intelligent Solutions | R&D & Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Chicago, IL | 6 days ago | [apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098) |
-| CSL | Data Science / Analytics Co-op 🆕 | Data/ML | Intern | ~Summer 2027 | King of Prussia, PA | 6 days ago | [apply](https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294684) |
-| Cisco | Software Engineer Full Stack / Backend 1 Intern 🆕 | SWE | Intern | ~Summer 2027 | Research Triangle Park, Durham, NC; Milpitas, CA | 6 days ago | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) |
-| Cisco | Software Engineer Full Stack / Backend 1 Intern 🆕 | SWE | Intern | ~Summer 2027 | San Jose, CA | 6 days ago | [apply](https://careers.cisco.com/global/en/job/2025924) |
-| Copart | Software Engineer Intern - ERP 🆕 | SWE | Intern | ~Summer 2027 | Dallas, TX | 6 days ago | [apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
-| Copart | Software Engineer Intern, ERP 🆕 | SWE | Intern | ~Summer 2027 | Dallas, TX | 6 days ago | [apply](https://go.vansh.nyc/24L) |
-| Corning | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Fairport, NY | 6 days ago | [apply](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) |
-| Corning | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Fairport, NY | 6 days ago | [apply](https://go.vansh.nyc/24Z) |
-| Corsair | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
-| Corsair | AI & Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) |
-| Corsair | Software Engineer Intern: Web Platform 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) |
-| Corsair | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) |
-| Corsair | Software Engineering: Ecommerce Platform Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
-| Corsair | AI Innovation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
-| Corsair | Junior Front-End Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) |
-| Corsair | Jr. Front-End Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://go.vansh.nyc/24p) |
-| Corsair | Site Reliability Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://go.vansh.nyc/24s) |
-| Corsair | Software Engineering Intern, Web Platform 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://go.vansh.nyc/24u) |
-| Corsair | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://go.vansh.nyc/24v) |
-| Corsair | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://go.vansh.nyc/24a) |
-| Corsair | AI Innovation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://go.vansh.nyc/24q) |
-| Corsair | Software Engineering Intern, eCommerce Platform 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://go.vansh.nyc/24t) |
-| Corsair | AI & Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 6 days ago | [apply](https://go.vansh.nyc/24x) |
-| Disney | AI Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Orlando, FL | 6 days ago | [apply](https://go.vansh.nyc/24Y) |
-| EPRI | Data Science Student Employee Intern - Multiple Teams 🆕 | Data/ML | Intern | ~Summer 2027 | Charlotte, NC | 6 days ago | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
-| Element Biosciences | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 6 days ago | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) |
-| Envita Solutions | Data Analyst Intern - Operations 🆕 | Data/ML | Intern | ~Summer 2027 | United States | 6 days ago | [apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
-| Eulerity | AI-First Product Manager Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, New York | 6 days ago | [apply](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) |
-| Eulerity | Forward Deployed Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | New York, New York | 6 days ago | [apply](https://job-boards.greenhouse.io/eulerity/jobs/4737533006) |
-| Evolv Technologies | Front-End Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 6 days ago | [apply](https://go.vansh.nyc/25n) |
-| Evolve Technology | Front-End Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 6 days ago | [apply](https://apply.workable.com/evolv-technology/j/164E81E772/apply) |
-| GM Financial | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Fort Worth, TX | 6 days ago | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) |
-| GM Financial | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Irving, TX | 6 days ago | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
-| GM Financial | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Fort Worth, TX | 6 days ago | [apply](https://go.vansh.nyc/24H) |
-| GM Financial | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Irving, TX | 6 days ago | [apply](https://go.vansh.nyc/24O) |
-| Galderma | Sales Capabilities Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 6 days ago | [apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
-| Genentech | Summer Intern: AI for Biology and Translation 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 6 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770) |
-| GoFundMe | Infrastructure Security Intern 🆕 | SWE | Intern | ~Summer 2027 | San Francisco, CA | 6 days ago | [apply](https://go.vansh.nyc/24W) |
-| Hedge Specialty | Software Engineer New Grad 🆕 | SWE | New grad | ~Summer 2027 | San Francisco, CA | 6 days ago | [apply](https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true) |
-| Hedge Specialty | New Grad: Software Engineer 🆕 | SWE | New grad | ~Summer 2027 | San Francisco, CA | 6 days ago | [apply](https://go.vansh.nyc/25M) |
-| Infleqtion | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boulder, CO | 6 days ago | [apply](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply) |
-| Infleqtion | Embedded Systems Intern - Hardware Acceleration for QEC 🆕 | Tech | Intern | ~Summer 2027 | Madison, WI; Chicago, IL | 6 days ago | [apply](https://apply.workable.com/infleqtion/j/588EF5FDD7/apply) |
-| Infleqtion | Embedded Systems Intern - Distributed Online Decoders 🆕 | Tech | Intern | ~Summer 2027 | Madison, WI; Chicago, IL | 6 days ago | [apply](https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply) |
-| Infleqtion | Embedded Systems Intern - Time-Sensitive Networks 🆕 | Tech | Intern | ~Summer 2027 | Madison, WI; Chicago, IL | 6 days ago | [apply](https://apply.workable.com/infleqtion/j/08C5925B21/apply) |
-| Investure | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Charlottesville, VA | 6 days ago | [apply](https://investure.bamboohr.com/careers/87/) |
-| Investure | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Charlottesville, VA | 6 days ago | [apply](https://go.vansh.nyc/24V) |
-| Jack Henry | Software Engineer Early Career 🆕 | SWE | New grad | ~Summer 2027 | Monett, MO; Springfield, MO | 6 days ago | [apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
-| Kira Learning | AI Research Engineer Intern - Summer 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA; New York, NY | 6 days ago | [apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true) |
-| Kira Learning | AI Research Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA; New York, NY | 6 days ago | [apply](https://go.vansh.nyc/256) |
-| Lux Aeterna | Software Engineer Intern - Ground & Operations 🆕 | SWE | Intern | ~Summer 2027 | Denver, CO | 6 days ago | [apply](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) |
-| Lux Aeterna | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Denver, CO | 6 days ago | [apply](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) |
-| Medical Associates Clinic & Health Plans | IT AI Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Dubuque, IA | 6 days ago | [apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
-| Micron Technology | SSD Firmware Intern 🆕 | Tech | Intern | ~Summer 2027 | San Jose, CA | 6 days ago | [apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) |
-| Microsoft | Research Intern - AI Systems Architecture & Codesign 🆕 | Data/ML | Intern | ~Summer 2027 | Redmond, WA; Mountain View, CA | 6 days ago | [apply](https://apply.careers.microsoft.com/careers/job/1970393557140508) |
-| MillerKnoll | AI Solutions Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Holland, MI | 6 days ago | [apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
-| Moog | Design Engineer Intern - Embedded Systems 🆕 | Tech | Intern | ~Summer 2027 | Blacksburg, VA | 6 days ago | [apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
-| Moog | Design Engineer Intern, Embedded Systems 🆕 | Tech | Intern | ~Summer 2027 | Blacksburg, VA | 6 days ago | [apply](https://go.vansh.nyc/25h) |
-| NVIDIA | Developer Technology Engineer New Grad - AI 🆕 | Data/ML | New grad | ~Summer 2027 | Salt Lake City, UT; Austin, TX | 6 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
-| Northrop Grumman | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Buffalo, NY | 6 days ago | [apply](https://go.vansh.nyc/24E) |
-| Northrop Grumman | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Buffalo, NY | 6 days ago | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) |
-| Northrop Grumman | Hardware Electronics Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Buffalo, NY | 6 days ago | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) |
-| OpusClip | AI Product Manager Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 6 days ago | [apply](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) |
-| OpusClip | Product Manager Intern 🆕 | PM | Intern | ~Summer 2027 | Mountain View, CA | 6 days ago | [apply](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true) |
-| Pika | Growth Analytics Intern, Applied AI 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://go.vansh.nyc/24l) |
-| Planet Labs | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | San Francisco, CA | 6 days ago | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
-| Proofpoint | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 6 days ago | [apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
-| Proofpoint | AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Washington; Toronto, ON, Canada | 6 days ago | [apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) |
-| Proofpoint | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 6 days ago | [apply](https://go.vansh.nyc/25N) |
-| Roblox | [2027] Analytics Data Product Intern 🆕 | PM | Intern | 2027 | San Mateo, CA, United States | 6 days ago | [apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
-| Rubrik | Software Engineer Intern - Summer 2027 🆕 | SWE | Intern | Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
-| Rubrik | Product Management Intern - Identity Resilience 🆕 | PM | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
-| Rubrik Job Board | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://go.vansh.nyc/25c) |
-| Santander | Digital Product Management & Transformation Intern 🆕 | PM | Intern | ~Summer 2027 | Miami, FL; New York, NY | 6 days ago | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
-| Sephora | Applied AI & Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 6 days ago | [apply](https://go.vansh.nyc/250) |
-| Tanium | AI Data Scientist Intern - Summer 2027 🆕 | Data/ML | Intern | Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | 6 days ago | [apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
-| Teknor Apex Company | Analytics Engineer Co-op 🆕 | Data/ML | Intern | ~Summer 2027 | Pawtucket, RI | 6 days ago | [apply](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) |
-| Teknor Apex Company | Analytics Engineer Co-op 🆕 | Data/ML | Intern | ~Summer 2027 | Pawtucket, RI | 6 days ago | [apply](https://go.vansh.nyc/24M) |
-| Teleflex | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Morrisville, NC | 6 days ago | [apply](https://go.vansh.nyc/25V) |
-| Tepa Companies | Environmental Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Denver, CO | 6 days ago | [apply](https://go.vansh.nyc/255) |
-| Tesla | Software Engineer Intern - Cell Data Engineering 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://www.tesla.com/careers/search/job/293227) |
-| Tesla | Software Engineer Intern - Vehicle UI Development 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://www.tesla.com/careers/search/job/283995) |
-| Tesla | Computer Vision Engineer Intern - Cell Qualification 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://www.tesla.com/careers/search/job/293236) |
-| Tesla | Software Engineer Intern - Linux Update Systems 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://www.tesla.com/careers/search/job/293388) |
-| Tesla | Software Engineer Intern - Robotaxi Experience 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://www.tesla.com/careers/search/job/293427) |
-| Tesla | Software Engineer Intern - Module Infrastructure, Terafab 🆕 | SWE | Intern | ~Summer 2027 | Austin, TX | 6 days ago | [apply](https://www.tesla.com/careers/search/job/293401) |
-| Tokio Marine North America Services | Software Engineer Intern, Application Development 🆕 | SWE | Intern | ~Summer 2027 | Bala Cynwyd, PA | 6 days ago | [apply](https://go.vansh.nyc/25i) |
-| Tokio Marine North America Services | Software Engineer Intern - Application Development 🆕 | SWE | Intern | ~Summer 2027 | Bala Cynwyd, PA | 6 days ago | [apply](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236) |
-| Unanet | AI Builder Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 6 days ago | [apply](https://go.vansh.nyc/26g) |
-| Unanet | AI Data Strategy Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 6 days ago | [apply](https://go.vansh.nyc/26h) |
-| Verkada | Product Design Mechanical Engineer (Summer Co-op) 🆕 | Tech | Intern | ~Summer 2027 | San Mateo, CA United States | 6 days ago | [apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
-| Amazon | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Seattle, WA | 7 days ago | [apply](https://amazon.jobs/en/jobs/10631567/data-scientist) |
-| Camping World | Junior AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Chicago, IL | 7 days ago | [apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290) |
-| Centene | Health Equity Data Analyst Intern - Undergraduate 🆕 | Data/ML | Intern | ~Summer 2027 | Missouri | 7 days ago | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) |
-| Clario | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Menlo Park, CA | 7 days ago | [apply](https://go.vansh.nyc/23x) |
-| Dominion Energy | Data Platform Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Richmond, VA | 7 days ago | [apply](https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors) |
-| Dominion Energy | Data Platform Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Richmond, VA | 7 days ago | [apply](https://go.vansh.nyc/245) |
-| Gauntlet Networks | Software Engineer – Early Career 🆕 | SWE | New grad | ~Summer 2027 | San Francisco, CA; Los Angeles, CA | 7 days ago | [apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
-| Global Partners | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Newton, MA | 7 days ago | [apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
-| Global Partners | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Newton, MA | 7 days ago | [apply](https://go.vansh.nyc/24A) |
-| Goaly | AI Infra Engineer New Grad 🆕 | Data/ML | New grad | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true) |
-| Goaly | New Grad: AI Infra Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://go.vansh.nyc/246) |
-| GreenLancer | Software Engineer Intern - Summer 2027 Internship 🆕 | SWE | Intern | Summer 2027 | Detroit, MI | 7 days ago | [apply](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) |
+| Airborne Maintenance and Engineering Services | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Wilmington, OH | 0 days ago | [apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
+| Phlux Technologies | Software Engineer Co-op 🆕 | SWE | Intern | ~Summer 2027 | Pittsburgh, PA | 0 days ago | [apply](https://go.vansh.nyc/29d) |
+| Amazon | New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning 🆕 | Data/ML | New grad | 2027 | Seattle, WA | 1 day ago | [apply](https://go.vansh.nyc/28W) |
+| ByteDance | Software Engineer Project Intern, AI Agent Security 🆕 | SWE | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://go.vansh.nyc/28L) |
+| Consumers Credit Union | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Lake Forest, IL | 1 day ago | [apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) |
+| Evolv Technologies | Applied Scientist Intern, CV & Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://go.vansh.nyc/298) |
+| Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
+| Evolve Technology | Applied Scientist Intern, CV and Sensor Fusion 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 1 day ago | [apply](https://go.vansh.nyc/28Q) |
+| Guardant Health | Software AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 1 day ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) |
+| Guardant Health | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 1 day ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
+| Guardant Health | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 1 day ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) |
+| Guardant Health | AI/Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 1 day ago | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) |
+| Intuitive Surgical | AI Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA, us | 1 day ago | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168821019) |
+| Summit Credit Union | Software/Application Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Cottage Grove, WI | 1 day ago | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) |
+| Summit Credit Union | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Cottage Grove, WI | 1 day ago | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
+| United Mailing Services | Entry-Level Data Analyst 🆕 | Data/ML | New grad | ~Summer 2027 | Brookfield, WI | 1 day ago | [apply](https://unitedmailingservices.bamboohr.com/careers/48/) |
+| Adobe | GTM AI Product Management Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 2 days ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
+| Adobe | GTM AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 2 days ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
+| Analog Devices | AI and Agentic Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA; Canada | 2 days ago | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) |
+| Analog Devices | AI and Agentic Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 2 days ago | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128) |
+| Cincinnati Financial | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Fairfield, OH | 2 days ago | [apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
+| Cognitiv | Machine Learning Engineer New Grad - Features 🆕 | Data/ML | New grad | ~Summer 2027 | San Mateo, CA | 2 days ago | [apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) |
+| Cognitiv | New Grad 2027: Machine Learning Engineer, Features 🆕 | Data/ML | New grad | 2027 | San Mateo, CA | 2 days ago | [apply](https://go.vansh.nyc/28j) |
+| Databricks | AI Forward Deployed Engineer New Grad 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA; New York, NY | 2 days ago | [apply](https://boards.greenhouse.io/embed/job_app?token=8975456002) |
+| Databricks | New Grad: AI Forward Deployed Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA; New York, NY | 2 days ago | [apply](https://go.vansh.nyc/28l) |
+| Datalab USA | Production Programmer – Entry Level SQL Developer 🆕 | SWE | New grad | ~Summer 2027 | Germantown, MD | 2 days ago | [apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
+| Engelhart | Quantitative Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 2 days ago | [apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
+| Evolv Technologies | ML Engineer Intern, Edge AI & Model Optimization 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://go.vansh.nyc/28B) |
+| Evolve Technology | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
+| Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization 🆕 | Data/ML | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
+| INNIO | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Waukesha, WI | 2 days ago | [apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
+| KIPP DC | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Washington, DC | 2 days ago | [apply](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) |
+| NVIDIA | New Grad 2027: Software Engineer, Full Stack 🆕 | SWE | New grad | 2027 | Santa Clara, CA | 2 days ago | [apply](https://go.vansh.nyc/27W) |
+| NetApp | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 2 days ago | [apply](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) |
+| Neurocrine Biosciences | R&D IT Analyst & Applied AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) |
+| Neurocrine Biosciences | Clinical Solutions Data Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 2 days ago | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
+| OceanX | Data & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) |
+| OceanX | Data & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/28G) |
+| Overview Energy | Electrical Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Ashburn, VA | 2 days ago | [apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true) |
+| Overview Energy | Embedded Systems Intern 🆕 | Tech | Intern | ~Summer 2027 | Ashburn, VA | 2 days ago | [apply](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true) |
+| Pegasystems | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA; Manchester, NH | 2 days ago | [apply](https://go.vansh.nyc/295) |
+| Pegasystems | Software Engineering Intern, Customer Service and GenAI 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://go.vansh.nyc/292) |
+| Pegasystems | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://go.vansh.nyc/293) |
+| Pegasystems | Cloud Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Waltham, MA | 2 days ago | [apply](https://go.vansh.nyc/294) |
+| Primordiant | Robot Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Menlo Park, CA | 2 days ago | [apply](https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true) |
+| QuEra Computing | Applied AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 2 days ago | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) |
+| Qube Research & Technologies | Quantitative Research Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 2 days ago | [apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |
+| SPS Commerce | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 2 days ago | [apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
+| Samsung Research America | Research Intern - Agentic Browser Research Engineer 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 2 days ago | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
+| SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) 🆕 | Tech | Intern | Summer 2027 | Needham, MA, United States | 2 days ago | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006) |
+| Silna Health | AI Deployment Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) |
+| Silna Health | AI Deployment Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/28J) |
+| United Educators | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Bethesda, MD | 2 days ago | [apply](https://go.vansh.nyc/287) |
+| Vallourec | Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 2 days ago | [apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
+| Veolia | Manufacturing Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boulder, CO | 2 days ago | [apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
+| Viavi Solutions | Software Engineering Co-op 🆕 | SWE | Intern | ~Summer 2027 | Bothell, WA | 2 days ago | [apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
+| Weave | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Lehi, UT | 2 days ago | [apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) |
+| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 2 days ago | [apply](https://go.vansh.nyc/28T) |
+| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 2 days ago | [apply](https://go.vansh.nyc/28U) |
+| West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern 🆕 | SWE | Intern | ~Summer 2027 | Chicago, IL | 2 days ago | [apply](https://go.vansh.nyc/28V) |
+| Zions Bancorporation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Midvale, UT | 2 days ago | [apply](https://go.vansh.nyc/28N) |
+| AeroVironment | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Simi Valley, CA | 3 days ago | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
+| AeroVironment | Software Engineering Intern - Underwater Robotics 🆕 | SWE | Intern | ~Summer 2027 | Pottstown, PA | 3 days ago | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
+| Amazon | Software Engineer Early Career - AWS Data Services 🆕 | SWE | New grad | ~Summer 2027 | Boston, MA; Seattle, WA | 3 days ago | [apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
+| Amentum | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Huntsville, AL | 3 days ago | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
+| BEUMER Group | AI Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Somerset, NJ | 3 days ago | [apply](https://go.vansh.nyc/27o) |
+| Bloom Energy | System Test Engineering Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Fremont, CA | 3 days ago | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
+| Bosch | AI/ML: Foundation Models - Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA, us | 3 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
+| Bosch | Software Engineering Intern – Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA, us | 3 days ago | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
+| Bosch | Foundation Models Intern, AI/ML 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://go.vansh.nyc/27h) |
+| Bosch | Software Engineer Intern, Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://go.vansh.nyc/27t) |
+| CYLNDR Studios | Junior Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Durham, NC; New York, NY | 3 days ago | [apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
+| CYLNDR Studios | Junior Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 3 days ago | [apply](https://go.vansh.nyc/27H) |
+| Capstone Research Corporation | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Colorado Springs, CO | 3 days ago | [apply](https://go.vansh.nyc/283) |
+| Collaborative Robotics | Robotics Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Santa Clara, CA | 3 days ago | [apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) |
+| Eaton | Electronics Hardware Engineer Intern - Research & Development Engineering 🆕 | Tech | Intern | ~Summer 2027 | Moon Twp, PA | 3 days ago | [apply](https://eaton.eightfold.ai/careers/job/687240985494) |
+| Element Biosciences | Embedded Systems Intern 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 3 days ago | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
+| Element Biosciences | Embedded System Intern 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 3 days ago | [apply](https://go.vansh.nyc/27N) |
+| Entergy | Data Scientist/Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New Orleans, LA | 3 days ago | [apply](https://go.vansh.nyc/28g) |
+| Faith Technologies | Data Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Menasha, WI | 3 days ago | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
+| Faith Technologies | AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Menasha, WI | 3 days ago | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
+| Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 3 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
+| Idaho National Laboratory | Embedded Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Idaho Falls, ID | 3 days ago | [apply](https://go.vansh.nyc/27x) |
+| Infleqtion | Quantum Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Chicago, IL | 3 days ago | [apply](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) |
+| Intuitive Surgical | Computer Vision Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA, us | 3 days ago | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
+| Kodiak Robotics | Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Mountain View, CA | 3 days ago | [apply](https://go.vansh.nyc/27p) |
+| Leidos | AI/Automation Development Intern, Assessment & Authorization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 3 days ago | [apply](https://go.vansh.nyc/27Q) |
+| Leidos | AI/Automation Development Intern - Assessment & Authorization 🆕 | Data/ML | Intern | ~Summer 2027 | Remote (US) | 3 days ago | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) |
+| Lockheed Martin | Cyber Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Herndon, VA | 3 days ago | [apply](https://go.vansh.nyc/28v) |
+| MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op, Group 11-80 🆕 | Data/ML | Intern | ~Summer 2027 | Lexington, MA | 3 days ago | [apply](https://go.vansh.nyc/285) |
+| Medicus Economics | Early-Career Health Data Analyst Using R 🆕 | Data/ML | New grad | ~Summer 2027 | Boston, MA | 3 days ago | [apply](https://medicuseconomics.bamboohr.com/careers/66/) |
+| NVIDIA | Technical Marketing Engineer Intern - Physical AI 🆕 | Data/ML | Intern | ~Summer 2027 | Santa Clara, CA | 3 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
+| NVIDIA | New Grad 2027: System Software Engineer 🆕 | SWE | New grad | 2027 | Santa Clara, CA | 3 days ago | [apply](https://go.vansh.nyc/27q) |
+| NVIDIA | Software Engineer New Grad - Full Stack 🆕 | SWE | New grad | ~Summer 2027 | United States | 3 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
+| Northwell Health | Software Engineer Intern, Urology 🆕 | SWE | Intern | ~Summer 2027 | Lake Success, NY | 3 days ago | [apply](https://go.vansh.nyc/27X) |
+| Riddell | AI and Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irving, TX | 3 days ago | [apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+| Riddell | AI and Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Irving, TX | 3 days ago | [apply](https://go.vansh.nyc/27f) |
+| Rio Tinto | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Superior, AZ | 3 days ago | [apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
+| Robert Bosch LLC | Software Engineering Intern, Agentic AI Platform 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://go.vansh.nyc/284) |
+| Rolls-Royce Motorcars | Digitalization Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodruff, SC | 3 days ago | [apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) |
+| Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI 🆕 | SWE | Intern | ~Summer 2027 | Greenville, SC | 3 days ago | [apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) |
+| Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI 🆕 | SWE | Intern | ~Summer 2027 | Greenville, SC | 3 days ago | [apply](https://go.vansh.nyc/27i) |
+| Rolls-Royce Motorcars | Digitalization Software Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodruff, SC | 3 days ago | [apply](https://go.vansh.nyc/27j) |
+| Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern 🆕 | SWE | Intern | ~Summer 2027 | Aiken, SC | 3 days ago | [apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
+| Savannah River National Laboratory | Global Security Software Engineer Undergraduate Intern 🆕 | SWE | Intern | ~Summer 2027 | Aiken, SC | 3 days ago | [apply](https://go.vansh.nyc/27v) |
+| Seagate Technology | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 3 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) |
+| Seagate Technology | Embedded Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 3 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineering-Intern-CO-80501/1440878400/?ats=successfactors) |
+| Seagate Technology | Advanced Signal Processing and Embedded Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Shakopee, MN; Longmont, CO | 3 days ago | [apply](https://seagatecareers.com/job/Shakopee-Intern-Advanced-Signal-Processing-and-Embedded-Engineer-MN/1454953700/?ats=successfactors) |
+| Seagate Technology | Embedded Software Engineer – Early Career 🆕 | SWE | New grad | ~Summer 2027 | Shakopee, MN; Longmont, CO | 3 days ago | [apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
+| Seagate Technology | Research Intern - ML and Security 🆕 | Data/ML | Intern | ~Summer 2027 | Shakopee, MN | 3 days ago | [apply](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) |
+| Seagate Technology | Hardware Engineering Design Intern 🆕 | Tech | Intern | ~Summer 2027 | Shakopee, MN | 3 days ago | [apply](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) |
+| Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software 🆕 | SWE | Intern | ~Summer 2027 | Bloomington, MN; Fremont, CA | 3 days ago | [apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
+| Seagate Technology | Generative AI & Machine Learning Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | United States | 3 days ago | [apply](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors) |
+| Sierra Nevada Corporation | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Lone Tree, CO | 3 days ago | [apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
+| Synopsys | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20168) |
+| Synopsys | Agentic AI for Digital Implementation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20153) |
+| T-Mobile | CyberSecurity Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Atlanta, GA | 3 days ago | [apply](https://go.vansh.nyc/27G) |
+| TD Synnex | AI Pioneer Internship 🆕 | Data/ML | Intern | ~Summer 2027 | Greenville, SC; Gilbert, AZ | 3 days ago | [apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
+| Tapestry | Software Engineer Intern - Backend 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 3 days ago | [apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) |
+| Tapestry | Software Engineer Intern, Backend 🆕 | SWE | Intern | ~Summer 2027 | New York, NY | 3 days ago | [apply](https://go.vansh.nyc/27I) |
+| Tesla | Software Engineer Intern - Integration Tools 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 3 days ago | [apply](https://www.tesla.com/careers/search/job/293543) |
+| Waymo | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 3 days ago | [apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
+| Zendrop | AI-First Fullstack Developer – Early Career 🆕 | SWE | New grad | ~Summer 2027 | West Palm Beach, FL | 3 days ago | [apply](https://zendrop.bamboohr.com/careers/53/) |
+| AMETEK | Electrical Engineer Intern - Power Electronics 🆕 | Tech | Intern | ~Summer 2027 | San Diego, CA | 4 days ago | [apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
+| ASML | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Wilton, CT | 4 days ago | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
+| Airbnb | Data Science Intern - Guest & Host 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 4 days ago | [apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
+| Applied Research Associates | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Alexandria, VA | 4 days ago | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
+| Applied Research Associates | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Alexandria, VA | 4 days ago | [apply](https://go.vansh.nyc/26D) |
+| Baxter International | Embedded Software Intern - R&D 🆕 | SWE | Intern | ~Summer 2027 | Raleigh, NC | 4 days ago | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
+| Baxter International | Research and Development Intern - Embedded Software 🆕 | Tech | Intern | ~Summer 2027 | Round Lake, IL | 4 days ago | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) |
+| Baxter International | R&D Intern - Electrical Engineering 🆕 | Tech | Intern | ~Summer 2027 | Round Lake, IL | 4 days ago | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
+| Baxter International | Embedded Software Intern, R&D 🆕 | SWE | Intern | ~Summer 2027 | Raleigh, NC | 4 days ago | [apply](https://go.vansh.nyc/278) |
+| Baxter International | Research and Development Intern, Embedded Software 🆕 | Tech | Intern | ~Summer 2027 | Round Lake, IL | 4 days ago | [apply](https://go.vansh.nyc/279) |
+| Bessemer Trust | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Woodbridge Township, NJ | 4 days ago | [apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
+| Booz Allen | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | McLean, VA | 4 days ago | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712) |
+| Broadcom | Physical Design Engineer New Grad - ASIC Products Division 🆕 | Tech | New grad | ~Summer 2027 | San Jose, CA | 4 days ago | [apply](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028391) |
+| CapTech Consulting | New Grad 2027: Data Engineering Associate Consultant 🆕 | Data/ML | New grad | 2027 | Philadelphia, PA; Richmond, VA | 4 days ago | [apply](https://go.vansh.nyc/277) |
+| Centerfield | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 4 days ago | [apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true) |
+| Centerfield | Software Engineer Intern (6-Month) 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, California | 4 days ago | [apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb) |
+| Centerfield | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 4 days ago | [apply](https://go.vansh.nyc/26L) |
+| Cisco | Site Reliability Engineer I Intern 🆕 | Tech | Intern | ~Summer 2027 | Research Triangle Park, NC | 4 days ago | [apply](https://go.vansh.nyc/27g) |
+| Echo Neurotechnologies | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 4 days ago | [apply](https://job-boards.greenhouse.io/echo/jobs/4552580009) |
+| Echo Neurotechnologies | Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 4 days ago | [apply](https://go.vansh.nyc/27b) |
+| Entergy | Student Intern - Data Scientist/Engineering 🆕 | Data/ML | Intern | ~Summer 2027 | New Orleans, LA | 4 days ago | [apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
+| GEICO | AI Applied Research & Machine Learning Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 4 days ago | [apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025) |
+| Genentech | AI for Drug Discovery Intern - Small Molecule Team 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 4 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1) |
+| Genentech | AI Foundational Research Intern - Multiple Teams 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 4 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1) |
+| GlobalFoundries | New Product Development Test Engineer New Grad 🆕 | Tech | New grad | ~Summer 2027 | Richardson, TX | 4 days ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140) |
+| GlobalFoundries | New Product Development Test Engineer New Grad 🆕 | Tech | New grad | ~Summer 2027 | Richardson, TX | 4 days ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141) |
+| Human Computer Lab | Intern - Electrical Engineer 🆕 | Tech | Intern | ~Summer 2027 | San Francisco, CA | 4 days ago | [apply](https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4) |
+| ION Group | New Grad 2027: Software Developer, Leadership Development Program 🆕 | SWE | New grad | 2027 | Uniondale, NY | 4 days ago | [apply](https://go.vansh.nyc/26G) |
+| ION Group | New Grad 2027: Product Management Quantitative Analyst, Leadership Development Program 🆕 | PM | New grad | 2027 | Uniondale, NY | 4 days ago | [apply](https://go.vansh.nyc/26H) |
+| Lockheed Martin | AI Factory Apps Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 4 days ago | [apply](https://go.vansh.nyc/27C) |
+| MACOM | Linear Photonics Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Hamilton Township, NJ | 4 days ago | [apply](https://go.vansh.nyc/28r) |
+| ManTech | C/C++ Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Lexington Park, MD | 4 days ago | [apply](https://mantech.avature.net/en_US/careers/JobDetail/67703) |
+| Microsoft | Research Intern - MSR AI Interaction and Learning 🆕 | Data/ML | Intern | ~Summer 2027 | Redmond, WA; Mountain View, CA | 4 days ago | [apply](https://apply.careers.microsoft.com/careers/job/1970393557141753) |
+| Motional | Engineer Intern - Infrastructure, Data Foundry 🆕 | SWE | Intern | ~Summer 2027 | Pittsburgh, PA | 4 days ago | [apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
+| Motional | Research Engineering Intern - Behaviors 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA; Pittsburgh, PA | 4 days ago | [apply](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) |
+| Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System 🆕 | SWE | Intern | 2027 | Boston, MA; Pittsburgh, PA | 4 days ago | [apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
+| Motional | Research Engineering Intern - Actions, Motion Planning 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA; Pittsburgh, PA | 4 days ago | [apply](https://motional.com/open-positions/?gh_jid=8240164003#/8240164003) |
+| Motional | Research Engineer Intern - Infrastructure, ML Evaluation 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA; Pittsburgh, PA | 4 days ago | [apply](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) |
+| Motional | Engineer Intern, Infrastructure, Data Foundry 🆕 | SWE | Intern | ~Summer 2027 | Pittsburgh, PA | 4 days ago | [apply](https://go.vansh.nyc/26E) |
+| Motional | Engineer Intern, Infrastructure, Onboard Operating System 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA; Pittsburgh, PA | 4 days ago | [apply](https://go.vansh.nyc/26O) |
+| NVIDIA | Treasury Accounting AI Solution Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Santa Clara, CA; United States | 4 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
+| NVIDIA | System Software Engineer New Grad 🆕 | SWE | New grad | ~Summer 2027 | United States | 4 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
+| PURIS | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 4 days ago | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
+| PURIS | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Minneapolis, MN | 4 days ago | [apply](https://go.vansh.nyc/26N) |
+| RTX | Software Engineer New Grad 🆕 | SWE | New grad | ~Summer 2027 | Annapolis, MD | 4 days ago | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
+| Ryder System | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 4 days ago | [apply](https://go.vansh.nyc/27a) |
+| Ryder System | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Florida | 4 days ago | [apply](https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323) |
+| Samsung | Sales Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Plano, TX | 4 days ago | [apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
+| Santander | Digital Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | Boston, MA | 4 days ago | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
+| Siemens Digital Industries Software | Strategic Student Program Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Costa Mesa, CA | 4 days ago | [apply](https://go.vansh.nyc/26w) |
+| Siemens Digital Industries Software | Strategic Student Program AI Software Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Mason, OH | 4 days ago | [apply](https://go.vansh.nyc/26x) |
+| Siemens Digital Industries Software | Strategic Student Program Infrastructure Security Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Huntsville, AL | 4 days ago | [apply](https://go.vansh.nyc/26y) |
+| State Street | Software Engineer/AI Engineering Technology Intern 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA; Quincy, MA | 4 days ago | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
+| State Street | Software Engineer Intern, AI Engineering Technology 🆕 | SWE | Intern | ~Summer 2027 | Boston, MA; Quincy, MA | 4 days ago | [apply](https://go.vansh.nyc/272) |
+| Synopsys | AI for Power and Ground Design Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 4 days ago | [apply](https://synopsys.avature.net/careers/JobDetail/20154) |
+| T-Mobile | Product Manager Intern - AI Consumer Services 🆕 | Data/ML | Intern | ~Summer 2027 | Bellevue, WA | 4 days ago | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
+| Tesla | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 4 days ago | [apply](https://www.tesla.com/careers/search/job/293546) |
+| Trane Technologies | New Grad 2027: Accelerated Development Program – AI & Analytics 🆕 | Data/ML | New grad | 2027 | Davidson, NC; Minneapolis, MN | 4 days ago | [apply](https://go.vansh.nyc/27P) |
+| Twenty-Six Defense | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Roanoke, VA | 4 days ago | [apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
+| Verkada | Hardware Engineer (Summer Co-Op 2027) 🆕 | Tech | Intern | Summer 2027 | San Mateo, CA United States | 4 days ago | [apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
+| AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate 🆕 | SWE | Intern | ~Summer 2027 | North Chicago, IL | 5 days ago | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
+| AbbVie | Undergraduate Business Technology Solutions Intern, Data & Software Engineering 🆕 | SWE | Intern | ~Summer 2027 | North Chicago, IL | 5 days ago | [apply](https://go.vansh.nyc/26u) |
+| Actively AI | Applied Research Engineer New Grad 🆕 | Data/ML | New grad | ~Summer 2027 | New York, NY | 5 days ago | [apply](http://www.actively.ai/careers?gh_jid=5516477008) |
+| Actively AI | New Grad: Applied Research Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | New York, NY | 5 days ago | [apply](https://go.vansh.nyc/26A) |
+| Tutor Intelligence | Electrical Engineer – Early Career - Robotics 🆕 | Tech | New grad | ~Summer 2027 | Watertown, MA | 5 days ago | [apply](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true) |
+| Boeing | Associate/Entry Level Design, Analysis and Test Engineer 🆕 | Tech | New grad | ~Summer 2027 | St Charles, MO; Berkeley, MO | 6 days ago | [apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330) |
+| Chicago Transit Authority | Transit Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Chicago, IL | 6 days ago | [apply](https://go.vansh.nyc/26l) |
+| Chicago Transit Authority | Safety Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Chicago, IL | 6 days ago | [apply](https://go.vansh.nyc/26n) |
+| Disney | Site Reliability Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Orlando, FL | 6 days ago | [apply](https://go.vansh.nyc/25T) |
+| Exowatt | Physical Systems & AI Intern - Austin 🆕 | Data/ML | Intern | ~Summer 2027 | Austin, TX; Miami, FL | 6 days ago | [apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
+| Setpoint Medical Corporation | Software/Firmware Engineering Co-op 🆕 | Tech | Intern | ~Summer 2027 | Valencia, CA | 6 days ago | [apply](https://go.vansh.nyc/26b) |
+| Spectrum Brands | AI & Automation Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | United States | 6 days ago | [apply](https://go.vansh.nyc/26k) |
+| Tesla | Data Engineer Intern - Fleet Data, Self-Driving 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 6 days ago | [apply](https://www.tesla.com/careers/search/job/293527) |
+| 7-Eleven | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Irving, TX | 7 days ago | [apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) |
+| Accenture | AI/ML Computational Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA; Seattle, WA | 7 days ago | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) |
+| Anthropic | Associate Applied AI, Rotational Program 🆕 | Data/ML | New grad | ~Summer 2027 | San Francisco, CA | 7 days ago | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
+| Apex | Software Engineering Intern - FPGA 🆕 | SWE | Intern | ~Summer 2027 | Los Angeles, CA | 7 days ago | [apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true) |
+| Apex Technology, Inc. | Software Engineering (FPGA) Internship (Summer 2027) 🆕 | SWE | Intern | Summer 2027 | Los Angeles, CA | 7 days ago | [apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064) |
+| Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Pittsburgh, PA | 7 days ago | [apply](https://go.vansh.nyc/25U) |
+| Atlas Oil | AI Projects Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Houston, TX | 7 days ago | [apply](https://go.vansh.nyc/25X) |
+| Boston Dynamics | Software Intern - Multiple Teams 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 7 days ago | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
+| Boston Dynamics | Software Engineer Intern - Multiple Teams 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 7 days ago | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
+| Boston Dynamics | Software Intern, Multiple Teams 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 7 days ago | [apply](https://go.vansh.nyc/252) |
+| Brookhaven Lab | Student Assistant Intern - High-Frequency ASIC Design 🆕 | Tech | Intern | ~Summer 2027 | Upton, Brookhaven, NY | 7 days ago | [apply](https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) |
+| CCC Intelligent Solutions | R&D & Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Chicago, IL | 7 days ago | [apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098) |
+| CSL | Data Science / Analytics Co-op 🆕 | Data/ML | Intern | ~Summer 2027 | King of Prussia, PA | 7 days ago | [apply](https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/Co-Op-Data-Science---Analytics---Spring-2027_R-294684) |
+| Cisco | Software Engineer Full Stack / Backend 1 Intern 🆕 | SWE | Intern | ~Summer 2027 | Research Triangle Park, Durham, NC; Milpitas, CA | 7 days ago | [apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) |
+| Cisco | Software Engineer Full Stack / Backend 1 Intern 🆕 | SWE | Intern | ~Summer 2027 | San Jose, CA | 7 days ago | [apply](https://careers.cisco.com/global/en/job/2025924) |
+| Copart | Software Engineer Intern - ERP 🆕 | SWE | Intern | ~Summer 2027 | Dallas, TX | 7 days ago | [apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
+| Copart | Software Engineer Intern, ERP 🆕 | SWE | Intern | ~Summer 2027 | Dallas, TX | 7 days ago | [apply](https://go.vansh.nyc/24L) |
+| Corning | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Fairport, NY | 7 days ago | [apply](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) |
+| Corning | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Fairport, NY | 7 days ago | [apply](https://go.vansh.nyc/24Z) |
+| Corsair | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
+| Corsair | AI & Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) |
+| Corsair | Software Engineer Intern: Web Platform 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) |
+| Corsair | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) |
+| Corsair | Software Engineering: Ecommerce Platform Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
+| Corsair | AI Innovation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
+| Corsair | Junior Front-End Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) |
+| Corsair | Jr. Front-End Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://go.vansh.nyc/24p) |
+| Corsair | Site Reliability Engineering Intern 🆕 | Tech | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://go.vansh.nyc/24s) |
+| Corsair | Software Engineering Intern, Web Platform 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://go.vansh.nyc/24u) |
+| Corsair | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://go.vansh.nyc/24v) |
+| Corsair | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://go.vansh.nyc/24a) |
+| Corsair | AI Innovation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://go.vansh.nyc/24q) |
+| Corsair | Software Engineering Intern, eCommerce Platform 🆕 | SWE | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://go.vansh.nyc/24t) |
+| Corsair | AI & Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Milpitas, CA | 7 days ago | [apply](https://go.vansh.nyc/24x) |
+| Disney | AI Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Orlando, FL | 7 days ago | [apply](https://go.vansh.nyc/24Y) |
+| EPRI | Data Science Student Employee Intern - Multiple Teams 🆕 | Data/ML | Intern | ~Summer 2027 | Charlotte, NC | 7 days ago | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
+| Element Biosciences | AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Diego, CA | 7 days ago | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) |
+| Envita Solutions | Data Analyst Intern - Operations 🆕 | Data/ML | Intern | ~Summer 2027 | United States | 7 days ago | [apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
+| Eulerity | AI-First Product Manager Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New York, New York | 7 days ago | [apply](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) |
+| Eulerity | Forward Deployed Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | New York, New York | 7 days ago | [apply](https://job-boards.greenhouse.io/eulerity/jobs/4737533006) |
+| Evolv Technologies | Front-End Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 7 days ago | [apply](https://go.vansh.nyc/25n) |
+| Evolve Technology | Front-End Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Waltham, MA | 7 days ago | [apply](https://apply.workable.com/evolv-technology/j/164E81E772/apply) |
+| GM Financial | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Fort Worth, TX | 7 days ago | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) |
+| GM Financial | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Irving, TX | 7 days ago | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
+| GM Financial | Data Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Fort Worth, TX | 7 days ago | [apply](https://go.vansh.nyc/24H) |
+| GM Financial | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Irving, TX | 7 days ago | [apply](https://go.vansh.nyc/24O) |
+| Galderma | Sales Capabilities Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Boston, MA | 7 days ago | [apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
+| Genentech | Summer Intern: AI for Biology and Translation 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 7 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770) |
+| GoFundMe | Infrastructure Security Intern 🆕 | SWE | Intern | ~Summer 2027 | San Francisco, CA | 7 days ago | [apply](https://go.vansh.nyc/24W) |
+| Hedge Specialty | Software Engineer New Grad 🆕 | SWE | New grad | ~Summer 2027 | San Francisco, CA | 7 days ago | [apply](https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true) |
+| Hedge Specialty | New Grad: Software Engineer 🆕 | SWE | New grad | ~Summer 2027 | San Francisco, CA | 7 days ago | [apply](https://go.vansh.nyc/25M) |
+| Infleqtion | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Boulder, CO | 7 days ago | [apply](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply) |
+| Infleqtion | Embedded Systems Intern - Hardware Acceleration for QEC 🆕 | Tech | Intern | ~Summer 2027 | Madison, WI; Chicago, IL | 7 days ago | [apply](https://apply.workable.com/infleqtion/j/588EF5FDD7/apply) |
+| Infleqtion | Embedded Systems Intern - Distributed Online Decoders 🆕 | Tech | Intern | ~Summer 2027 | Madison, WI; Chicago, IL | 7 days ago | [apply](https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply) |
+| Infleqtion | Embedded Systems Intern - Time-Sensitive Networks 🆕 | Tech | Intern | ~Summer 2027 | Madison, WI; Chicago, IL | 7 days ago | [apply](https://apply.workable.com/infleqtion/j/08C5925B21/apply) |
+| Investure | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Charlottesville, VA | 7 days ago | [apply](https://investure.bamboohr.com/careers/87/) |
+| Investure | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Charlottesville, VA | 7 days ago | [apply](https://go.vansh.nyc/24V) |
+| Jack Henry | Software Engineer Early Career 🆕 | SWE | New grad | ~Summer 2027 | Monett, MO; Springfield, MO | 7 days ago | [apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
+| Kira Learning | AI Research Engineer Intern - Summer 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA; New York, NY | 7 days ago | [apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true) |
+| Kira Learning | AI Research Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA; New York, NY | 7 days ago | [apply](https://go.vansh.nyc/256) |
+| Lux Aeterna | Software Engineer Intern - Ground & Operations 🆕 | SWE | Intern | ~Summer 2027 | Denver, CO | 7 days ago | [apply](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) |
+| Lux Aeterna | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Denver, CO | 7 days ago | [apply](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) |
+| Medical Associates Clinic & Health Plans | IT AI Development Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Dubuque, IA | 7 days ago | [apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
+| Micron Technology | SSD Firmware Intern 🆕 | Tech | Intern | ~Summer 2027 | San Jose, CA | 7 days ago | [apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) |
+| Microsoft | Research Intern - AI Systems Architecture & Codesign 🆕 | Data/ML | Intern | ~Summer 2027 | Redmond, WA; Mountain View, CA | 7 days ago | [apply](https://apply.careers.microsoft.com/careers/job/1970393557140508) |
+| MillerKnoll | AI Solutions Engineering Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Holland, MI | 7 days ago | [apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
+| Moog | Design Engineer Intern - Embedded Systems 🆕 | Tech | Intern | ~Summer 2027 | Blacksburg, VA | 7 days ago | [apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
+| Moog | Design Engineer Intern, Embedded Systems 🆕 | Tech | Intern | ~Summer 2027 | Blacksburg, VA | 7 days ago | [apply](https://go.vansh.nyc/25h) |
+| NVIDIA | Developer Technology Engineer New Grad - AI 🆕 | Data/ML | New grad | ~Summer 2027 | Salt Lake City, UT; Austin, TX | 7 days ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
+| Northrop Grumman | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Buffalo, NY | 7 days ago | [apply](https://go.vansh.nyc/24E) |
+| Northrop Grumman | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Buffalo, NY | 7 days ago | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) |
+| Northrop Grumman | Hardware Electronics Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Buffalo, NY | 7 days ago | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) |
+| OpusClip | AI Product Manager Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Mountain View, CA | 7 days ago | [apply](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) |
+| OpusClip | Product Manager Intern 🆕 | PM | Intern | ~Summer 2027 | Mountain View, CA | 7 days ago | [apply](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true) |
+| Pika | Growth Analytics Intern, Applied AI 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://go.vansh.nyc/24l) |
+| Planet Labs | Electrical Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | San Francisco, CA | 7 days ago | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
+| Proofpoint | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 7 days ago | [apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
+| Proofpoint | AI Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Washington; Toronto, ON, Canada | 7 days ago | [apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1) |
+| Proofpoint | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Sunnyvale, CA | 7 days ago | [apply](https://go.vansh.nyc/25N) |
+| Roblox | [2027] Analytics Data Product Intern 🆕 | PM | Intern | 2027 | San Mateo, CA, United States | 7 days ago | [apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
+| Rubrik | Software Engineer Intern - Summer 2027 🆕 | SWE | Intern | Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
+| Rubrik | Product Management Intern - Identity Resilience 🆕 | PM | Intern | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
+| Rubrik Job Board | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://go.vansh.nyc/25c) |
+| Santander | Digital Product Management & Transformation Intern 🆕 | PM | Intern | ~Summer 2027 | Miami, FL; New York, NY | 7 days ago | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
+| Sephora | Applied AI & Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Francisco, CA | 7 days ago | [apply](https://go.vansh.nyc/250) |
+| Tanium | AI Data Scientist Intern - Summer 2027 🆕 | Data/ML | Intern | Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | 7 days ago | [apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
+| Teknor Apex Company | Analytics Engineer Co-op 🆕 | Data/ML | Intern | ~Summer 2027 | Pawtucket, RI | 7 days ago | [apply](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) |
+| Teknor Apex Company | Analytics Engineer Co-op 🆕 | Data/ML | Intern | ~Summer 2027 | Pawtucket, RI | 7 days ago | [apply](https://go.vansh.nyc/24M) |
+| Teleflex | Software Engineering Intern 🆕 | SWE | Intern | ~Summer 2027 | Morrisville, NC | 7 days ago | [apply](https://go.vansh.nyc/25V) |
+| Tepa Companies | Environmental Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Denver, CO | 7 days ago | [apply](https://go.vansh.nyc/255) |
+| Tesla | Software Engineer Intern - Cell Data Engineering 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://www.tesla.com/careers/search/job/293227) |
+| Tesla | Software Engineer Intern - Vehicle UI Development 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://www.tesla.com/careers/search/job/283995) |
+| Tesla | Computer Vision Engineer Intern - Cell Qualification 🆕 | Data/ML | Intern | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://www.tesla.com/careers/search/job/293236) |
+| Tesla | Software Engineer Intern - Linux Update Systems 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://www.tesla.com/careers/search/job/293388) |
+| Tesla | Software Engineer Intern - Robotaxi Experience 🆕 | SWE | Intern | ~Summer 2027 | Palo Alto, CA | 7 days ago | [apply](https://www.tesla.com/careers/search/job/293427) |
+| Tesla | Software Engineer Intern - Module Infrastructure, Terafab 🆕 | SWE | Intern | ~Summer 2027 | Austin, TX | 7 days ago | [apply](https://www.tesla.com/careers/search/job/293401) |
+| Tokio Marine North America Services | Software Engineer Intern, Application Development 🆕 | SWE | Intern | ~Summer 2027 | Bala Cynwyd, PA | 7 days ago | [apply](https://go.vansh.nyc/25i) |
+| Tokio Marine North America Services | Software Engineer Intern - Application Development 🆕 | SWE | Intern | ~Summer 2027 | Bala Cynwyd, PA | 7 days ago | [apply](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236) |
+| Unanet | AI Builder Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 7 days ago | [apply](https://go.vansh.nyc/26g) |
+| Unanet | AI Data Strategy Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Remote; United States | 7 days ago | [apply](https://go.vansh.nyc/26h) |
+| Verkada | Product Design Mechanical Engineer (Summer Co-op) 🆕 | Tech | Intern | ~Summer 2027 | San Mateo, CA United States | 7 days ago | [apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
+| Amazon | Data Scientist Intern | Data/ML | Intern | ~Summer 2027 | Seattle, WA | 8 days ago | [apply](https://amazon.jobs/en/jobs/10631567/data-scientist) |
+| Camping World | Junior AI Engineer Intern | Data/ML | Intern | ~Summer 2027 | Chicago, IL | 8 days ago | [apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290) |
+| Centene | Health Equity Data Analyst Intern - Undergraduate | Data/ML | Intern | ~Summer 2027 | Missouri | 8 days ago | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) |
 
-_Showing the newest 300 of 11615 — the complete, machine-readable set is in_ `listings.json`.
+_Showing the newest 300 of 11627 — the complete, machine-readable set is in_ `listings.json`.
 
 ## 🏢 Direct portals (no public API — apply on their sites)
 
@@ -463,10 +463,10 @@ _Showing the newest 300 of 11615 — the complete, machine-readable set is in_ `
 
 ### Data quality this run
 
-- **99.0%** of roles carry an exact posting timestamp from the source (11496/11615).
+- **99.0%** of roles carry an exact posting timestamp from the source (11509/11627).
 - **4.5%** come from a company's own board rather than a community feed.
-- **3805** duplicates merged, **18** near-duplicates collapsed.
-- **196** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
+- **3812** duplicates merged, **18** near-duplicates collapsed.
+- **183** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
 
 <details><summary>28 source(s) returned 404 this run (token likely renamed)</summary>
 
