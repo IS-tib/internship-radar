@@ -2,8 +2,8 @@
 
 A self-updating board of **US software, data/ML, and product roles for undergraduates**, scraped straight from company job boards and ranked **newest-first**.
 
-**12131 open roles** · **2472 companies** · **424/506 sources healthy** · updated 2026-12-31 08:52 UTC  
-10568 internships · 1563 new-grad · SWE 5896 · Data/ML 4042 · Tech 1681 · PM 512
+**12149 open roles** · **2479 companies** · **423/506 sources healthy** · updated 2026-12-31 20:46 UTC  
+10583 internships · 1566 new-grad · SWE 5899 · Data/ML 4051 · Tech 1687 · PM 512
 
 > **Scope.** Undergraduate-eligible roles located in the United States. Postings restricted to PhD, Master's, or graduate students are filtered out, as are senior/experienced positions. A role is only included when its location gives positive evidence of being US-based — a bare "Remote" with no country is excluded rather than assumed.
 
@@ -19,12 +19,26 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 >
 > Only exact dates earn the 🆕 badge. A `~` before a term (e.g. `~Summer 2027`) means the term was inferred from the posting date because the title didn't state one.
 
-## 🆕 Just posted — last 7 days (441)
+## 🆕 Just posted — last 7 days (455)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Amazon | Cloud Hardware Development Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Seattle, WA; Cupertino, CA | 0 days ago | [apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
+| Amazon | Cloud Hardware Development Engineer – Early Career 🆕 | Tech | New grad | ~Summer 2027 | Seattle, WA; Austin, TX | 0 days ago | [apply](https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027) |
+| Boston Dynamics | Systems Test Engineer Co-op 🆕 | Tech | Intern | ~Summer 2027 | Waltham, MA | 0 days ago | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565) |
+| CNH Industrial | Firmware Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Oak Brook, IL | 0 days ago | [apply](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) |
+| Empower | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Greenwood Village, CO | 0 days ago | [apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
+| Great West Casualty Company | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | South Sioux City, NE; Sioux City, IA | 0 days ago | [apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
+| Mayo Clinic | Computational Pathology and AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Rochester, MN | 0 days ago | [apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
 | Nuro | 2027 Summer Intern, Embedded Software Engineer 🆕 | SWE | Intern | Summer 2027 | Mountain View, California (HQ) | 0 days ago | [apply](https://nuro.ai/careersitem?gh_jid=8470421) |
+| Overwatch Imaging | Computer Vision Intern - Computer Vision/AI 🆕 | Data/ML | Intern | ~Summer 2027 | Hood River, OR | 0 days ago | [apply](https://overwatchimaging.bamboohr.com/careers/102/) |
+| PanAgora | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Greenwood Village, CO | 0 days ago | [apply](https://go.vansh.nyc/2dR) |
+| Red Hawk Technologies | Entry Level AI Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | Cincinnati, OH | 0 days ago | [apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) |
+| Samsung Research America | Summer Intern - AI Wireless Research 🆕 | Data/ML | Intern | ~Summer 2027 | Plano, TX | 0 days ago | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) |
+| Shamrock Trading | Analytics Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Overland Park, KS | 0 days ago | [apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
 | The Church of Jesus Christ of Latter-day Saints | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Salt Lake City, UT | 0 days ago | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) |
+| Tutor Intelligence | Electrical Engineer – Early Career - Robotics 🆕 | Tech | New grad | ~Summer 2027 | Watertown, MA | 0 days ago | [apply](https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611/application?embed=true) |
+| UBS | AI & Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Birmingham, MI | 0 days ago | [apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
 | Astera Labs | MRP Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
 | Brooks Running | Run Research Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Seattle, WA | 1 day ago | [apply](https://careers.brooksrunning.com/us/en/job/P-100095) |
 | Brooks Running | AI & Data Innovation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Seattle, WA | 1 day ago | [apply](https://careers.brooksrunning.com/us/en/job/P-100099) |
@@ -129,29 +143,29 @@ A self-updating board of **US software, data/ML, and product roles for undergrad
 | Gallo | Geospatial Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Modesto, CA | 3 days ago | [apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) |
 | Gallo | Geospatial Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Modesto, CA | 3 days ago | [apply](https://go.vansh.nyc/2bE) |
 | Genentech | Applied AI for In Vivo Scientific Workflows Intern 🆕 | Data/ML | Intern | ~Summer 2027 | South SF | 3 days ago | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248) |
-| IBM | Hardware Developer Intern 🆕 | SWE | Intern | ~Summer 2027 | Tucson, AZ | 3 days ago | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928) |
-| Ingersoll Rand | AI SAP Center of Excellence Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Davidson, NC | 3 days ago | [apply](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors) |
-| Ingersoll Rand | AI SAP Intern, Center of Excellence 🆕 | Data/ML | Intern | ~Summer 2027 | Davidson, NC | 3 days ago | [apply](https://go.vansh.nyc/2bB) |
-| Institute of Foundation Models | AI Research Intern - Product 🆕 | Data/ML | Intern | ~Summer 2027 | Sunnyvale, CA | 3 days ago | [apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8) |
-| Intel | AI Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Phoenix, AZ | 3 days ago | [apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) |
-| J. Wagner | Analytics and AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Plymouth, MN | 3 days ago | [apply](https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors) |
-| KBR Wyle Services | Software Application Developer Intern for GOES-R Series Satellites 🆕 | SWE | Intern | ~Summer 2027 | Remote; United States | 3 days ago | [apply](https://go.vansh.nyc/2br) |
-| Keurig Dr Pepper | Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology 🆕 | Data/ML | Intern | ~Summer 2027 | Essex Junction, VT | 3 days ago | [apply](https://kdrp.eightfold.ai/careers/job/1305714520995) |
-| Keurig Dr Pepper | Maintenance Excellence Data Analyst/Industrial Engineer Co-op, Engineering/Technology 🆕 | Data/ML | Intern | ~Summer 2027 | Essex Junction, VT | 3 days ago | [apply](https://go.vansh.nyc/2bJ) |
-| KiddeFenwal | Embedded Software Engineering Co-op Intern 🆕 | SWE | Intern | ~Summer 2027 | Ashland, MA | 3 days ago | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) |
-| Knights of Columbus | Data Analytics & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New Haven, CT | 3 days ago | [apply](https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors) |
-| Knights of Columbus | Data Analytics & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | New Haven, CT | 3 days ago | [apply](https://go.vansh.nyc/2bQ) |
-| Leonardo DRS | Embedded Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Goleta, CA | 3 days ago | [apply](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) |
-| Leonardo DRS | Test Engineer 1 New Grad 🆕 | Tech | New grad | ~Summer 2027 | Danbury, CT | 3 days ago | [apply](https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors) |
 
-_+321 more in the full list below._
+_+335 more in the full list below._
 
-## 📋 All open roles — newest first (12131)
+## 📋 All open roles — newest first (12149)
 
 | Company | Role | Type | Level | Term | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Amazon | Cloud Hardware Development Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Seattle, WA; Cupertino, CA | 0 days ago | [apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
+| Amazon | Cloud Hardware Development Engineer – Early Career 🆕 | Tech | New grad | ~Summer 2027 | Seattle, WA; Austin, TX | 0 days ago | [apply](https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027) |
+| Boston Dynamics | Systems Test Engineer Co-op 🆕 | Tech | Intern | ~Summer 2027 | Waltham, MA | 0 days ago | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565) |
+| CNH Industrial | Firmware Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Oak Brook, IL | 0 days ago | [apply](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) |
+| Empower | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Greenwood Village, CO | 0 days ago | [apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
+| Great West Casualty Company | Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | South Sioux City, NE; Sioux City, IA | 0 days ago | [apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
+| Mayo Clinic | Computational Pathology and AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Rochester, MN | 0 days ago | [apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
 | Nuro | 2027 Summer Intern, Embedded Software Engineer 🆕 | SWE | Intern | Summer 2027 | Mountain View, California (HQ) | 0 days ago | [apply](https://nuro.ai/careersitem?gh_jid=8470421) |
+| Overwatch Imaging | Computer Vision Intern - Computer Vision/AI 🆕 | Data/ML | Intern | ~Summer 2027 | Hood River, OR | 0 days ago | [apply](https://overwatchimaging.bamboohr.com/careers/102/) |
+| PanAgora | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Greenwood Village, CO | 0 days ago | [apply](https://go.vansh.nyc/2dR) |
+| Red Hawk Technologies | Entry Level AI Engineer 🆕 | Data/ML | New grad | ~Summer 2027 | Cincinnati, OH | 0 days ago | [apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) |
+| Samsung Research America | Summer Intern - AI Wireless Research 🆕 | Data/ML | Intern | ~Summer 2027 | Plano, TX | 0 days ago | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) |
+| Shamrock Trading | Analytics Engineer Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Overland Park, KS | 0 days ago | [apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
 | The Church of Jesus Christ of Latter-day Saints | Data Scientist Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Salt Lake City, UT | 0 days ago | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) |
+| Tutor Intelligence | Electrical Engineer – Early Career - Robotics 🆕 | Tech | New grad | ~Summer 2027 | Watertown, MA | 0 days ago | [apply](https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611/application?embed=true) |
+| UBS | AI & Automation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Birmingham, MI | 0 days ago | [apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
 | Astera Labs | MRP Data Analyst Intern 🆕 | Data/ML | Intern | ~Summer 2027 | San Jose, CA | 1 day ago | [apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
 | Brooks Running | Run Research Data Science Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Seattle, WA | 1 day ago | [apply](https://careers.brooksrunning.com/us/en/job/P-100095) |
 | Brooks Running | AI & Data Innovation Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Seattle, WA | 1 day ago | [apply](https://careers.brooksrunning.com/us/en/job/P-100099) |
@@ -436,22 +450,8 @@ _+321 more in the full list below._
 | Airborne Maintenance and Engineering Services | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Wilmington, OH | 6 days ago | [apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
 | Airborne Maintenance and Engineering Services | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Wilmington, OH | 6 days ago | [apply](https://go.vansh.nyc/29c) |
 | Areté Associates | New Product Introduction Test Engineer New Grad 🆕 | Tech | New grad | ~Summer 2027 | Healdsburg, CA | 6 days ago | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201064605575_1&requisitionId=9201064605575_1) |
-| BetaNXT | Product Management Intern 🆕 | PM | Intern | ~Summer 2027 | New York, NY | 6 days ago | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) |
-| Bloom Energy | System Test Engineering Software Intern 🆕 | SWE | Intern | ~Summer 2027 | Fremont, CA | 6 days ago | [apply](https://go.vansh.nyc/29t) |
-| Brady | Embedded Firmware Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Lexington, KY | 6 days ago | [apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806) |
-| Brady | Firmware Engineer Intern 🆕 | Tech | Intern | ~Summer 2027 | Milwaukee, WI | 6 days ago | [apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400) |
-| ConnectPrep | Data Analyst Internship 🆕 | Data/ML | Intern | ~Summer 2027 | Washington, District of Columbia, United States | 6 days ago | [apply](https://apply.workable.com/j/620BFD5091) |
-| Drive Medical | Software Engineer 1 Intern 🆕 | SWE | Intern | ~Summer 2027 | Somerset, PA | 6 days ago | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) |
-| Drive Medical | Firmware Intern 1 🆕 | Tech | Intern | ~Summer 2027 | Somerset, PA | 6 days ago | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17) |
-| First Solar | Product Strategy & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Perrysburg, OH | 6 days ago | [apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166) |
-| First Solar | Software Engineer Intern 🆕 | SWE | Intern | ~Summer 2027 | Perrysburg, OH | 6 days ago | [apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352) |
-| First Solar | Data Science Intern - Device Characterization 🆕 | Data/ML | Intern | ~Summer 2027 | Perrysburg, OH | 6 days ago | [apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161) |
-| First Solar (US) | Product Strategy & AI Intern 🆕 | Data/ML | Intern | ~Summer 2027 | Perrysburg, OH | 6 days ago | [apply](https://go.vansh.nyc/29R) |
-| Glenmede | Automation and AI Co-op 🆕 | Data/ML | Intern | ~Summer 2027 | Philadelphia, PA | 6 days ago | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403) |
-| Great West Casualty Company | Systems Developer Intern - IT 🆕 | SWE | Intern | ~Summer 2027 | Iowa; South Dakota | 6 days ago | [apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106) |
-| Halff | GIS Intern - Infrastructure Management & Data Analytics 🆕 | SWE | Intern | ~Summer 2027 | Austin, TX | 6 days ago | [apply](https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088) |
 
-_Showing the newest 300 of 12131 — the complete, machine-readable set is in_ `listings.json`.
+_Showing the newest 300 of 12149 — the complete, machine-readable set is in_ `listings.json`.
 
 ## 🏢 Direct portals (no public API — apply on their sites)
 
@@ -463,12 +463,12 @@ _Showing the newest 300 of 12131 — the complete, machine-readable set is in_ `
 
 ### Data quality this run
 
-- **99.0%** of roles carry an exact posting timestamp from the source (12013/12131).
+- **99.0%** of roles carry an exact posting timestamp from the source (12031/12149).
 - **4.3%** come from a company's own board rather than a community feed.
-- **4101** duplicates merged, **18** near-duplicates collapsed.
+- **4096** duplicates merged, **18** near-duplicates collapsed.
 - **186** recently-closed roles tracked (so a filled role disappears deliberately, not silently).
 
-<details><summary>30 source(s) returned 404 this run (token likely renamed)</summary>
+<details><summary>31 source(s) returned 404 this run (token likely renamed)</summary>
 
 - Abnormal Security
 - Amplitude
@@ -486,6 +486,7 @@ _Showing the newest 300 of 12131 — the complete, machine-readable set is in_ `
 - Hightouch
 - Instabase
 - Iterable
+- Kirin
 - Ledger
 - Mach Industries
 - Marqeta
